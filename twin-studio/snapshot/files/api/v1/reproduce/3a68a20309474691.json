@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "factory_parallelism",
+  "version": "v1",
+  "path": "assets:digital_twin/factory_parallelism/versions/v1",
+  "status": "current",
+  "manifest_sha256": "d1c3caef79d0271b9d7a5f8ae230da60b3c179b8dc17cbc253efe49d2a3e8d76",
+  "commit": "",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

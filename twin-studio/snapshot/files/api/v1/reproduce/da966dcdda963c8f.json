@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "payload_trade_v1",
+  "study": "inspector_physics",
+  "record": "records:runs/inspector_physics/payload_trade_v1__20261024T213329Z__member__624974",
+  "sealed": true,
+  "manifest_sha256": "5e3286cc3ad2974338fa7c23816c3e5300555c75492259b64c4dec3856ea2b07",
+  "commit": "82a2fc0d5447fff6fbaed8df8f4b25ee4f7e1310",
+  "protocol_sha256": "97d3ebb4ee32eaf8c82fe17642c9c72ce5d5344ed8153487b79c958806d82e14",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

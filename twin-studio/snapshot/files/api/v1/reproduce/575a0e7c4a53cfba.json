@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:19 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "sim_to_real_gap_analysis",
+  "study": "lighting_epochs",
+  "record": "records:runs/lighting_epochs/sim_to_real_gap_analysis__20261207T044827Z__member__9adf66",
+  "sealed": true,
+  "manifest_sha256": "337dd66c8f64c9f67566bc8644134f8ca11b90e9fefd390bd2485992c9a57cc7",
+  "commit": "be965b2c2b3c89bd0b16d206cad24dfcfbaa4cd8",
+  "protocol_sha256": "1c77cd586a3dfccd0124d9257649774f982113dcb695e16a8c5a34ebdb6cebda",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

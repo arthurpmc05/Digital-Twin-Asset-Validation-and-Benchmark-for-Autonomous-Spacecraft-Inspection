@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "rasterized_arm",
+  "version": "v1",
+  "path": "assets:digital_twin/rasterized_arm/versions/v1",
+  "status": "retired",
+  "manifest_sha256": "e9b650d7cdb04c8ead61d790fd3c3fa7b83af10a128b35759e558276da118d49",
+  "commit": null,
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

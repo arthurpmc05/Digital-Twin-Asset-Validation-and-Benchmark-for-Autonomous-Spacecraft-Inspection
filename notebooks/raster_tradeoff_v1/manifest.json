@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "raster_tradeoff_v1",
+ "source_script": "notebooks/experiments/render_fidelity_regression/raster_tradeoff_v1.py",
+ "proof_set": "raster_tradeoff_v1_full_c092ef",
+ "executed_utc": "2026-11-19T11:33:54Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "raster_tradeoff_v1.ipynb",
+   "sha256": "b24bf6a479aa450df78511b50163c738a804cff18838fd511869537ebcaca7b4",
+   "bytes": 590111,
+   "executed_source_sha256": "85d1890e301aa3a23d874054e9ecda9cd6db1c9c2291b23a6a9271ec35033397"
+  },
+  "html": {
+   "name": "raster_tradeoff_v1.html",
+   "sha256": "0dffefafb84122b0f2e466e35c3b9297a47e45126eba429273b16858354bee8d",
+   "bytes": 1173617,
+   "executed_source_sha256": "280a6b62940daf0947fcf7d089d96666aa779ac0ba31f00f8455d2361ecad2ee"
+  },
+  "pdf": {
+   "name": "raster_tradeoff_v1.pdf",
+   "sha256": "02522a66eab9f0a62d2e5ee4357847640cda066bd05b0c379d9bb32a291c74ec",
+   "bytes": 577092,
+   "executed_source_sha256": "62352670da077a6438e022566ead54d93da049c4863fb08565f26bbda61c45cf"
+  }
+ }
+}

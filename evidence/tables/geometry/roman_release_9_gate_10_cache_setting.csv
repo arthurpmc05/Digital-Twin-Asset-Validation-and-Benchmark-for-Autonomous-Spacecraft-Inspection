@@ -1,0 +1,73 @@
+evaluation_utc,evaluation,preset,frames,view,samples_per_pixel,path_tracing_cache_read_back,accumulation_cache
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,approach,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,array_antenna_side,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,bus_detail,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,mirror_closeup,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,mirror_face_on,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,mirror_oblique,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,secondary_instrument_side,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,sunshield_backlit,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,sunshield_closeup,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,sunshield_top,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,three_quarter_lower,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,stored reference set,three_quarter_upper,128,true,true
+20261215T093858Z,cdce5c,grazing_relief,release frames,approach,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,array_antenna_side,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,bus_detail,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,mirror_closeup,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,mirror_face_on,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,mirror_oblique,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,secondary_instrument_side,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,sunshield_backlit,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,sunshield_closeup,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,sunshield_top,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,three_quarter_lower,128,false,false
+20261215T093858Z,cdce5c,grazing_relief,release frames,three_quarter_upper,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,approach,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,array_antenna_side,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,bus_detail,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,mirror_closeup,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,mirror_face_on,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,mirror_oblique,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,secondary_instrument_side,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,sunshield_backlit,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,sunshield_closeup,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,sunshield_top,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,three_quarter_lower,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,stored reference set,three_quarter_upper,128,true,true
+20261215T093858Z,cdce5c,mirror_specular,release frames,approach,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,array_antenna_side,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,bus_detail,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,mirror_closeup,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,mirror_face_on,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,mirror_oblique,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,secondary_instrument_side,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,sunshield_backlit,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,sunshield_closeup,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,sunshield_top,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,three_quarter_lower,128,false,false
+20261215T093858Z,cdce5c,mirror_specular,release frames,three_quarter_upper,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,approach,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,array_antenna_side,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,bus_detail,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,mirror_closeup,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,mirror_face_on,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,mirror_oblique,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,secondary_instrument_side,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,sunshield_backlit,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,sunshield_closeup,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,sunshield_top,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,three_quarter_lower,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,stored reference set,three_quarter_upper,128,true,true
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,approach,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,array_antenna_side,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,bus_detail,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,mirror_closeup,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,mirror_face_on,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,mirror_oblique,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,secondary_instrument_side,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,sunshield_backlit,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,sunshield_closeup,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,sunshield_top,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,three_quarter_lower,128,false,false
+20261215T093858Z,cdce5c,sunshield_backlit,release frames,three_quarter_upper,128,false,false

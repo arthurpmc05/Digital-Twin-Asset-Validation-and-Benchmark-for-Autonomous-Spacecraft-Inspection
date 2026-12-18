@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:12 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "dynamics_reference_v1",
+  "study": "inspector_physics",
+  "record": "records:runs/inspector_physics/dynamics_reference_v1__20261116T063241Z__member__e82e43",
+  "sealed": true,
+  "manifest_sha256": "b9c52b30c71fe99570f3f91ea166dec045e5ecf7c30bfd60f04a97e45e20e4dc",
+  "commit": "d59343eb567d127d19c525fd43f27c1633140ea9",
+  "protocol_sha256": "8a40e606e8d3319e88eb328a8aa37d7b68b2b867d397bf4544437c6518b711cd",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

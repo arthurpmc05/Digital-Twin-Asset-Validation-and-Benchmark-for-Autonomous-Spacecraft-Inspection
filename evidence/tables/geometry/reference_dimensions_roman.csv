@@ -1,0 +1,5 @@
+reference,measure,published_m,expected_m,deviation_explained,frame,published_state,model_state,members,measured_m,measured_low_m,measured_high_m,ratio_published,ratio_expected,within_tolerance,axis
+primary_mirror_diameter_m,extent_rank,2.4,2.1203,True,"stage world axes, Z up",deployed,deployed,1,2.120333089772095,2.120333089772095,2.120333089772095,0.883472120738373,1.0000156061746428,True,Y
+observatory_deployed_length_m,extent_rank,12.7,12.7,False,"stage world axes, Z up",deployed,deployed,15,12.699999864397565,12.699999864397565,12.699999864397565,0.999999989322643,0.999999989322643,True,X
+observatory_deployed_width_m,extent_rank,4.4,6.77,True,"stage world axes, Z up",deployed,deployed,15,6.769978526485137,6.769978526485137,6.769978526485137,1.5386314832920764,0.9999968281366526,True,Z
+high_gain_antenna_diameter_m,axis_extent,1.7,1.7,False,"stage world axes, Z up",deployed,deployed,4,1.7626101240636887,1.7626101240636887,1.7626101240636887,1.0368294847433464,1.0368294847433464,True,Z

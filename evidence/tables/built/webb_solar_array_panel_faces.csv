@@ -1,0 +1,16 @@
+panel,face_group,material,faces,area_m2,where,panel_label,face_group_label
+Panel_001,sacells_blinn,solar_cells,2,2.4069,Sun-side large faces,solar_array_panel,none
+Panel_001,sc_rad_smli,silver_mli,2,2.4069,far-side large faces,solar_array_panel,none
+Panel_001,sa_edge_gold,amber_kapton,40,0.1367,edge faces,solar_array_panel,none
+Panel_002,sacells_blinn,solar_cells,40,0.1365,edge faces,solar_array_panel,none
+Panel_002,sc_rad_smli,silver_mli,2,2.4069,Sun-side large faces,solar_array_panel,none
+Panel_002,sa_edge_gold,amber_kapton,2,2.4069,far-side large faces,solar_array_panel,none
+Panel_003,sacells_blinn,solar_cells,40,0.1366,edge faces,solar_array_panel,none
+Panel_003,sc_rad_smli,silver_mli,2,2.4069,Sun-side large faces,solar_array_panel,none
+Panel_003,sa_edge_gold,amber_kapton,2,2.4069,far-side large faces,solar_array_panel,none
+Panel_004,sacells_blinn,solar_cells,2,2.4069,Sun-side large faces,solar_array_panel,none
+Panel_004,sc_rad_smli,silver_mli,2,2.4069,far-side large faces,solar_array_panel,none
+Panel_004,sa_edge_gold,amber_kapton,40,0.1366,edge faces,solar_array_panel,none
+Panel_005,sacells_blinn,solar_cells,2,2.4069,Sun-side large faces,solar_array_panel,none
+Panel_005,sc_rad_smli,silver_mli,2,2.4069,far-side large faces,solar_array_panel,none
+Panel_005,sa_edge_gold,amber_kapton,40,0.1366,edge faces,solar_array_panel,none

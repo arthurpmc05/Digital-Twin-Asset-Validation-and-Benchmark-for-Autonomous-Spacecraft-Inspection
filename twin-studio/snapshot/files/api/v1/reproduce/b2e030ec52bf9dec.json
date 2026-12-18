@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:09 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "mission_scene_validation_v1",
+  "study": "render_fidelity_regression",
+  "record": "records:runs/render_fidelity_regression/mission_scene_validation_v1__20261128T032438Z__member__20105d",
+  "sealed": true,
+  "manifest_sha256": "5a68c97dae02af3cd27aaab4e52ca4fc49fe153cb4a449f18d25942a30ed4ce1",
+  "commit": "4b7e8fe604706379872b580b97e0c30ff5c104df",
+  "protocol_sha256": "b9cff0b46e517f0e2f3525f40298f53d25d95cdbbe16dea4d55e4e654b7da29b",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

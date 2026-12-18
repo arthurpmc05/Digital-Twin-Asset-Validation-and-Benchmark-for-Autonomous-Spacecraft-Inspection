@@ -1,0 +1,19 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "ts2_live_damage_mission_frames_v1",
+  "study": "reuse_reproduction",
+  "record": "records:runs/reuse_reproduction/ts2_live_damage_mission_frames_v1__20261202T155754Z__member__cb058c",
+  "sealed": true,
+  "sealed_utc": "2026-12-04T07:27:34.711770+00:00",
+  "manifest_sha256": "206782de0bbba6bc83a1e7c82ae046b801e270d97ba5ae1d727d521785e98e26",
+  "commit": "3b91e0f3ee8f340019b60e46ddbf87eab1875f5f",
+  "protocol_sha256": "a26c5e2cc70907b8cd9e464858dfddf0498e9c42bf9571995cfbbd76d790012e",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

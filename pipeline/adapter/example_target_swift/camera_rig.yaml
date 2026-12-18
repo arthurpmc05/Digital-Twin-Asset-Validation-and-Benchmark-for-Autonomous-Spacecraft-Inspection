@@ -1,0 +1,87 @@
+# Swift validation camera rig. The same twelve view names as config/camera_rig.yaml, so every stage and comparison that
+# names a view reads the Swift one, each aimed at the Swift component nearest the view's role. Fractions are of the
+# half-extent of the observatory envelope of the reference layer of swift_reference_model_v1 (extent [7.645, 5.413,
+# 5.639] m, centre at the glTF origin within 2 cm); component centres come from that layer's class prims, whose meshes the
+# team-approved mapping names. The boresight is +z, the wings run along x, and the sun shade and the
+# telescope apertures face -y. Swift has no primary mirror (OPTICS_ABSENT_REASON), so the mirror views look down the
+# boresight into the XRT and UVOT apertures, the optics a camera can see, and the sunshield views frame the sun shade.
+rig:
+  version: 1
+  azimuth_zero_axis: "+X"
+  focal_length_mm: 18.0
+  horizontal_aperture_mm: 20.955
+  clip_near_factor: 0.01
+  clip_far_factor: 10.0
+views:
+  - name: mirror_face_on
+    look_at_fraction: [-0.011, -0.285, 0.75]
+    azimuth_deg: 270.0
+    elevation_deg: 80.0
+    distance_factor: 1.0
+    note: between the XRT and UVOT apertures (class centres at x fractions -0.130 and 0.108, y -0.28 and -0.29), looked at from high on the boresight so both open tubes face the camera
+  - name: mirror_oblique
+    look_at_fraction: [-0.011, -0.285, 0.75]
+    azimuth_deg: 250.0
+    elevation_deg: 50.0
+    distance_factor: 1.0
+    note: the same apertures from off the boresight toward the shade side
+  - name: mirror_closeup
+    look_at_fraction: [-0.011, -0.285, 0.75]
+    azimuth_deg: 270.0
+    elevation_deg: 80.0
+    distance_factor: 0.6
+    note: the apertures, the star trackers beside them and the shade's inner faces from close above
+  - name: sunshield_top
+    look_at_fraction: [0.0, -0.364, 0.646]
+    azimuth_deg: 300.0
+    elevation_deg: 55.0
+    distance_factor: 1.0
+    note: sun shade centre at fraction [0.0, -0.364, 0.646]; a high view over the shade and the coded mask behind it
+  - name: sunshield_backlit
+    look_at_fraction: [0.0, -0.364, 0.646]
+    azimuth_deg: 60.0
+    elevation_deg: -12.0
+    distance_factor: 1.0
+    note: the shade from below the bench on the far side, where its edges stand against the sky
+  - name: sunshield_closeup
+    look_at_fraction: [0.3, -0.364, 0.646]
+    azimuth_deg: 300.0
+    elevation_deg: 30.0
+    distance_factor: 0.45
+    note: the shade panel and its strut frame near
+  - name: bus_detail
+    look_at_fraction: [-0.1, 0.253, -0.246]
+    azimuth_deg: 60.0
+    elevation_deg: 20.0
+    distance_factor: 0.6
+    note: bus centre at fraction [-0.100, 0.253, -0.246]; the blanketed bus faces, the radiator panel and the wheel drums
+  - name: secondary_instrument_side
+    look_at_fraction: [0.0, 0.208, 0.518]
+    azimuth_deg: 90.0
+    elevation_deg: 35.0
+    distance_factor: 0.7
+    note: BAT shield centre at fraction [0.0, 0.208, 0.518]; the BAT's back wall with its radiator and the mask edge
+  - name: three_quarter_upper
+    look_at_fraction: [0.0, 0.0, 0.0]
+    azimuth_deg: 315.0
+    elevation_deg: 30.0
+    distance_factor: 1.1
+    note: the whole observatory from above on the shade side
+  - name: three_quarter_lower
+    look_at_fraction: [0.0, 0.0, 0.0]
+    azimuth_deg: 135.0
+    elevation_deg: -20.0
+    distance_factor: 1.1
+    note: the whole observatory from below on the BAT side
+  - name: array_antenna_side
+    look_at_fraction: [0.5, -0.1, -0.4]
+    azimuth_deg: 330.0
+    elevation_deg: -10.0
+    distance_factor: 0.9
+    note: a wing and the antenna masts under the bus (antenna centre at fraction [-0.002, -0.368, -0.892])
+  - name: approach
+    look_at_fraction: [0.0, 0.0, 0.0]
+    azimuth_deg: 270.0
+    elevation_deg: 10.0
+    distance_factor: 1.8
+    note: inspector approach toward the shade side at standoff distance

@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "target_swap_benchmark",
+ "source_script": "notebooks/syntheses/m3/target_swap_benchmark.py",
+ "proof_set": "target_swap_benchmark_full_cbb4ce",
+ "executed_utc": "2026-09-30T15:56:57Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "target_swap_benchmark.ipynb",
+   "sha256": "8a199549f908064a73a6d9dd86116b066d9d0e3b48a47456188c550b410741f6",
+   "bytes": 1277924,
+   "executed_source_sha256": "7b61b2e55d6746017a3b63f3ba30ff2a2b220c16abcdb5e54faf882baab1885a"
+  },
+  "html": {
+   "name": "target_swap_benchmark.html",
+   "sha256": "7eea9728f696f35bcaf6fcda6baecfe04c230fc70bba43566bb9de1610fd680b",
+   "bytes": 1648083,
+   "executed_source_sha256": "a7289e24b4dbc9ce303754adda6a9f0c3897a472c7f0c1f7b5bfe95fc0e96659"
+  },
+  "pdf": {
+   "name": "target_swap_benchmark.pdf",
+   "sha256": "c71308ed12666af2ace2b511372d3e7f99f681e7e56b9d8086b8785014775961",
+   "bytes": 1096941,
+   "executed_source_sha256": "bce304b5d701319c600876a22f996d8b688dd6ca6791fe2c6d588549fdbdf8e2"
+  }
+ }
+}

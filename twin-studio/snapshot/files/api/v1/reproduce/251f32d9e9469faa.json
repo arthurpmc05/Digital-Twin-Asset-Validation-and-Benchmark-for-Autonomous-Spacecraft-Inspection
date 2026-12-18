@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:12 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "raster_tradeoff_v1",
+  "study": "render_fidelity_regression",
+  "record": "records:runs/render_fidelity_regression/raster_tradeoff_v1__20261119T150809Z__member__a97125",
+  "sealed": true,
+  "manifest_sha256": "bfaa972eb1d0a042b35d21833d79e11044fe3e23cf88cab8dc43b87ce180dcb5",
+  "commit": "fdaa63afd7da49445f45f9486e027feb3a2bdc7d",
+  "protocol_sha256": "d3a6aa6adb09f69dc0379173d07df604f4698fe53fcd81a0a47a2d75b61a5c37",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

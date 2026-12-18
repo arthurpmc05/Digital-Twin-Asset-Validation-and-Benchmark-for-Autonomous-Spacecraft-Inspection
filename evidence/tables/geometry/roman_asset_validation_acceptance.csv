@@ -1,0 +1,7 @@
+id,verdict,criterion,measured
+AV-01,PASS,The release's scene root opens and every rule the engine holds ran on it,prims=338 meshes=52 rules=40 run=40 disabled=none
+AV-02,PASS,"Every finding of a predefined rule on the release is explained by the curated allowlist, with no unexplained failure beyond the configured count",findings=55 failures=43 explained=55 unexplained=0 unexplained_failures=0 max_errors=0
+AV-03,PASS,Every field of the scene contract the release ships passes on its scene root,checks=25 failed=0
+AV-04,PASS,"Every seeded defect is reported by the rule named for it on its defective stage and not on the clean stage, and no allowlist explains it",defects=7 rejected=7 clean_stage_findings=0
+AV-05,PASS,Every table reloads with the row count and digest its manifest row records,tables=5 all_match=True
+AV-06,PASS,No uncorrected memory error and no uncorrectable row remap appeared on the granted card during the run,uncorrected_start=0 uncorrected_end=0 remap_pending_end=No

@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "sph_crater_ule_v1",
+  "study": "semantics_zones_anomalies",
+  "record": "records:runs/semantics_zones_anomalies/sph_crater_ule_v1__20261111T181352Z__member__b3b571",
+  "sealed": true,
+  "manifest_sha256": "c4d0d1932df437fd06e9e3647d276524ec37404ad26dec9a97d60dae3a5166f2",
+  "commit": "a9698a9839ab6fdf31b604a74a0d86dc9a45dcaa",
+  "protocol_sha256": "8d38643be3605d946716c4b1f9db2eabeb1aabffab6322409e07e9dcaf5f81cb",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

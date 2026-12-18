@@ -1,0 +1,188 @@
+# Swift target layer: everything that names this observatory rather than the pipeline; overridable with DT_<NAME>.
+# The Neil Gehrels Swift Observatory is onboarded once of record as the Bring A Spacecraft demonstration,
+# from NASA's 3D Resources Swift.glb through the reference geometry layer of swift_reference_model_v1, under the component
+# mapping and the 0.19153 m per file unit scale the project team approved by picture. It is written to
+# target adapter schema v1.3: Swift's telescopes sit inside closed tubes, so the layer declares its optics absent, and it
+# flies in low Earth orbit, so it declares the leo regime with its cited orbit. Relative paths resolve against the package root.
+layer: target
+target: swift
+knobs:
+  TARGET_ID:
+    value: swift
+    note: target identity carried into run metadata and release manifests
+  TARGET_DISPLAY_NAME:
+    value: Neil Gehrels Swift Observatory
+    note: human-facing target name for reports and figures
+  RELEASE_NAME:
+    value: swift_inspect_scene_v1
+    note: the package name the Swift pipeline rebuild produces, the first of this target
+  RELEASE_POINTER_NAME:
+    value: swift_inspect_scene_v0.usd
+    note: the stable pointer name written beside a promoted package
+  REFERENCE_STAGE:
+    value: ${DT_RECORDS}/scene_reconstruction/swift_reference_model_v1__20261122T163754Z/attempt/outputs/reference/layers/geometry_v1.usda
+    note: the sealed reference geometry layer of swift_reference_model_v1, the raw GLB at the approved scale in the Z-up metre frame with one mesh per class and source part; NASA delivers no USD for Swift, so this layer is the comparison target as Roman's reference model is for V004
+  RAW_GLB:
+    value: ${DT_RAW}/swift_geometry/Swift.glb
+    note: NASA 3D Resources Swift.glb (April 15, 2025, NASA/Christopher R. Meaney), Draco-compressed, so the geometry stage decodes it before conversion
+  SHADING_NETWORK_JSON:
+    value: ${DT_RECORDS}/scene_reconstruction/swift_reference_model_v1__20261122T163754Z/attempt/outputs/reference/reports/shading_network_v1.json
+    note: material to mesh assignment of the reference layer, one record per source glTF material (56), none textured
+  SOURCE_IMAGES_DIR:
+    value: ${DT_RAW}/swift_geometry
+    note: Swift.glb embeds no image and its source folder ships none, so the texture stages find nothing to convert and say so
+  TEXTURE_GLOB:
+    value: '*.jpg,*.png'
+    note: the glTF image formats; the folder holds no match
+  TEXTURE_PATHTRACED_ROLES:
+    value: color,normal
+    note: the glTF roles a material library would bind if a map existed
+  TEXTURE_LEGACY_ROLES:
+    value: occlusion
+  MATERIAL_ROLE_TO_USDSHADE:
+    value: color:diffuseColor,normal:normal
+  MATERIAL_RAW_COLORSPACE_ROLES:
+    value: normal,metallic_roughness,occlusion
+  MATERIAL_NORMAL_ROLES:
+    value: ''
+    note: no height maps
+  MATERIAL_TANGENT_NORMAL_ROLES:
+    value: normal
+  RELEASE_PROVENANCE:
+    value: config/targets/swift/release_provenance.yaml
+    note: source, licence and intended use per package role
+  TAXONOMY:
+    value: config/targets/swift/taxonomy.yaml
+    note: semantic vocabulary with stable ids over the approved classes; zone ids shared with the other targets
+  SCENE_COMPONENTS:
+    value: config/targets/swift/scene_components.yaml
+    note: required hierarchy and safety regions with this target's floors
+  SUBTREE_SPEC:
+    value: config/targets/swift/subtree_spec.yaml
+    note: mesh-name rules over the reference layer, whose mesh names carry the approved class
+  SCENE_CONTRACT:
+    value: config/targets/swift/scene_contract.yaml
+    note: the Swift scene contract the labels and gate stages score against, one to one with the subtree specification
+  ASSEMBLY_CLASS_ORDER:
+    value: optical_bench,bat_detector_plane,bat_shield,bat_coded_mask,xrt,uvot,star_trackers,sun_shade,spacecraft_bus,reaction_wheels,radiators,antennas,solar_array_wing
+    note: the narrative build order of the assembly-steps figure, the instruments on the bench first
+  LABEL_COVERAGE_FLOOR:
+    value: 1.0
+    units: fraction
+  RESIDUAL_FRACTION_CEILING:
+    value: 0.2
+    units: fraction
+    note: the approved mapping classes every island (11,194 of 11,194 in the census of record), so the residual is zero; the ceiling is the other targets' so a claiming regression still fails
+  REFERENCE_DIMENSIONS:
+    value: config/targets/swift/reference_dimensions.yaml
+    note: published Swift dimensions with a citation per row
+  OPTICS_ABSENT_REASON:
+    value: the XRT and UVOT mirrors sit inside closed telescope tubes and the BAT is a coded-mask instrument, so the Swift model carries no primary mirror the twin rebuilds as a posable surface
+    note: target adapter schema v1.3 optics_absent; the optics keys below are null by that rule
+  PUBLISHED_PRIMARY_DIAMETER_M:
+    value: null
+    note: null under OPTICS_ABSENT_REASON; the UVOT's 30 cm primary (HEASARC Swift page) is inside its tube and not a rebuilt surface
+  SEGMENT_FLAT_TO_FLAT_M:
+    value: null
+    note: null under OPTICS_ABSENT_REASON
+  PRIMARY_MIRROR_SEGMENTS:
+    value: 0
+    units: prims
+    note: no primary mirror surface, so no posable segment
+  SUNSHIELD_LAYERS:
+    value: 0
+    units: prims
+    note: Swift has no layered sunshield; its narrow-field instrument sun shade is a panel structure declared in scene_components.yaml, and a zero floor keeps the layered-membrane gate from asserting hardware it does not carry
+  LOD_PROTECT_PATTERNS:
+    value: /World/BatCodedMask,/World/Xrt,/World/Uvot,/World/SolarArrayWing
+    note: the coded mask, the two telescope apertures and the cell faces are this target's optically critical surfaces
+  LOD_REQUIRE_PROTECTED:
+    value: /World/BatCodedMask,/World/Xrt,/World/Uvot,/World/SolarArrayWing
+  RIG_WORLD_PRIM:
+    value: /World
+    note: prim whose geometry subtrees define the rig envelope on the reference stage
+  RIG_EXCLUDE:
+    value: Camera,Light,env_light,_materials,Environment,FlightState,Looks
+    note: helper scopes excluded from the envelope; the reference layer keeps its preview materials under Looks
+  MASS_BUDGET:
+    value: config/targets/swift/mass_budget.yaml
+    note: the press kit's 1,470 kg distributed by hull-volume share, as no component mass is published in the held sources
+  OPTICAL_CONSTANTS_DIR:
+    value: ${DT_RAW}/env_lighting/optical_constants
+  REQUIRED_COATING_ELEMENTS:
+    value: Al,Si
+    note: aluminium behind the blankets and on the structure, silicon for the solar cells; no mirror coating is rebuilt
+  MIRROR_TABLE:
+    value: null
+    note: null under OPTICS_ABSENT_REASON
+  KAPTON_ALUMINIUM_TABLE:
+    value: Al_McPeak
+    note: aluminium backing of the gold Kapton blankets
+  MLI_ALUMINIUM_TABLE:
+    value: Al_McPeak
+  TRUSS_ALUMINIUM_TABLE:
+    value: Al_Mathewson
+  BUS_ALUMINIUM_TABLE:
+    value: Al_McPeak
+  BUS_SEMANTIC_CLASS:
+    value: spacecraft_bus
+  GLARE_NUMERATOR_CLASSES:
+    absent: Swift has no specular mirror class under OPTICS_ABSENT_REASON, so the glare ratio has no numerator; declared absent so the experiment default primary_mirror_segment never stands in
+  GLARE_DENOMINATOR_CLASSES:
+    value: spacecraft_bus,optical_bench
+  EPHEMERIS_DIR:
+    value: ${DT_RAW}/jwst_ephemeris
+    note: under the leo regime the JWST Horizons tables (id -170) are the reference object, whose sun-centred minus Earth-centred vector is the Earth's heliocentric state at each epoch; no Swift table is held
+  EPHEMERIS_EPOCH_UTC:
+    value: 2026-07-27T00:00:00
+    note: the programme epoch, shared with the other targets so cross-target renders carry the same sun distance
+  ORBIT_REGIME:
+    value: leo
+    note: target adapter schema v1.3 orbit_regimes
+  ORBIT_ENVIRONMENT:
+    value: config/targets/swift/orbit_environment.yaml
+    note: Swift's cited orbit elements, which bound the geocentre approximation and size the Earth in the sky
+  SOLAR_SPECTRUM_CSV:
+    value: ${DT_RAW}/env_lighting/solar/tsis1_hsrs.csv
+  STARMAP_DIR:
+    value: ${DT_RAW}/env_lighting/starmaps
+  LIGHTING_PRESETS:
+    value: config/targets/swift/lighting_presets.yaml
+  ZONE_KEEPOUT_ENVELOPE_RATIO:
+    value: 1.15
+    units: ratio
+    note: shared with the other targets because the safety concept is target-agnostic
+  ZONE_STANDOFF_ENVELOPE_RATIO:
+    value: 1.6
+    units: ratio
+  ZONE_CORRIDOR_ENVELOPE_RATIO:
+    value: 2.4
+    units: ratio
+  ZONE_SURVEY_ENVELOPE_RATIO:
+    value: 1.35
+    units: ratio
+    note: declared because the schema requires it; Swift declares no survey zone in scene_components.yaml, so no zone reads it
+  OWNERS:
+    value: config/targets/swift/owners.yaml
+  VALIDATOR_ALLOWLIST:
+    value: config/targets/swift/validator_allowlist.yaml
+    note: starts empty; entries land only with the run id that measured them
+  CAMERA_RIG_CONFIG:
+    value: config/targets/swift/camera_rig.yaml
+    note: the common twelve view names, each aimed at the Swift component nearest its role
+  APPEARANCE_SPEC:
+    value: config/targets/swift/appearance_spec.yaml
+  APPEARANCE_OPTICAL_CLASSES:
+    value: ''
+    note: no rebuilt optical surface
+  APPEARANCE_FACETING_CLASSES:
+    value: ''
+  APPEARANCE_FIXES:
+    value: config/targets/swift/appearance_fixes.yaml
+  APPEARANCE_GATE:
+    value: true
+  MATERIALS_SPEC_SCHEMA:
+    value: 2
+  PARAMETRIC_PARTS:
+    value: ''
+    note: no part is authored; the model carries the configuration

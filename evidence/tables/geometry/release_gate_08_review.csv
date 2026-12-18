@@ -1,0 +1,7 @@
+telescope,release,evaluation_utc,evaluation,review_green,review_criteria_failed,reviewed_layers_identical_to_the_release,reviewed_layers,review_run_utc,verdict
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,True,none,15,15,20261201T141914Z,PASS
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,True,none,15,15,20261201T141914Z,PASS
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,True,none,15,15,20261201T141914Z,PASS
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,True,none,15,15,20261130T172150Z,PASS
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,True,none,15,15,20261130T172150Z,PASS
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,True,none,15,15,20261130T172150Z,PASS

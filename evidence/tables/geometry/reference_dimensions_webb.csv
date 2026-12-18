@@ -1,0 +1,7 @@
+reference,measure,published_m,expected_m,deviation_explained,frame,published_state,model_state,members,measured_m,measured_low_m,measured_high_m,ratio_published,ratio_expected,within_tolerance,axis
+primary_mirror_widest_point_m,extent_rank,6.6,6.6,False,"stage world axes, Z up",deployed,deployed,18,6.562229099514882,6.562229099514882,6.562229099514882,0.9942771362901337,0.9942771362901337,True,Z
+primary_mirror_effective_diameter_m,bracket,6.5,6.5,False,"stage world axes, Z up",deployed,deployed,18,,6.0737044071435164,6.562229099514882,,,True,Y..Z
+primary_mirror_segment_flat_to_flat_m,extent_rank,1.32,1.32,False,"stage world axes, Z up",deployed,deployed,18,1.3107919904891827,1.3107919904891827,1.3107919904891827,0.9930242352190778,0.9930242352190778,True,Z
+sunshield_length_m,plane_extent,21.197,21.197,False,"layer 1 in its own plane, the principal axes of its world vertices with e1 the longest in-plane axis",deployed,deployed,2,21.197408542112672,21.197408542112672,21.197408542112672,1.000019273581765,1.000019273581765,True,plane_e1
+sunshield_width_m,plane_extent,14.162,14.162,False,"layer 1 in its own plane, e2 the second principal in-plane axis of its world vertices",deployed,deployed,2,14.162002956476597,14.162002956476597,14.162002956476597,1.000000208761234,1.000000208761234,True,plane_e2
+observatory_height_m,axis_extent,8.0,12.0328,True,"stage world axes, Z up",not stated by the source,deployed,19,12.03284674855635,12.03284674855635,12.03284674855635,1.5041058435695438,1.000003885093773,True,Z

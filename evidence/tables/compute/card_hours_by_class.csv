@@ -1,0 +1,15 @@
+class,pool,jobs,card_hours,earlier_card_hours,usd_cloud_equivalent,kind_of_work,kind_bar
+not_passed,aws,130,160.52546006944442,0.0191666666666666,539.8663852687499,Reached its end with no passed result on record,"a job that reached its end, or made a run, with no full-mode run of its own whose acceptance record is green"
+check,local,19,9.848038194444444,7.4221875,33.1201342125,Reference checks,"a job of an attempt a reference check names, with a full-mode run whose acceptance record is green, or that reached its end in an attempt with no acceptance record"
+test,local,730,31.22151041666666,0.310234375,105.00168611250002,Declared tests and sizing,"a job named as a declared test, a test-mode run of the job, or an attempt whose every run is in test mode"
+superseded,local,146,41.81065104166668,1.5737760416666666,140.61423673125,"Archived, then replaced","a full-mode run of the job with a green acceptance record, in a sealed attempt no current result names"
+in_force,local,421,45.62705729166665,0.1258333333333333,153.44926891874996,Behind a result in force,"a job of an attempt a result in force names, with a full-mode run whose acceptance record is green, or that reached its end in an attempt with no acceptance record"
+superseded,aws,1,0.0730555555555555,0.0,0.2456945999999999,"Archived, then replaced","a full-mode run of the job with a green acceptance record, in a sealed attempt no current result names"
+not_passed,local,1164,158.63046006944438,4.780833333333332,533.4932728687502,Reached its end with no passed result on record,"a job that reached its end, or made a run, with no full-mode run of its own whose acceptance record is green"
+ended_early,aws,101,67.91833333333331,45.78180555555556,228.4175052,Ended before its end,a job that stopped before the scheduler's end state and made no run of its own
+trial_run,aws,1,8.783055555555556,0.0,29.5384698,"Passed, never archived","a full-mode run of the job with a green acceptance record, in an attempt that was never sealed"
+ended_early,local,424,75.67328993055555,7.076336805555555,254.49835483125003,Ended before its end,a job that stopped before the scheduler's end state and made no run of its own
+trial_run,local,231,9.30658854166667,0.13484375,31.299174056250006,"Passed, never archived","a full-mode run of the job with a green acceptance record, in an attempt that was never sealed"
+in_force,aws,18,61.14472222222223,0.9702777777777778,205.6370382,Behind a result in force,"a job of an attempt a result in force names, with a full-mode run whose acceptance record is green, or that reached its end in an attempt with no acceptance record"
+check,aws,4,1.6402777777777775,0.0,5.516451,Reference checks,"a job of an attempt a reference check names, with a full-mode run whose acceptance record is green, or that reached its end in an attempt with no acceptance record"
+test,aws,105,29.408246527777774,0.1336111111111111,98.9034620625,Declared tests and sizing,"a job named as a declared test, a test-mode run of the job, or an attempt whose every run is in test mode"

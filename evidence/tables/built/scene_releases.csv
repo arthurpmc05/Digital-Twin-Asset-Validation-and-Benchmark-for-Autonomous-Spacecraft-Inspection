@@ -1,0 +1,3 @@
+telescope,release,files,bytes,stage_prims,contract_checks,contract_failures,acceptance_dimensions,acceptance_dimensions_passing,source_commit_state
+webb,jwst_inspect_scene v7,498,3111721102,5568,20,0,9,9,unmerged
+roman,roman_inspect_scene v9,493,3149673016,338,25,0,9,9,on_main

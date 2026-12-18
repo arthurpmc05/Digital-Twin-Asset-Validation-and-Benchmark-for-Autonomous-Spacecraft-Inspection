@@ -1,0 +1,23 @@
+{
+ "file": "images/webb_surface_temperature.png",
+ "sha256": "7177fea969bea6f08123dd234d78c6cc55e553030be209b1b3efcd270c97ea73",
+ "bytes": 850314,
+ "kind": "data rendering",
+ "subject": "modelled surface temperature of the Webb twin, Sun side from below",
+ "scene": "Webb twin with its per-face thermal state",
+ "camera": "presentation camera, not an inspector thermal camera",
+ "renderer": "mesh ray cast of the per-face temperature, primary visibility, no shading",
+ "pixels": "3840x2160",
+ "mean_luma_8bit": 42.0,
+ "share_darker_than_10_of_255": 0.0,
+ "bytes_are": "the source file's own bytes",
+ "metadata": "none in the source file",
+ "source_kind": "sealed run record",
+ "source": "reuse_reproduction / ts2_media_v1 / 20261203T201245Z / 3db13b",
+ "source_file": "outputs/thermal/jwst/thermal_jwst_sun_side_below.png",
+ "source_sha256": "7177fea969bea6f08123dd234d78c6cc55e553030be209b1b3efcd270c97ea73",
+ "source_manifest_sha256": "56ba8fee7b465e2fbc8e0cd2481970e7d143c36fbef35f6b9fc75570e3addb55",
+ "credit": "Geometry derived from NASA's James Webb Space Telescope model (NASA, public domain).",
+ "licence_class": "scene content",
+ "caveat": "A modelled steady state from our radiative model, not flight telemetry. The colour scale is the one drawn in the picture."
+}

@@ -1,0 +1,8 @@
+telescope,release,evaluation_utc,evaluation,frames,glare_shift_stops,tolerance_stops,shift_over_tolerance,repeat_of_the_baseline_stops,worst_stratum,verdict_basis,verdict
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,36,0.07387326932135756,0.002013304800287266,36.7,0.0,mirror_specular,expected_change,PASS
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,36,0.0738744552167889,0.002013304800287266,36.7,0.0,mirror_specular,expected_change,PASS
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,36,0.07387275334539484,0.002013304800287266,36.7,0.0,mirror_specular,expected_change,PASS
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,36,-3.1985657784818535,0.002013304800287266,1588.7,0.0,sunshield_backlit,expected_change,PASS
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,36,-3.1985657784818535,0.002013304800287266,1588.7,0.0,sunshield_backlit,expected_change,PASS
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,36,-3.1985657784818535,0.002013304800287266,1588.7,0.0,sunshield_backlit,expected_change,PASS
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,36,-3.5475059073807116,0.002013304800287266,1762.0,7.047538308392802e-15,sunshield_backlit,expected_change,PASS

@@ -1,0 +1,4 @@
+id,view,criterion,detected,configured,passed
+PV-02,J4,"registered held-out measure, unchanged: Reconstructed Twin silhouette overlap with the photograph under the photo-matched lighting (S2R-02), read from the run of record",0.7837,0.9,False
+PV-07,J4,"amendment A6: Reconstructed Twin labelled mirror mask overlap with the NASA model's at the held-out camera under the photo-matched lighting; agreement between two models, not a test against the hardware",1.0,0.9,True
+PV-07 inputs,J4,every buffer read matches its pin in the experiment definition,True,True,True

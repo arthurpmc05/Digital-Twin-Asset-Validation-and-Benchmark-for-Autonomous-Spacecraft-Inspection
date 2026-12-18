@@ -1,0 +1,23 @@
+{
+ "file": "images/webb_damage_gallery.png",
+ "sha256": "c158f6c9b9d790acd8d99f1faf7d5fa4ee09ea35ea8e314aca697c97352560bb",
+ "bytes": 851564,
+ "kind": "figure",
+ "subject": "a crater, a perforation and a tear on Webb, each healthy, damaged and as a difference",
+ "scene": "jwst_anomaly_scenes v6.1, combined scene; the crater row under the Sun preset mirror_specular, a diagnostic stress lighting that Webb cannot fly, and the perforation and tear rows under the preset sunshield_backlit",
+ "camera": "magnified diagnostic view, not the inspector camera, as the figure states",
+ "renderer": "path traced; healthy and damaged share one display stretch",
+ "pixels": "2676x1682",
+ "mean_luma_8bit": 35.2,
+ "share_darker_than_10_of_255": 0.0942,
+ "bytes_are": "the source pixels written again as a PNG without metadata; pixel values identical to the source",
+ "metadata": "removed on re-encoding: tEXt:Software",
+ "source_kind": "published release",
+ "source": "jwst_anomaly_scenes v6.1",
+ "source_file": "atlas/damage_gallery.png",
+ "source_sha256": "1b6d8ad233b7a5f4fc66f16971ff11a97af1ffd586c6fea47e6b21b676f491d4",
+ "source_manifest_sha256": "77478eb6265b7cc6db8bf4608a69804ee9367bc8955aa8d51e02f952d31dffa1",
+ "credit": "Geometry derived from NASA's James Webb Space Telescope model (NASA, public domain).",
+ "licence_class": "scene content",
+ "caveat": "Diagnostic views are closer than any inspection station; visibility through the inspector's cameras is reported separately. The crater row is lit by the Sun preset mirror_specular, a diagnostic stress lighting that Webb cannot fly; the perforation and tear rows by the preset sunshield_backlit, whose Sun in the published Webb releases lights Webb at an attitude it cannot take, its roll outside the allowed roll (docs/results.md, section 2.6)."
+}

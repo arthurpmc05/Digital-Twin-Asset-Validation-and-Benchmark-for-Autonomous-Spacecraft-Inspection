@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Digital Twin Asset Validation and Benchmark for Autonomous Spacecraft Inspection"
+abstract: "OpenUSD digital twins of the James Webb Space Telescope and the Nancy Grace Roman Space Telescope with the release checks run on them, a simulated inspection vehicle, authored damage and thermal states, and three rendering paths, with the evidence tables, executed notebooks and verification code behind every reported number. All results are simulation results."
+authors:
+  - family-names: Perotti
+    given-names: Arthur
+    email: contact@arthurperotti.io
+    affiliation: "Harvard Extension School"
+  - family-names: Maciejewski
+    given-names: Michal
+    affiliation: "Harvard Extension School"
+  - family-names: Daingade
+    given-names: Swapnil
+    affiliation: "Harvard Extension School"
+  - family-names: Shen
+    given-names: Chenchen
+    affiliation: "Harvard Extension School"
+  - family-names: Kavatkar
+    given-names: Seema
+    affiliation: "Harvard Extension School"
+  - family-names: Baral
+    given-names: Sarthak
+    affiliation: "Harvard Extension School"
+contact:
+  - family-names: Perotti
+    given-names: Arthur
+    email: contact@arthurperotti.io
+repository-code: "https://github.com/arthurpmc05/Digital-Twin-Asset-Validation-and-Benchmark-for-Autonomous-Spacecraft-Inspection"
+identifiers:
+  - type: url
+    value: "https://gitlab.com/arthurpmc5/digital-twin-asset-validation-and-benchmark-for-autonomous-spacecraft-inspection"
+    description: "Mirror of the repository"
+keywords:
+  - OpenUSD
+  - digital twin
+  - spacecraft inspection
+  - rendering fidelity
+  - path tracing
+  - reproducibility
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+  - CC-BY-NC-4.0

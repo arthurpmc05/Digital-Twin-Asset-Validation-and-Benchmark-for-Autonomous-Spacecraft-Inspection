@@ -1,0 +1,23 @@
+{
+ "file": "images/hero_webb_primary_mirror_telephoto_camera.png",
+ "sha256": "fea37ce8cd1d61ad5719b79f51bb7c69c12d79e38b4c8b6f9ec4629ce4f85c7f",
+ "bytes": 1375710,
+ "kind": "frame through an inspector instrument",
+ "subject": "Webb primary mirror edge, three gold segments beside the stray-light baffle and a secondary-mirror support strut, from a keep-out station",
+ "scene": "jwst_inspect_scene v7 with inspector release 4 and its four floodlights and four spotlights on, lighting preset sunshield_backlit",
+ "camera": "inspector telephoto camera (port), 2464 by 2056 pixels, 150 mm lens",
+ "renderer": "the three launches the frame sums (the preset's Sun, the floodlights and the spotlights) each read back path tracing at 1024 samples per pixel, the denoiser on and the path-tracing result cache on",
+ "pixels": "2464x2056",
+ "mean_luma_8bit": 79.89,
+ "share_darker_than_10_of_255": 0.019,
+ "bytes_are": "the source file's own bytes",
+ "metadata": "none in the source file",
+ "source_kind": "sealed run record",
+ "source": "materials_radiometry / lookdev_review_v1 / 20261201T134921Z / 00d826",
+ "source_file": "outputs/full_20261130T075956Z/closeup_mirror_edge/sunshield_backlit/all_lights/healthy__PortTelephoto__all_lights.png",
+ "source_sha256": "fea37ce8cd1d61ad5719b79f51bb7c69c12d79e38b4c8b6f9ec4629ce4f85c7f",
+ "source_manifest_sha256": "3640885ff9a5861e3a4d579e8e5deb7048720b4ae59a6a3a7b9f6676eb206862",
+ "credit": "Geometry derived from NASA's James Webb Space Telescope model (NASA, public domain).",
+ "licence_class": "scene content",
+ "caveat": "A simulated frame of the digital twin, not a photograph of the observatory. No telescope part in the frame is directly sunlit. Of the light on the gold, 0.66 is the floodlights', 0.01 the spotlights' and 0.33, a third, is sunlight reflected off the inspection vehicle: hiding the vehicle in the navigation view from the same station removed the Sun's light on the mirror, a test not repeated through the telephoto camera. That Sun is the preset sunshield_backlit's, which lights Webb at an attitude it cannot take: 133.97 degrees from the boresight, inside the field of regard, but at a roll of -26.87 degrees, outside the allowed roll (docs/results.md, section 2.6); it is corrected in release 7.1, not yet published, and this frame was not rendered under the corrected Sun. One exposure, rendered before the inspector's two-exposure bracketing was adopted. The baffle, the strut and a small block behind the segments are flat-shaded without surface texture."
+}

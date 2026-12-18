@@ -1,0 +1,1 @@
+var e=()=>Promise.reject(Error(`Read-Only: this copy holds no live view.`)),t={DIRECT:`direct`},n={DEBUG:`debug`,INFO:`info`,WARN:`warn`,ERROR:`error`},r={connect:e,terminate:()=>Promise.resolve()};export{r as AppStreamer,n as LogLevel,t as StreamType};

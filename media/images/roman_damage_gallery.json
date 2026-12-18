@@ -1,0 +1,23 @@
+{
+ "file": "images/roman_damage_gallery.png",
+ "sha256": "69fb5b6cb92b3d3f766421f4559bfc30c385ec9b4fe08f20104de151a5bfea67",
+ "bytes": 833810,
+ "kind": "figure",
+ "subject": "one damage of each drawn family on Roman: healthy, damaged and difference",
+ "scene": "roman_anomaly_scenes v1, combined scene; the perforation and blanket rows under the Sun preset mirror_specular, a diagnostic stress lighting that Roman cannot fly, and the crater row under the preset sunshield_backlit, whose Sun in the published Roman releases lies outside Roman's field of regard",
+ "camera": "magnified diagnostic view, not the inspector camera, as the figure states",
+ "renderer": "path traced; healthy and damaged share one display stretch",
+ "pixels": "2652x1715",
+ "mean_luma_8bit": 53.31,
+ "share_darker_than_10_of_255": 0.0999,
+ "bytes_are": "the source pixels written again as a PNG without metadata; pixel values identical to the source",
+ "metadata": "removed on re-encoding: tEXt:Software",
+ "source_kind": "published release",
+ "source": "roman_anomaly_scenes v1",
+ "source_file": "atlas/damage_gallery.png",
+ "source_sha256": "971877f5d7353a36ee11f22fd3a6a7bff497624323f2565d156cbac683251f2f",
+ "source_manifest_sha256": "30f58c04d65e045e3bf15d66b147e753182f19edd33ceeceab5e2941f2a14594",
+ "credit": "Geometry derived from NASA's Nancy Grace Roman Space Telescope model (NASA, public domain).",
+ "licence_class": "scene content",
+ "caveat": "Diagnostic views are closer than any inspection station; visibility through the inspector's cameras is reported separately. Its lighting is one Roman cannot fly: the perforation and blanket rows are lit by the Sun preset mirror_specular, a diagnostic stress lighting, and the crater row by the preset sunshield_backlit, whose Sun in the published Roman releases lies outside Roman's field of regard (docs/results.md, section 2.7)."
+}

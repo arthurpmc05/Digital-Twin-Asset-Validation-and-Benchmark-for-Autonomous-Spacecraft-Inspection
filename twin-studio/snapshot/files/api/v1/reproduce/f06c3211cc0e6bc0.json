@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:12 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "lumped_thermal_v1",
+  "study": "materials_radiometry",
+  "record": "records:runs/materials_radiometry/lumped_thermal_v1__20261116T050932Z__member__9adc31",
+  "sealed": true,
+  "manifest_sha256": "a5c59b5e4d25027a460913de7b30b5595c008f7281b3821c32209a371cc2e26c",
+  "commit": "d894345fa105ccb546654121a913ef1776f30771",
+  "protocol_sha256": "407bb4018c04ed21c95a4e1217c558f6852348c65c3cce06b85870e0f01629dd",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

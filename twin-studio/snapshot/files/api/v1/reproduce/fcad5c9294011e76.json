@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:09 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "final_scene_golden_gate_v1",
+  "study": "reuse_reproduction",
+  "record": "records:runs/reuse_reproduction/final_scene_golden_gate_v1__20261112T202056Z__member__5c0acf",
+  "sealed": true,
+  "manifest_sha256": "64e0782f4d481fe3906b36087ce3f0926d19d1c5718a1c95db463556534c81c6",
+  "commit": "ad1fa3fbec4dc70ac0e9fdf5d3ce6371f69768c4",
+  "protocol_sha256": "689f73404295b007b2cedf0b8161f87fe60a5658d679dea38b14fb37a41d0de5",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

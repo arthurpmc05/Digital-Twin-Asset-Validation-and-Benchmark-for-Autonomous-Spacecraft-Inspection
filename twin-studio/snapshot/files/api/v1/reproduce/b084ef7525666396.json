@@ -1,0 +1,19 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "flight_films_v1",
+  "study": "reuse_reproduction",
+  "record": "records:runs/reuse_reproduction/flight_films_v1__20261208T033212Z__member__4940ee",
+  "sealed": true,
+  "sealed_utc": "2026-12-09T06:01:37.243443+00:00",
+  "manifest_sha256": "6604d81183dce4173d8a42ea85c2f76bf507a6e4535526df7cbb78586769bbbf",
+  "commit": "d89cc1282887f7347f70b493237a1bc7d05495b0",
+  "protocol_sha256": "45b93a70e45e4dfb10a954522628e0b0640396a3ec1cb4386278c5a2cc89dc50",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

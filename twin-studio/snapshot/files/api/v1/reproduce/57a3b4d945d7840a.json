@@ -1,0 +1,242 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "evidence library",
+  "sources": [
+    {
+      "path": "assets:CURRENT.csv",
+      "sha256": "5d1e0a5f1cede599e3670ce427d01a6f652870da7ff6aca0b5df0955255658d5",
+      "bytes": 10323
+    },
+    {
+      "path": "assets:INDEX.csv",
+      "sha256": "1dbfb60677adab89880e1456d7da896cc40a4b6beec26f7668eccf7fac87884c",
+      "bytes": 128437
+    },
+    {
+      "path": "research/claims_registry_v4.yaml",
+      "sha256": "c30050c0756327b2d70cb97eae1f6a355e09cc113bc62e5eb03792492de546ea",
+      "bytes": 70246
+    },
+    {
+      "path": "config/storyline_v1.yaml",
+      "sha256": "879615ecbe0ebe97fed63c211f314c2b4af56d4dbbfc0e47a133a46fcd871f09",
+      "bytes": 21257
+    },
+    {
+      "path": "config/presets_v1.yaml",
+      "sha256": "a8fe053a6dda92032c160e9888f63da0270bf0304b3d493b34e5034721475c16",
+      "bytes": 27491
+    },
+    {
+      "path": "config/lanes_v1.yaml",
+      "sha256": "4529da42b731c550a8cc9b837264d03068f6861e439496378801853778884be4",
+      "bytes": 4340
+    },
+    {
+      "path": "config/display_names_v1.yaml",
+      "sha256": "7527fa32ee37d9c866cfaa7aef6c60adb210dbfbf04a7d8c97958b76c3f6ddaa",
+      "bytes": 57549
+    },
+    {
+      "path": "config/story_v1.yaml",
+      "sha256": "8b7531b24b77782bcb3a34e2295972718896394df227d717ae9b8ce7107911ef",
+      "bytes": 42693
+    },
+    {
+      "path": "research/registry.yaml",
+      "sha256": "d7c66a8c29f9f66d610f9dc350c76d90acee4c27d08ce2ae80264a09ad698bce",
+      "bytes": 17750
+    },
+    {
+      "path": "withheld",
+      "sha256": "171f288b1068bfbbd62247e47858e0a705c4174caf53ccdce05d6bee468f61a5",
+      "bytes": 1713843
+    },
+    {
+      "path": "assets:digital_twin/problem_statement_tracker/versions/2026-11-02_r3/tracker.yaml",
+      "sha256": "7c0b3f4c0be21c53391a045d61e34dfdcac7ad6db935914a172eba0557d6c227",
+      "bytes": 96415
+    }
+  ],
+  "tables": {
+    "claim_evidence": {
+      "rows": 103,
+      "sha256": "554dc8bde38e6866be0e7df76bc001855c55b164cc9effadd6ab01bbf54cda1a"
+    },
+    "claims": {
+      "rows": 32,
+      "sha256": "1f43e1a2a4ac976045fff85769d87f27e447cfdbae0de12a544dd98e5049a1b5"
+    },
+    "compute_experiments": {
+      "rows": 142,
+      "sha256": "2e6852f1065fdb5b8af701a98d6d04a9f86ccfba96d1fd5622f43171a68cf85f"
+    },
+    "compute_jobs": {
+      "rows": 1140,
+      "sha256": "5266c22137c7e113a986cd97b01233642f26d0e7bf05fa431d9f534c8acedf0c"
+    },
+    "criteria": {
+      "rows": 6550,
+      "sha256": "87377669b6fb3879131443fc4e01e821f0fa9e98567c6ae35791346ea4417db8"
+    },
+    "damage_library": {
+      "rows": 23,
+      "sha256": "361150b9a30cc458c02e21105e50eb52021c4b3eb8a6d050e063b8457290d57d"
+    },
+    "display_names": {
+      "rows": 389,
+      "sha256": "4933f218ffc600dbb9d84c45c58839ef81528bc6d6fc858da46e61907c3bee1d"
+    },
+    "experiments": {
+      "rows": 232,
+      "sha256": "304234fb7f6ba093e54ca8f3001f4ab17e0bc60b459d5855303280ae442ec583"
+    },
+    "gates": {
+      "rows": 36,
+      "sha256": "cb944a6142feddefb5e44013ffc621177a25d11face0e4240fb1c5971fc046c2"
+    },
+    "hypotheses": {
+      "rows": 6,
+      "sha256": "28074bcf1ef768eb283bdadee6d2476c795ac406c9e16cd2f781eb57db28140f"
+    },
+    "inventory_components": {
+      "rows": 238,
+      "sha256": "9d46793e1bcebc69e68871d577f24e155b85178365e483ab84595aaed76b53a1"
+    },
+    "inventory_layer_changes": {
+      "rows": 265,
+      "sha256": "70b2ea030ee60da09d29b8bc10976e4d311ab73bb0b1b6d8a3383107be71deda"
+    },
+    "inventory_layers": {
+      "rows": 279,
+      "sha256": "8de83ed6f417d120b754fd25f818f52b81063b2de32093874902f1901357b4eb"
+    },
+    "inventory_material_parameters": {
+      "rows": 15940,
+      "sha256": "8f9005e5543adf8916ef15f4b48ae162262319a22b58aa39af20dcf12fa5da18"
+    },
+    "inventory_materials": {
+      "rows": 1393,
+      "sha256": "184daf104058715349b7466638d8917b36e7b325368aeaa6fb49c2dea6c87397"
+    },
+    "inventory_opinions": {
+      "rows": 66637,
+      "sha256": "bfceda105b046721be9d13c93a2a7ce19d7fb018f85cc67740148d0d18b018e8"
+    },
+    "inventory_parts": {
+      "rows": 15849,
+      "sha256": "4c44991efc50863acc305556d96d639c7d4723afcf39e38ca6962ef9a4eef940"
+    },
+    "inventory_releases": {
+      "rows": 17,
+      "sha256": "ae0df2e33b74ea115480e449af5d1f371c0d84e880115ac648522638a9670deb"
+    },
+    "inventory_source_beside_twin": {
+      "rows": 1775,
+      "sha256": "d5c1491f3606ff7b6d43c51b952c68f0910e994eff46ef3dd03066b0f441bcb2"
+    },
+    "inventory_source_materials": {
+      "rows": 77,
+      "sha256": "22eb238b6085e573636aaa2bd40696e6249fe85e97ad0adfa81ac7a6625c6984"
+    },
+    "inventory_textures": {
+      "rows": 200,
+      "sha256": "3a1034151cb1170ee07f15f6e1c92605d0759db2144d81f05b25f5680ee021f6"
+    },
+    "lane_cost": {
+      "rows": 10,
+      "sha256": "32e1a4023c9745aee8d22cf1369e07021552c997d57e8d948aec95e0e5f1bb4c"
+    },
+    "lane_coverage": {
+      "rows": 6,
+      "sha256": "7f0c516ac4e07f7efb01f528dbaaebfd18ed2c3df122b9d60708f0edd8981f60"
+    },
+    "lane_frames": {
+      "rows": 432,
+      "sha256": "d0d9e2d2fe0885524de00871fd423716609e6988592a8bf131065acd00ce643f"
+    },
+    "lane_metrics": {
+      "rows": 12360,
+      "sha256": "7ae0885d416832ce590d25150b4cb639a576f30a9dda8f5e5fbe47fd307c7801"
+    },
+    "lane_runs": {
+      "rows": 2,
+      "sha256": "71e73602c8accdae3a1102144b9179adff53c358d575a8372d24620b15841cec"
+    },
+    "lane_views": {
+      "rows": 360,
+      "sha256": "73cbe67f6f7a7e0c2813b8ab6ba943d595b8f8b12920a81cc532e95a3a079aa7"
+    },
+    "lessons": {
+      "rows": 25,
+      "sha256": "3afa506d89e588446c6625c6c01dbdd351d51483e593fd8b08f1170c04fbac1e"
+    },
+    "media": {
+      "rows": 194,
+      "sha256": "497452ffe3f8db45e114e2b4cf0d99d01444be1f4631fc2c7746c1c503f5e11b"
+    },
+    "photo_validation": {
+      "rows": 8,
+      "sha256": "8376f97daaa69ba267c675f88dda1b045d50e2b45e4f9c937bd3fd9fc54eb4a0"
+    },
+    "pins": {
+      "rows": 39,
+      "sha256": "a36b4e92a8287db5bc51a8dbc8eb7064a5b8e247eb647380464fa896af2ce5c7"
+    },
+    "preset_env": {
+      "rows": 129,
+      "sha256": "806a53e7a22cc0a5ec75892159cbbbbcea3d2181bf4725ad3a7316e3e622a622"
+    },
+    "presets": {
+      "rows": 34,
+      "sha256": "efae2c096acd2f2fcaa43409b395a667edbb412ce4297052b4e73b69b6d40df6"
+    },
+    "prices": {
+      "rows": 6,
+      "sha256": "1b14d26ad6611007cf322a52be8c013a168bf28f5e92291d64023a31c3d7dc7a"
+    },
+    "questions": {
+      "rows": 41,
+      "sha256": "13270523a5fd9076102e8e9a7bd3d89738cba4daa26de47abc939145b8c83b61"
+    },
+    "records": {
+      "rows": 1419,
+      "sha256": "45db5c6c247334648445791ebe21f59df3e2741098ac91dbd0e3bccc1d26b42c"
+    },
+    "reference_checks": {
+      "rows": 23,
+      "sha256": "98000cc6291ed626e08a6b2cd7f2503ba3238062f449c7c35609a46ac05459b4"
+    },
+    "runs": {
+      "rows": 1482,
+      "sha256": "d61c91211046e2a56e066fc0081de1062076a3b83e5074cdedbe0c5d43925798"
+    },
+    "stage_links": {
+      "rows": 256,
+      "sha256": "b7b2db2d7630c6bbc98b75cf3e1eba805ad4bbf673a5fdd7fbe1ee740456fc14"
+    },
+    "stages": {
+      "rows": 14,
+      "sha256": "c3fa54c49c433206933dfc552c9a7e33c4f689a44bc76040c1d0090e1cdce588"
+    },
+    "targets": {
+      "rows": 2,
+      "sha256": "ff95f612da74e81ffb5d930148dfae5e452e93253776cb8e5ff2cf128794995a"
+    },
+    "thresholds": {
+      "rows": 20,
+      "sha256": "68f67fa677087ffb80616d0d99c3bfc5df8a5cdb4f42e3e77fa37dc9d22d05c9"
+    },
+    "versions": {
+      "rows": 160,
+      "sha256": "d0b0ee0e39c77e685764a6f822ad0df100aed7521b3e92aed8aa1c334b813a80"
+    }
+  },
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

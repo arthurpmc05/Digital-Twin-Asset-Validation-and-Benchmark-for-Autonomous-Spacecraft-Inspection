@@ -1,0 +1,8 @@
+band,f_number,focal_length_m,focus_distance_m,name,pixel_pitch_m,reference_hardware,resolution_pixels,role
+visible,8.0,0.016,20.0,PortNavigation,3.45e-06,Allied Vision Alvium 1800 U-507 global shutter and Edmund Optics 16 mm C Series C-mount reference lens,"[2464, 2056]",navigation
+visible,8.0,0.016,20.0,StarboardNavigation,3.45e-06,Allied Vision Alvium 1800 U-507 global shutter and Edmund Optics 16 mm C Series C-mount reference lens,"[2464, 2056]",navigation
+visible,4.0,0.15,20.0,PortTelephoto,3.45e-06,telephoto_150mm_f4,"[2464, 2056]",inspection_telephoto
+visible,4.0,0.15,20.0,StarboardTelephoto,3.45e-06,telephoto_150mm_f4,"[2464, 2056]",inspection_telephoto
+lwir,1.0,0.014,8.0,UpperLWIR,1.2e-05,lwir_boson640_14mm,"[640, 512]",thermal
+lwir,1.0,0.014,8.0,LowerLWIR,1.2e-05,lwir_boson640_14mm,"[640, 512]",thermal
+lwir,1.05,0.0728,22.0,ZoomLWIR,1.2e-05,FLIR Boson 640 with the 72.8 mm 20640A006 lens,"[640, 512]",thermal_zoom

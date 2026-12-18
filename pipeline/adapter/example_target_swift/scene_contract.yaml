@@ -1,0 +1,98 @@
+# The scene contract the Swift rebuild is scored against, mirroring the frozen v1 schema so the same contract
+# validator reads every target. Components map one to one onto the subtree specification's prims; there is no
+# primary_mirror_segments or sunshield_layers component because the layer's shape bars for them are zero.
+schema_version: scene_contract_v1
+authored_by_run: swift_source_census_v1__20261122T010251Z
+plan_revision: swift_target_v1
+stage:
+  up_axis: Z
+  meters_per_unit: 1.0
+  default_prim: World
+components:
+- name: spacecraft_bus
+  pattern: /SpacecraftBus
+  count: 1
+  compare: at_least
+  type: ''
+- name: optical_bench
+  pattern: /OpticalBench
+  count: 1
+  compare: at_least
+  type: ''
+- name: solar_array_wing
+  pattern: /SolarArrayWing
+  count: 1
+  compare: at_least
+  type: ''
+- name: bat_coded_mask
+  pattern: /BatCodedMask
+  count: 1
+  compare: at_least
+  type: ''
+- name: bat_shield
+  pattern: /BatShield
+  count: 1
+  compare: at_least
+  type: ''
+- name: bat_detector_plane
+  pattern: /BatDetectorPlane
+  count: 1
+  compare: at_least
+  type: ''
+- name: xrt
+  pattern: /Xrt
+  count: 1
+  compare: at_least
+  type: ''
+- name: uvot
+  pattern: /Uvot
+  count: 1
+  compare: at_least
+  type: ''
+- name: star_trackers
+  pattern: /StarTrackers
+  count: 1
+  compare: at_least
+  type: ''
+- name: sun_shade
+  pattern: /SunShade
+  count: 1
+  compare: at_least
+  type: ''
+- name: radiators
+  pattern: /Radiators
+  count: 1
+  compare: at_least
+  type: ''
+- name: antennas
+  pattern: /Antennas
+  count: 1
+  compare: at_least
+  type: ''
+- name: reaction_wheels
+  pattern: /ReactionWheels
+  count: 1
+  compare: at_least
+  type: ''
+labels:
+  attribute: semantic:class
+  applies_to_types:
+  - Mesh
+  min_coverage: 1.0
+residual:
+  attribute: semantic:class
+  residual_class: unclassified_structure
+  max_fraction: 0.2
+references:
+  max_unresolved: 0
+  note: the reference layer binds preview surfaces and names no external module
+zones:
+- name: approach_corridor
+  path: /World/Zones/ApproachCorridor
+  note: the volume the inspector may transit, sized from the measured envelope
+- name: keep_out_shell
+  path: /World/Zones/KeepOutShell
+  note: the inner boundary the inspector may never cross, sized from the observatory envelope
+- name: standoff_shell
+  path: /World/Zones/StandoffShell
+  note: the nominal inspection distance the policy holds

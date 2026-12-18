@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "solar_system_observatory",
+  "version": "v7_r3",
+  "path": "assets:digital_twin/solar_system_observatory/versions/v7_r3",
+  "status": "current",
+  "manifest_sha256": "bb6917413802b65d7e3933b033e53502e36cbe4f24413480964a98fd26ff82c1",
+  "commit": "fd6cd371da38a21e60ddb88ff3aeded2bef45a98",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "thermal_zoom_sweep_v1",
+ "source_script": "notebooks/experiments/inspector_physics/thermal_zoom_sweep_v1.py",
+ "proof_set": "thermal_zoom_sweep_v1_full_795efe",
+ "executed_utc": "2026-10-25T14:29:37Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "thermal_zoom_sweep_v1.ipynb",
+   "sha256": "f3895bf3b87b2f51f93ed45d283c043a637a9aa2de609ed6f446ae022bbbc24e",
+   "bytes": 1221804,
+   "executed_source_sha256": "98c090fdec6272bfe6dd9aed89adee9d8b82cae3367a8d172d33a83614089207"
+  },
+  "html": {
+   "name": "thermal_zoom_sweep_v1.html",
+   "sha256": "8fe0647856fd28f1c26f94a56e0c21be94b45e5b78bacc0097f8df0203e778ef",
+   "bytes": 1642574,
+   "executed_source_sha256": "fb777ae355f39c7bf31a427231a3b11565a0b7c566618b2c13170e549eea06e4"
+  },
+  "pdf": {
+   "name": "thermal_zoom_sweep_v1.pdf",
+   "sha256": "2f9b200e20c6c52281ec9c95f6e03e87d463851a910ada9365e60cd02f1d87f5",
+   "bytes": 945862,
+   "executed_source_sha256": "03a422098c843c2fe9800f9e9d73db3b31d4d84d5408bfbb39f8e5b401573629"
+  }
+ }
+}

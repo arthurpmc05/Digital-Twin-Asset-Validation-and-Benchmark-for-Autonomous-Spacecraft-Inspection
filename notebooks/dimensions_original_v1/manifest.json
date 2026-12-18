@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "dimensions_original_v1",
+ "source_script": "notebooks/experiments/reuse_reproduction/dimensions_original_v1.py",
+ "proof_set": "dimensions_original_v1_full_0f0ea6",
+ "executed_utc": "2026-11-24T18:26:47Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "dimensions_original_v1.ipynb",
+   "sha256": "740a94e2edd6fdda08fc41fa6f2cd309f33876599491b6d00a9c996a43aea37f",
+   "bytes": 181907,
+   "executed_source_sha256": "042114ef1848b6737e9e2a3c7c502383f688312227ca33c905a7d807c41eaa33"
+  },
+  "html": {
+   "name": "dimensions_original_v1.html",
+   "sha256": "63a5baf1fec35a45e857c74a3f6dc30d935438b4d12205e32684d7299aac6088",
+   "bytes": 574991,
+   "executed_source_sha256": "65843fd6002339a5ac5f855bafa7da2eb66368c9775f1d60ec2395c0b945832d"
+  },
+  "pdf": {
+   "name": "dimensions_original_v1.pdf",
+   "sha256": "5fda7b74e704385a5c87ec10fcd7eb73fca04b57b332298316d0bd8c3152e64a",
+   "bytes": 258900,
+   "executed_source_sha256": "9e20a40f34983c3b427f923641abf7078b20aca8e3cda649b6061cdc619a67fe"
+  }
+ }
+}

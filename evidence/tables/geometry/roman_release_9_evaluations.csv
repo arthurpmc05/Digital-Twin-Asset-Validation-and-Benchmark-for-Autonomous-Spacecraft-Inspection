@@ -1,0 +1,3 @@
+evaluation_utc,evaluation,package_evaluated,scene_root_sha256,rendering_phase_run,named_checks,named_checks_passing,gate_08_read_sample_floor,gate_08_read_sample_floor_units,gate_08_read_sample_floor_note
+20261215T093858Z,cdce5c,the package as built,da12c1363d88eee5411b31dcd93bd6de48f7c0fb2f4ebe3bc5f0d91d8c0f5a25,yes,5,4,1024,samples,GATE-08: the full run's sample count the read's renders must reach; a preview read never decides the gate
+20261217T123631Z,623d4e,the published package,da12c1363d88eee5411b31dcd93bd6de48f7c0fb2f4ebe3bc5f0d91d8c0f5a25,no,5,5,1024,samples,GATE-08: the full run's sample count the read's renders must reach; a preview read never decides the gate

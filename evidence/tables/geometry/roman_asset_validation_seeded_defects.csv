@@ -1,0 +1,8 @@
+defect,what,stage,sha256,expected_rule,findings,failures,reported_by,expected_rule_findings,expected_rule_findings_on_clean,unexplained,rejected
+stage_metadata,Leave the up axis and the linear unit unstated.,stage_metadata.usda,8d9dc349e22cbf5373cd038b09f6906f596484054ef9c85f0e30dcb06de24caa,StageMetadataChecker,2,2,StageMetadataChecker,2,0,2,True
+default_root,Leave the scene without the root item that a reference to it would bring in.,default_root.usda,2b5ae93497faca978e8a5ba3c91246b7ed1ca1c222f69ee0aaa2d8b5a2ab1681,DefaultPrimChecker,2,2,"DefaultPrimChecker, StageMetadataChecker",1,0,2,True
+zero_area_face,Add a face whose three corners use two points only.,zero_area_face.usda,b874517f9f03d14a9ba4db1d545b8fd1b2af67df0c9edeee07407498789fc76d,ZeroAreaFaceChecker,4,1,"ManifoldChecker, UnusedMeshTopologyChecker, ZeroAreaFaceChecker",1,0,4,True
+dangling_material,Bind the panel to a material the scene does not hold.,dangling_material.usda,490161bc77d9e982e9dcbc7018ed588c4acbcf17be0c4ed1ca7dd63ae509708d,UsdDanglingMaterialBinding,1,1,UsdDanglingMaterialBinding,1,0,1,True
+missing_reference,Reference a file that was not delivered with the scene.,missing_reference.usda,39cb0c2d2e3f1db731a10632509941676e37d6dca51b9bbc1a09c0d21b753e9b,MissingReferenceChecker,1,1,MissingReferenceChecker,1,0,1,True
+untyped_item,Define an item with no type.,untyped_item.usda,b8536c505687b9b231a34dfbab4bfddb86fc4b73e72346f902c958712c864304,TypeChecker,1,1,TypeChecker,1,0,1,True
+wrong_extent,State bounds smaller than the points of the panel.,wrong_extent.usda,48a3564be23d73b73eb61eb92897bf1a56a9e34a472b2e3ae2a8347e8095bc4f,ExtentsChecker,1,1,ExtentsChecker,1,0,1,True

@@ -1,0 +1,22 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install the pinned packages
+        run: pip install -r requirements.txt
+      - name: Recompute every cited statistic from the evidence tables
+        run: make verify
+      - name: Check the published statistics module and the target layers
+        run: make selfcheck
+      - name: Check the recorded copy of the application against its lists
+        run: make verify-copy

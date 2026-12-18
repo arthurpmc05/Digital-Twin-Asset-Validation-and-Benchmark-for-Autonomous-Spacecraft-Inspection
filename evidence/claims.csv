@@ -1,0 +1,454 @@
+key,value,standing,tables,readme_quotes
+agreement.roman.blanket_loss.raster,"24 of 24 [0.86, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.roman.blanket_loss.realtime,"24 of 24 [0.86, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.roman.film_perforation.raster,"38 of 44 [0.73, 0.94], 0 missed, 6 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"38 of 44 [0.73, 0.94], 0 missed, 6 additional"
+agreement.roman.film_perforation.realtime,"44 of 44 [0.92, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"44 of 44 [0.92, 1.00], 0 missed, 0 additional"
+agreement.roman.micrometeoroid_crater.raster,"36 of 36 [0.90, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.roman.micrometeoroid_crater.realtime,"36 of 36 [0.90, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.roman.raster.families_met,2 of 3,gated,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,and in 2 of 3 Roman families
+agreement.roman.realtime.families_met,3 of 3,gated,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,and in 3 of 3 Roman families
+agreement.rule_matches_pairs,True,gated,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.webb.blanket_loss.raster,"23 of 24 [0.80, 0.99], 1 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.webb.blanket_loss.realtime,"23 of 24 [0.80, 0.99], 1 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.webb.film_perforation.raster,"81 of 96 [0.76, 0.90], 0 missed, 15 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"81 of 96 [0.76, 0.90], 0 missed, 15 additional"
+agreement.webb.film_perforation.realtime,"92 of 96 [0.90, 0.98], 3 missed, 1 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"92 of 96 [0.90, 0.98], 3 missed, 1 additional"
+agreement.webb.membrane_or_panel_tear.raster,"48 of 48 [0.93, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.webb.membrane_or_panel_tear.realtime,"48 of 48 [0.93, 1.00], 0 missed, 0 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,
+agreement.webb.micrometeoroid_crater.raster,"132 of 136 [0.93, 0.99], 2 missed, 2 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"132 of 136 [0.93, 0.99], 2 missed, 2 additional"
+agreement.webb.micrometeoroid_crater.realtime,"135 of 136 [0.96, 1.00], 0 missed, 1 additional",descriptive,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,"135 of 136 [0.96, 1.00], 0 missed, 1 additional"
+agreement.webb.raster.families_met,1 of 4,gated,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,the rasterizer meets it in 1 of 4 Webb families
+agreement.webb.realtime.families_met,1 of 4,gated,damage/renderer_pair_agreement.csv; damage/renderer_agreement.csv,RTX Real-Time 2.0 meets it in 1 of 4 Webb families
+array.webb.cells_on_edge_faces,"2 of 5 panels (Panel_002, Panel_003)",descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,"2 of 5 solar array panels (Panel_002, Panel_003)"
+array.webb.drawn_damage_sites_on_the_array,0 of 136,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,(0 of 136)
+array.webb.drawn_damage_sites_without_a_location,0,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,
+array.webb.labels,solar_array_panel on 5 of 5 panels; 0 of 15 face groups carry a label of their own,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,"the array's part label is authored on each panel, not on its faces"
+array.webb.panels,5,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,
+array.webb.registered_test_scenes_in_the_damage_release,47 of 47,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,47 of 47 scenes of the registered test are scenes of that release
+array.webb.source_model.cells_across_the_thickness,"2 of 5 panel meshes (slrpnl2, slrpnl3)",descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,2 of 5 panel meshes carry the cells material on 40 triangles
+array.webb.source_model.triangles_of_those_groups,40,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,2 of 5 panel meshes carry the cells material on 40 triangles
+array.webb.sun_side_area_with_cells_m2,7.22 of 12.03 m2,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,7.22 of 12.03 m2
+array.webb.sun_side_material,"silver_mli on 2 of 5 panels (Panel_002, Panel_003); solar_cells on 3 of 5 panels (Panel_001, Panel_004, Panel_005)",descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,
+array.webb.sun_side_temperature_k.cells,368.1 to 370.0 K on 3 panels,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,368.1 to 370.0 K on the 3 cell-faced panels
+array.webb.sun_side_temperature_k.film,243.3 to 243.6 K on 2 panels,descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,243.3 to 243.6 K on the 2 film-faced panels
+array.webb.sun_sides_carrying_the_electrical_draw,"3 of 5 panels (Panel_001, Panel_004, Panel_005); 3 of 3 of them faced with cells",descriptive,built/webb_solar_array_panel_faces.csv; built/webb_solar_array_sun_side_thermal.csv; built/webb_solar_array_source_model.csv; damage/webb_damage_sites.csv; ../registrations/Q1_ORDER.csv,the Sun-side faces carry the array's electrical draw on 3 of 5 panels
+assets.roman_inspect_scene_v9.acceptance,6 of 6,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,6 of 6 acceptance criteria
+assets.roman_inspect_scene_v9.contract_checks,25 of 25,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,25 of 25 checks of the scene contract pass
+assets.roman_inspect_scene_v9.findings,"55 (43 failures, 12 warnings)",gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,"55 (43 failures, 12 warnings)"
+assets.roman_inspect_scene_v9.findings_by_rule,"MaterialPathChecker 39, WeldChecker 9, ManifoldChecker 3, MissingReferenceChecker 2, KindChecker 1, UsdAsciiPerformanceChecker 1",gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,MaterialPathChecker 39
+assets.roman_inspect_scene_v9.findings_explained,55 of 55,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,55 of 55 are explained
+assets.roman_inspect_scene_v9.rule_rows_follow_findings,True,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,
+assets.roman_inspect_scene_v9.rules,40,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,ran 40 rules
+assets.roman_inspect_scene_v9.rules_by_verdict,"34 passed, 6 explained, 0 failed",gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,"34 passed, 6 explained, 0 failed"
+assets.roman_inspect_scene_v9.rules_enabled,40 of 40,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,
+assets.roman_inspect_scene_v9.rules_with_another_verdict,0,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,
+assets.roman_inspect_scene_v9.seeded_defect_findings,12 over 7 defects,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,
+assets.roman_inspect_scene_v9.seeded_defects_rejected,7 of 7,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,7 of 7 stages seeded with one defect each
+assets.roman_inspect_scene_v9.seeded_defects_reported_by_their_rule,7 of 7,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,
+assets.roman_inspect_scene_v9.seeded_rule_findings_on_the_clean_stage,0,gated,geometry/roman_asset_validation_rules.csv; geometry/roman_asset_validation_findings.csv; geometry/roman_asset_validation_contract_checks.csv; geometry/roman_asset_validation_seeded_defects.csv; geometry/roman_asset_validation_seeded_defect_findings.csv; geometry/roman_asset_validation_acceptance.csv,0 findings of those rules on the clean stage
+built.inspector.cameras,7,descriptive,built/inspector_cameras.csv,"Inspection vehicle, seven cameras"
+built.inspector.navigation,"2 x 16 mm, 2464 by 2056 pixels, 29.75 by 25.00 degrees",descriptive,built/inspector_cameras.csv,"2 x 16 mm, 2464 by 2056 pixels, 29.75 by 25.00 degrees"
+built.inspector.telephoto,"2 x 150 mm, 2464 by 2056 pixels, 3.25 by 2.71 degrees",descriptive,built/inspector_cameras.csv,"2 x 150 mm, 2464 by 2056 pixels, 3.25 by 2.71 degrees"
+built.inspector.thermal,"2 x 14 mm, 640 by 512 pixels, 30.68 by 24.75 degrees",descriptive,built/inspector_cameras.csv,"2 x 14 mm, 640 by 512 pixels, 30.68 by 24.75 degrees"
+built.inspector.thermal_zoom,"1 x 72.8 mm, 640 by 512 pixels, 6.04 by 4.83 degrees",descriptive,built/inspector_cameras.csv,"1 x 72.8 mm, 640 by 512 pixels, 6.04 by 4.83 degrees"
+built.roman.acceptance,9 of 9,descriptive,built/scene_releases.csv,9 of 9 acceptance dimensions
+built.roman.contract,25 of 25,descriptive,built/scene_releases.csv,25 of 25 scene-contract checks
+built.roman.damage_classes_drawn,3,descriptive,damage/roman_damage_scenes.csv; damage/roman_damage_sites.csv,"craters, perforations and blanket loss on Roman"
+built.roman.damage_scenes,"30 (26 single, 4 combined)",descriptive,damage/roman_damage_scenes.csv; damage/roman_damage_sites.csv,"30 (26 single, 4 combined)"
+built.roman.damage_sites,102 of 120,descriptive,damage/roman_damage_scenes.csv; damage/roman_damage_sites.csv,102 of 120
+built.roman.files,493,descriptive,built/scene_releases.csv,493 files
+built.roman.gigabytes,3.15,descriptive,built/scene_releases.csv,3.15 GB
+built.roman.prims,338,descriptive,built/scene_releases.csv,338 scene prims
+built.roman.source_commit_state,on_main,descriptive,built/scene_releases.csv,that of Roman release 9 reads on_main
+built.roman.thermal_cases,25,descriptive,built/thermal_states.csv,25 cases
+built.roman.thermal_parts,52,descriptive,built/thermal_states.csv,52 mesh parts
+built.roman.thermal_range_k,50.0 to 509.2,descriptive,built/thermal_states.csv,50.0 to 509.2 K
+built.roman.thermal_scene,roman_inspect_scene_v9.usda,descriptive,built/thermal_states.csv,The Roman state is solved on release 9
+built.roman.thermal_triangles,"311,977",descriptive,built/thermal_states.csv,"311,977 triangles"
+built.webb.acceptance,9 of 9,descriptive,built/scene_releases.csv,9 of 9 acceptance dimensions
+built.webb.contract,20 of 20,descriptive,built/scene_releases.csv,20 of 20 scene-contract checks
+built.webb.damage_classes_drawn,5,descriptive,damage/webb_damage_scenes.csv; damage/webb_damage_sites.csv,"micrometeoroid craters, film perforations, membrane or panel tears, blanket loss and one mirror-segment figure error on Webb"
+built.webb.damage_scenes,"58 (54 single, 4 combined)",descriptive,damage/webb_damage_scenes.csv; damage/webb_damage_sites.csv,"58 (54 single, 4 combined)"
+built.webb.damage_sites,136 of 156,descriptive,damage/webb_damage_scenes.csv; damage/webb_damage_sites.csv,136 of 156
+built.webb.files,498,descriptive,built/scene_releases.csv,498 files
+built.webb.gigabytes,3.11,descriptive,built/scene_releases.csv,3.11 GB
+built.webb.prims,"5,568",descriptive,built/scene_releases.csv,"5,568 scene prims"
+built.webb.source_commit_state,unmerged,descriptive,built/scene_releases.csv,gives the commit its reproduction entry names as unmerged
+built.webb.thermal_cases,9,descriptive,built/thermal_states.csv,9 cases
+built.webb.thermal_parts,"1,600",descriptive,built/thermal_states.csv,"1,600 mesh parts"
+built.webb.thermal_range_k,19.0 to 510.8,descriptive,built/thermal_states.csv,19.0 to 510.8 K
+built.webb.thermal_scene,jwst_inspect_scene_v7.usda,descriptive,built/thermal_states.csv,the Webb state on release 7
+built.webb.thermal_triangles,"492,930",descriptive,built/thermal_states.csv,"492,930 triangles"
+compute.by_class_total_matches,True,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.by_day_total_matches,True,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.cost_record_instance_hours,473.2,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.cost_record_jobs,649,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.cost_record_usd,"1,947.98",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.counted_card_hours,307.6,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.counted_jobs,351,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.left_out_card_hours,21.9,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.left_out_jobs,9,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.request_keys,8,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cloud.requests_counted_above_cost_record,1,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.cost_record.counted_equals_the_cloud_scope,True,descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,
+compute.cost_record.eight_keys_match_the_itemized_table,True,descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,
+compute.cost_record.limit,"22 of 30 node names held by more than one instance type, up to 3 on one name",descriptive,compute/cloud_cost_record_limits.csv,
+compute.cost_record.nine_keys,"US$ 2,511.54 for 584.22 instance-hours in 723 jobs",descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,"reads US$ 2,511.54 for 584.22 instance-hours in 723 jobs"
+compute.cost_record.nine_keys.counted,"329.49 card-hours in 360 jobs, cloud-equivalent US$ 1,108.13",descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,The 360 counted jobs fall under the same nine requests
+compute.cost_record.requests_with_fewer_hours_than_counted,1 of the 8 itemized: 94.17 against 139.44,descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,for one request it holds fewer hours than the counted jobs held (94.17 against 139.44)
+compute.cost_record.window,"jobs since 2026-11-01, read 2026-12-03",descriptive,compute/cloud_cost_record_totals.csv; compute/cloud_cost_record_by_request.csv; compute/card_hours_by_scope.csv,
+compute.in_force.card_hours,106.8,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.in_force.card_hours_exact,106.77 in 439 jobs,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,106.77 card-hours in 439 jobs
+compute.in_force.share_percent,15.2,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,15.2 percent
+compute.rate_usd_per_card_hour,3.36312,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,US$ 3.36312 per card-hour
+compute.research.card_hours,"701.61 in 3,495 jobs",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,"held 701.61 card-hours in 3,495 jobs"
+compute.research.cloud,"329.49 card-hours in 360 jobs, cloud-equivalent US$ 1,108.13",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,"cloud cards for 329.49 card-hours in 360 jobs || the counted cloud hours come to US$ 1,108.13"
+compute.research.cloud_card_hours,329.5,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.research.cloud_equivalent_usd,"2,360",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.research.cloud_equivalent_usd_exact,"2,359.60",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,"come to US$ 2,359.60"
+compute.research.jobs,"3,495",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,"3,495 jobs"
+compute.research.local_card_hours,372.1,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.research.total_card_hours,701.6,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,
+compute.research.workstation,"372.12 card-hours in 3,135 jobs, cloud-equivalent US$ 1,251.48",descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,Workstation cards accounted for 372.12 card-hours
+compute.sealed_count.read,10:08 Pacific time on 2026-12-03,descriptive,compute/cloud_cost_record_totals.csv,"the reading of the sealed count at 10:08 Pacific time on December 3, 2026"
+compute.window,2026-09-08 to 2026-12-03,descriptive,compute/card_hours_by_scope.csv; compute/card_hours_by_class.csv; compute/card_hours_by_day.csv; compute/cloud_cost_record_by_request.csv,2026-09-08 to 2026-12-03
+fixtures.bar_px,0.5,descriptive,../../pipeline/stages/lane_fixtures_v1.py,a bar of 0.5 px fixed in the protocol
+fixtures.launches_per_lane,2,descriptive,../../pipeline/stages/lane_fixtures_v1.py,the largest difference between its 2 launches
+fixtures.roman.first_frame,pt_mdl 0.019 px (floor 0.000) PASS; rt2 0.937 px (floor 0.225) FAIL; legacy 0.834 px (floor 0.255) FAIL; minimal_m3 0.444 px (floor 0.000) PASS; storm_preview 0.111 px (floor 0.000) PASS; storm_preview_normals 0.111 px (floor 0.000) PASS,descriptive,rendering/fixture_certificate_roman.csv,one run of 2026-12-16: the path tracer reads 0.019 px
+fixtures.roman.first_frame.edge_statistic,median,descriptive,rendering/fixture_certificate_roman.csv,
+fixtures.roman.first_frame.targets,90,descriptive,rendering/fixture_certificate_roman.csv,
+fixtures.roman.settled,rt2 0.941 px (floor 0.095) FAIL; legacy 0.878 px (floor 0.085) FAIL,descriptive,rendering/fixture_certificate_roman_settled.csv,after settling RTX Real-Time 2.0 reads 0.941 px (floor 0.095 px) and the Legacy mode 0.878 px
+fixtures.roman.settled.edge_statistic,median,descriptive,rendering/fixture_certificate_roman_settled.csv,
+fixtures.roman.settled.settle_frames,16,descriptive,rendering/fixture_certificate_roman_settled.csv,
+fixtures.roman.settled.targets,90,descriptive,rendering/fixture_certificate_roman_settled.csv,
+fixtures.verdicts_follow_from_the_bar,True,descriptive,rendering/fixture_certificate_webb.csv; rendering/fixture_certificate_webb_settled.csv; rendering/fixture_certificate_webb_run_2.csv; rendering/fixture_certificate_webb_run_2_settled.csv; rendering/fixture_certificate_roman.csv; rendering/fixture_certificate_roman_settled.csv; ../../pipeline/stages/lane_fixtures_v1.py,
+fixtures.webb.run_1.first_frame,pt_mdl 0.019 px (floor 0.000) PASS; legacy_dlaa 0.724 px (floor 0.545) UNMEASURABLE; legacy_unlimited_rr_off_aa0 5.553 px (floor 1.026) UNMEASURABLE; nvdiffrast_preview 0.222 px (floor 0.000) PASS; nvdiffrast_preview_normals 0.222 px (floor 0.000) PASS,descriptive,rendering/fixture_certificate_webb.csv,the path tracer reads 0.019 px and the rasterizer 0.222 px
+fixtures.webb.run_1.first_frame.edge_statistic,median,descriptive,rendering/fixture_certificate_webb.csv,
+fixtures.webb.run_1.first_frame.targets,90,descriptive,rendering/fixture_certificate_webb.csv,a fixture of 90 flat synthetic targets
+fixtures.webb.run_1.settled,legacy_dlaa 0.657 px (floor 0.332) FAIL; legacy_unlimited_rr_off_aa0 0.445 px (floor 0.004) PASS,descriptive,rendering/fixture_certificate_webb_settled.csv,0.657 px with DLAA (`legacy_dlaa`) and 0.445 px with its reconstruction switches declared off
+fixtures.webb.run_1.settled.anti_aliasing_off_by_statistic,"0.445 px by the median, 1.281 px by the mean",descriptive,rendering/fixture_certificate_webb_settled.csv,under the bar by the median and reads 1.281 px by the mean
+fixtures.webb.run_1.settled.edge_statistic,median,descriptive,rendering/fixture_certificate_webb_settled.csv,
+fixtures.webb.run_1.settled.settle_frames,16,descriptive,rendering/fixture_certificate_webb_settled.csv,After 16 settling frames
+fixtures.webb.run_1.settled.targets,90,descriptive,rendering/fixture_certificate_webb_settled.csv,
+fixtures.webb.run_2.first_frame,pt_mdl 0.019 px (floor 0.000) PASS; rt2 1.161 px (floor 1.186) UNMEASURABLE; legacy 1.294 px (floor 1.927) UNMEASURABLE; minimal_m3 0.444 px (floor 0.000) PASS; storm_preview 0.111 px (floor 0.000) PASS; storm_preview_normals 0.111 px (floor 0.000) PASS,descriptive,rendering/fixture_certificate_webb_run_2.csv,
+fixtures.webb.run_2.first_frame.edge_statistic,median,descriptive,rendering/fixture_certificate_webb_run_2.csv,
+fixtures.webb.run_2.first_frame.targets,90,descriptive,rendering/fixture_certificate_webb_run_2.csv,
+fixtures.webb.run_2.settled,rt2 1.038 px (floor 0.395) FAIL; legacy 0.970 px (floor 0.263) FAIL,descriptive,rendering/fixture_certificate_webb_run_2_settled.csv,"reads 1.038 px, with a floor of its own of 0.395 px; the RTX Real-Time (Legacy) mode reads 0.970 px as the build ships it"
+fixtures.webb.run_2.settled.edge_statistic,median,descriptive,rendering/fixture_certificate_webb_run_2_settled.csv,
+fixtures.webb.run_2.settled.settle_frames,16,descriptive,rendering/fixture_certificate_webb_run_2_settled.csv,
+fixtures.webb.run_2.settled.targets,90,descriptive,rendering/fixture_certificate_webb_run_2_settled.csv,
+gates.jwst_inspect_scene_v7.evaluations,3,gated,geometry/release_gates.csv,Webb release 7 reads PASS on 10 of 10 gates in each of 3 evaluations
+gates.jwst_inspect_scene_v7.gate_06,shift 0.0739 to 0.0739 stops against a tolerance of 0.0020 stops in 3 evaluations; basis expected_change; verdict PASS,gated,geometry/release_gate_06_glare.csv,it moved 0.0739 stops against a tolerance of 0.0020 stops
+gates.jwst_inspect_scene_v7.gate_06.factor_in_the_ratio,1.05 to 1.05,gated,geometry/release_gate_06_glare.csv,
+gates.jwst_inspect_scene_v7.gate_06.shift_over_tolerance,36.7 to 36.7,gated,geometry/release_gate_06_glare.csv,
+gates.jwst_inspect_scene_v7.gate_08,15 of 15 reviewed layers identical to the release's in 3 evaluations; review green: True,gated,geometry/release_gate_08_review.csv,
+gates.jwst_inspect_scene_v7.gate_10.2026-12-09.056b2c,"first comparison failed in 35 of 35 judged views (12, 12, 11); confirmation failed in 0 of 35; gate passed: True",gated,geometry/release_gate_10_regression.csv,its first comparison failed in 35 of 35 judged views in each evaluation || (0 of 35 and 0 of 32)
+gates.jwst_inspect_scene_v7.gate_10.2026-12-09.705d35,"first comparison failed in 35 of 35 judged views (12, 12, 11); confirmation failed in 0 of 35; gate passed: True",gated,geometry/release_gate_10_regression.csv,its first comparison failed in 35 of 35 judged views in each evaluation
+gates.jwst_inspect_scene_v7.gate_10.2026-12-09.823eb2,"first comparison failed in 35 of 35 judged views (12, 12, 11); confirmation failed in 0 of 35; gate passed: True",gated,geometry/release_gate_10_regression.csv,its first comparison failed in 35 of 35 judged views in each evaluation
+gates.jwst_inspect_scene_v7.not_passed,none,gated,geometry/release_gates.csv,
+gates.jwst_inspect_scene_v7.pass_bases,"1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change | 1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change | 1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change",gated,geometry/release_gates.csv,8 gates read met as stated and 2 need their basis said
+gates.jwst_inspect_scene_v7.passes,"10 of 10, 10 of 10, 10 of 10",gated,geometry/release_gates.csv,Webb release 7 reads PASS on 10 of 10 gates in each of 3 evaluations
+gates.roman_inspect_scene_v8.evaluations,3,gated,geometry/release_gates.csv,and that of Roman release 8 the same
+gates.roman_inspect_scene_v8.gate_06,shift 3.1986 to 3.1986 stops against a tolerance of 0.0020 stops in 3 evaluations; basis expected_change; verdict PASS,gated,geometry/release_gate_06_glare.csv,on Roman release 8 by 3.1986 stops
+gates.roman_inspect_scene_v8.gate_06.factor_in_the_ratio,9.18 to 9.18,gated,geometry/release_gate_06_glare.csv,
+gates.roman_inspect_scene_v8.gate_06.shift_over_tolerance,1588.7 to 1588.7,gated,geometry/release_gate_06_glare.csv,
+gates.roman_inspect_scene_v8.gate_08,15 of 15 reviewed layers identical to the release's in 3 evaluations; review green: True,gated,geometry/release_gate_08_review.csv,
+gates.roman_inspect_scene_v8.gate_10.2026-12-09.6cf81b,"first comparison failed in 32 of 32 judged views (10, 10, 12); confirmation failed in 0 of 32; gate passed: True",gated,geometry/release_gate_10_regression.csv,on Roman release 8 in 32 of 32
+gates.roman_inspect_scene_v8.gate_10.2026-12-09.ad5337,"first comparison failed in 32 of 32 judged views (10, 10, 12); confirmation failed in 0 of 32; gate passed: True",gated,geometry/release_gate_10_regression.csv,on Roman release 8 in 32 of 32
+gates.roman_inspect_scene_v8.gate_10.2026-12-09.b7be1b,"first comparison failed in 32 of 32 judged views (10, 10, 12); confirmation failed in 0 of 32; gate passed: True",gated,geometry/release_gate_10_regression.csv,on Roman release 8 in 32 of 32 || (0 of 35 and 0 of 32)
+gates.roman_inspect_scene_v8.not_passed,none,gated,geometry/release_gates.csv,
+gates.roman_inspect_scene_v8.pass_bases,"1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change | 1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change | 1 first comparison failed, not repeated on confirmation; 8 met as stated; 1 tolerance exceeded, accepted as a declared change",gated,geometry/release_gates.csv,8 gates read met as stated and 2 need their basis said
+gates.roman_inspect_scene_v8.passes,"10 of 10, 10 of 10, 10 of 10",gated,geometry/release_gates.csv,and that of Roman release 8 the same
+gates.roman_inspect_scene_v9.evaluations,2,gated,geometry/release_gates.csv,it has 2 sealed evaluations
+gates.roman_inspect_scene_v9.evaluations_with_every_gate_at_pass,0 of 2,gated,geometry/release_gates.csv,neither reads PASS on all ten gates
+gates.roman_inspect_scene_v9.first.date,2026-12-15,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,"the first evaluation, of 2026-12-15"
+gates.roman_inspect_scene_v9.first.named_checks,4 of 5 (telemetry_schema FAIL),gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,"GATE-09 fails with 4 of 5 named checks passing, telemetry_schema failing"
+gates.roman_inspect_scene_v9.first.named_checks_follow_count_columns,True,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.first.not_pass,"GATE-08 BLOCKED, GATE-09 FAIL, GATE-10 FAIL",gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,"GATE-08 BLOCKED, GATE-09 FAIL, GATE-10 FAIL"
+gates.roman_inspect_scene_v9.first.package,the package as built,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.first.pass,GATE-01 to GATE-07,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,reads PASS on GATE-01 to GATE-07
+gates.roman_inspect_scene_v9.first.rendering_phase,run,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.first.unmeasured,GATE-08,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.gate_06,shift 3.5475 to 3.5475 stops against a tolerance of 0.0020 stops in 1 evaluations; basis expected_change; verdict PASS,gated,geometry/release_gate_06_glare.csv,GATE-06 again as an accepted declared change of 3.5475 stops
+gates.roman_inspect_scene_v9.gate_06.factor_in_the_ratio,11.69 to 11.69,gated,geometry/release_gate_06_glare.csv,
+gates.roman_inspect_scene_v9.gate_06.shift_over_tolerance,1762.0 to 1762.0,gated,geometry/release_gate_06_glare.csv,
+gates.roman_inspect_scene_v9.gate_08_read_sample_floor,"1,024 samples",gated,geometry/roman_release_9_evaluations.csv,"has a floor of 1,024 samples"
+gates.roman_inspect_scene_v9.gate_10.2026-12-15.cdce5c,"first comparison failed in 27 of 36 judged views (12, 3, 12); confirmation failed in 11 of 36; gate passed: False",gated,geometry/release_gate_10_regression.csv,
+gates.roman_inspect_scene_v9.gate_10_cache.evaluation,2026-12-15,gated,geometry/roman_release_9_gate_10_cache_setting.csv,
+gates.roman_inspect_scene_v9.gate_10_cache.read_back_follows_accumulation,True,gated,geometry/roman_release_9_gate_10_cache_setting.csv,
+gates.roman_inspect_scene_v9.gate_10_cache.reference,on in 36 of 36 views,gated,geometry/roman_release_9_gate_10_cache_setting.csv,with the path tracer's cache on in 36 of 36 views
+gates.roman_inspect_scene_v9.gate_10_cache.release,off in 36 of 36 views,gated,geometry/roman_release_9_gate_10_cache_setting.csv,with it off in 36 of 36 views
+gates.roman_inspect_scene_v9.gate_10_cache.samples_per_pixel,128,gated,geometry/roman_release_9_gate_10_cache_setting.csv,
+gates.roman_inspect_scene_v9.gate_10_launches.limits,registered,gated,geometry/roman_release_9_gate_10_launch_states.csv,
+gates.roman_inspect_scene_v9.gate_10_launches.release_first_launch.over_reference_limits,"10, 12, 12 of 12 views; identical views 0, 0, 0",gated,geometry/roman_release_9_gate_10_launch_states.csv,"the launches of release 9 exceeded them in 10, 12 and 12"
+gates.roman_inspect_scene_v9.gate_10_launches.release_rendered_again.over_reference_limits,"10, 12, 12 of 12 views; identical views 0, 0, 0",gated,geometry/roman_release_9_gate_10_launch_states.csv,
+gates.roman_inspect_scene_v9.gate_10_launches.superseded_release_rendered_anew.over_reference_limits,"10, 10, 12 of 12 views; identical views 0, 0, 0",gated,geometry/roman_release_9_gate_10_launch_states.csv,"exceeded the registered limits of the stored reference in 10, 10 and 12 of 12 views, with no view identical"
+gates.roman_inspect_scene_v9.gate_10_regression.first_and_confirmation,"first 12, 3, 12; confirmation 4, 3, 4 of 12 views",gated,geometry/release_gate_10_regression.csv,"read regression in 12, 3 and 12 of 12 views || in 4, 3 and 4"
+gates.roman_inspect_scene_v9.gate_10_reread.acceptance_table_reads,FAIL,gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,its acceptance table reads FAIL for GATE-10
+gates.roman_inspect_scene_v9.gate_10_reread.accepted_label_classes,"2 (optical_barrel, secondary_support_strut)",gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,a reread under a registered accepted-change entry for 2 label classes
+gates.roman_inspect_scene_v9.gate_10_reread.control,"high_gain_antenna: regression, failed, 0 other views failed",gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.gate_10_reread.evaluation,2026-12-15,gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.gate_10_reread.presets,grazing_relief unconfirmed; mirror_specular pass; sunshield_backlit unconfirmed,gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.gate_10_reread.reading,gate passed,gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,which reads the gate passed
+gates.roman_inspect_scene_v9.gate_10_reread.scope,holds; 11 of 11 views change in the accepted classes only,gated,geometry/roman_release_9_gate_10_reread.csv; geometry/roman_release_9_gate_10_reread_presets.csv; geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.not_passed,"2026-12-15: GATE-08 BLOCKED, GATE-09 FAIL, GATE-10 FAIL; 2026-12-17: GATE-05 BLOCKED, GATE-06 BLOCKED, GATE-07 BLOCKED, GATE-08 BLOCKED, GATE-10 BLOCKED",gated,geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.pass_bases,"6 met as stated; 1 tolerance exceeded, accepted as a declared change | 5 met as stated",gated,geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.passes,"7 of 10, 5 of 10",gated,geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.scene_roots_evaluated,1,gated,geometry/release_gates.csv,
+gates.roman_inspect_scene_v9.second.date,2026-12-17,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,"The second evaluation, of 2026-12-17"
+gates.roman_inspect_scene_v9.second.named_checks,5 of 5,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,with 5 of 5 named checks passing
+gates.roman_inspect_scene_v9.second.named_checks_follow_count_columns,True,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.second.not_pass,"GATE-05 BLOCKED, GATE-06 BLOCKED, GATE-07 BLOCKED, GATE-08 BLOCKED, GATE-10 BLOCKED",gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,
+gates.roman_inspect_scene_v9.second.package,the published package,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,was run on the published package
+gates.roman_inspect_scene_v9.second.pass,GATE-01 to GATE-04 and GATE-09,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,reads PASS on GATE-01 to GATE-04 and GATE-09
+gates.roman_inspect_scene_v9.second.rendering_phase,not run,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,without its rendering phase
+gates.roman_inspect_scene_v9.second.unmeasured,GATE-05 to GATE-08 and GATE-10,gated,geometry/release_gates.csv; geometry/roman_release_9_evaluations.csv; geometry/roman_release_9_named_checks.csv,records GATE-05 to GATE-08 and GATE-10 as unmeasured
+geometry.roman.dimensions,4 of 4,gated,geometry/reference_dimensions_roman.csv,4 of 4 rows within tolerance
+geometry.roman.explained,2,gated,geometry/reference_dimensions_roman.csv,The other 2 rows are scored against the model's own measurement
+geometry.roman.explained_rows,primary_mirror_diameter_m 2.120 m against 2.4 m published; observatory_deployed_width_m 6.770 m against 4.4 m published,gated,geometry/reference_dimensions_roman.csv,
+geometry.roman.ratio_range,1.0000 to 1.0368,gated,geometry/reference_dimensions_roman.csv,
+geometry.roman.row.high_gain_antenna_diameter_m,"1.7626 m against 1.7 m published, 3.68 percent over; in the scale fit",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,"1.7626 m against 1.7 m published, 3.68 percent over"
+geometry.roman.row.observatory_deployed_length_m,"12.7000 m against 12.7 m published, 0.00 percent short; in the scale fit",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,12.7000 m against 12.7 m published
+geometry.roman.row.observatory_deployed_width_m,"6.7700 m against 4.4 m published, 53.86 percent over; scored against 6.77 m, the model's own measurement",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,6.7700 m against 4.4 m published
+geometry.roman.row.primary_mirror_diameter_m,"2.1203 m against 2.4 m published, 11.65 percent short; scored against 2.1203 m, the model's own measurement",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,"2.1203 m against 2.4 m published, 11.65 percent short"
+geometry.roman.scale.figures_in_the_fit,5 of 6,gated,geometry/roman_reference_model_scale.csv,one factor fitted to 5 published figures
+geometry.roman.scale.is_the_median_of_the_fitted_figures,True,gated,geometry/roman_reference_model_scale.csv,the factor is their median
+geometry.roman.scale.largest_residual_in_the_fit,"primary_mirror_diameter_m, 11.66 percent",gated,geometry/roman_reference_model_scale.csv,
+geometry.roman.scale.one_scale_on_every_row,6 of 6,gated,geometry/roman_reference_model_scale.csv,
+geometry.roman.scale.row_with_no_residual,observatory_deployed_length_m (1 of 6),gated,geometry/roman_reference_model_scale.csv,which is the one the deployed length implies
+geometry.roman.standing.bracket,0 of 4,gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,
+geometry.roman.standing.free_to_fail,0 of 4,gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,none of the 4 was free to fail
+geometry.roman.standing.in_the_scale_fit,"2 of 4 (observatory_deployed_length_m, high_gain_antenna_diameter_m)",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,
+geometry.roman.standing.scored_against_the_models_own_measurement,"2 of 4 (primary_mirror_diameter_m, observatory_deployed_width_m)",gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,
+geometry.roman.standing.set_by_the_build,0 of 4,gated,geometry/reference_dimensions_roman.csv; geometry/roman_reference_model_scale.csv; ../../pipeline/adapter/target_roman/reference_dimensions.yaml,
+geometry.tolerance_percent,5,gated,../../pipeline/stages/release_regate_v1.py,
+geometry.webb.dimensions,6 of 6,gated,geometry/reference_dimensions_webb.csv,6 of 6 rows within tolerance
+geometry.webb.explained,1,gated,geometry/reference_dimensions_webb.csv,one is scored against the model's own measurement
+geometry.webb.explained_rows,observatory_height_m 12.033 m against 8 m published,gated,geometry/reference_dimensions_webb.csv,
+geometry.webb.ratio_range,0.9930 to 1.0000,gated,geometry/reference_dimensions_webb.csv,
+geometry.webb.row.observatory_height_m,"12.0328 m against 8 m published, 50.41 percent over; scored against 12.0328 m, the model's own measurement",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,12.0328 m against 8 m published
+geometry.webb.row.primary_mirror_effective_diameter_m,6.5 m published lies between 6.0737 m and 6.5622 m; bracket 0.49 m wide,gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,6.5 m published lies between 6.0737 m and 6.5622 m
+geometry.webb.row.primary_mirror_segment_flat_to_flat_m,"1.3108 m against 1.32 m published, 0.70 percent short; free to fail",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,"1.3108 m against 1.32 m published, 0.70 percent short"
+geometry.webb.row.primary_mirror_widest_point_m,"6.5622 m against 6.6 m published, 0.57 percent short; free to fail",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,"6.5622 m against 6.6 m published, 0.57 percent short"
+geometry.webb.row.sunshield_length_m,"21.1974 m against 21.197 m published, 0.00 percent over; set by the build",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,21.1974 m against 21.197 m published
+geometry.webb.row.sunshield_width_m,"14.1620 m against 14.162 m published, 0.00 percent over; set by the build",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,14.1620 m against 14.162 m published
+geometry.webb.standing.bracket,1 of 6 (primary_mirror_effective_diameter_m),gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,
+geometry.webb.standing.free_to_fail,"2 of 6 (primary_mirror_widest_point_m, primary_mirror_segment_flat_to_flat_m)",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,"Of the 6 rows, 2 were free to fail"
+geometry.webb.standing.in_the_scale_fit,0 of 6,gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,
+geometry.webb.standing.scored_against_the_models_own_measurement,1 of 6 (observatory_height_m),gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,
+geometry.webb.standing.set_by_the_build,"2 of 6 (sunshield_length_m, sunshield_width_m)",gated,geometry/reference_dimensions_webb.csv; ../../pipeline/adapter/target_webb/reference_dimensions.yaml,The 2 sunshield rows
+geometry.webb.stretch_stated_in_the_reference_layer,True,gated,../../pipeline/adapter/target_webb/reference_dimensions.yaml,giving the source model's largest layer as 19.997 m by 14.316 m
+geometry.within_tolerance_follows_from_the_expected_value,True,gated,geometry/reference_dimensions_webb.csv; geometry/reference_dimensions_roman.csv; ../../pipeline/stages/release_regate_v1.py,
+infrared.film_perforation_spray,6 of 18,descriptive,damage/longwave_infrared_verdicts.csv,6 of 18
+infrared.membrane_tear,12 of 12,descriptive,damage/longwave_infrared_verdicts.csv,12 of 12
+infrared.mirror_crater,0 of 30,descriptive,damage/longwave_infrared_verdicts.csv,0 of 30
+infrared.mli_damage,0 of 36,descriptive,damage/longwave_infrared_verdicts.csv,0 of 36
+multispectral.amended.film_perforation.close,7 of 9,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,
+multispectral.amended.film_perforation.survey,3 of 9,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,3 of 9 perforations
+multispectral.amended.membrane_or_panel_tear.close,3 of 3,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,
+multispectral.amended.membrane_or_panel_tear.survey,3 of 3,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,
+multispectral.amended.micrometeoroid_crater.close,5 of 5,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,
+multispectral.amended.micrometeoroid_crater.survey,0 of 5,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,0 of 5 craters
+multispectral.controls,0 of 56,descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,0 of 56
+multispectral.section_11.film_perforation,7 of 9 (visible channels alone 6),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,7 of 9 (visible channels alone 6)
+multispectral.section_11.membrane_or_panel_tear,3 of 3 (visible channels alone 0),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,
+multispectral.section_11.micrometeoroid_crater,5 of 5 (visible channels alone 5),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,5 of 5 (visible channels alone 5)
+multispectral.section_5.film_perforation,7 of 9 (visible channels alone 5),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,7 of 9 (visible channels alone 5)
+multispectral.section_5.membrane_or_panel_tear,3 of 3 (visible channels alone 0),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,3 of 3 (visible channels alone 0)
+multispectral.section_5.micrometeoroid_crater,0 of 5 (visible channels alone 0),descriptive,damage/multispectral_family_target_both_rules.csv; damage/multispectral_site_matrix.csv; damage/multispectral_verdicts.csv,0 of 5 (visible channels alone 0)
+photographs.J4.interval,"0.7837, interval 0.7626 to 0.8054",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,the record's interval is 0.7626 to 0.8054
+photographs.J6.interval,"0.8674, interval 0.8470 to 0.8873",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.acceptance_rows_passing,17 of 23,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.at_or_above_the_bar,6 of 8 (0.9356 to 0.9841),gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,at or above the bar in 6 of 8 views (0.9356 to 0.9841)
+photographs.bar,0.9,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,an overlap bar of 0.9
+photographs.below_the_bar,"2 of 8 (J4 0.7837, J6 0.8674)",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,"below it in 2 of 8 (J4 0.7837, J6 0.8674)"
+photographs.each_public_address_credited_in_the_table_note_and_the_list,True,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.held_out,"view J4: 0.784 against 0.90, passed false",gated,geometry/photograph_comparison_held_out_view.csv,0.784 against 0.90
+photographs.held_out.registered,True,gated,geometry/photograph_comparison_held_out_view.csv,
+photographs.overlap_table_equals_the_acceptance_table,True,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.roman,"2 photographs, read on roman_inspect_scene v8",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,"2 photographs of Roman, read on release 8"
+photographs.same_value_under_every_lighting_regime,16 of 16,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.source_model.roman,"R1 0.6617 against the twin's 0.9841, R2 0.8989 against the twin's 0.9356",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,"R1 0.6617 against the twin's 0.9841, R2 0.8989 against the twin's 0.9356"
+photographs.source_model_reads_the_same_on_the_views_below_the_bar,2 of 2,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,reads the same overlap as the twin on those two views (2 of 2)
+photographs.table_agrees_with_its_own_verdicts,True,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,
+photographs.views,8,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,8 photographs of the hardware
+photographs.webb,"6 photographs, read on jwst_inspect_scene v7",gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,"6 photographs of Webb, read on release 7"
+photographs.with_a_public_source,5 of 8,gated,geometry/photograph_comparison.csv; geometry/photograph_overlap_by_view.csv,its public source where one is recorded (5 of 8)
+reference_model.roman.mirror,"57.47 model units, 2.120 m at the adopted scale against 2.4 m published, -11.7 percent",descriptive,geometry/roman_reference_model_scale.csv; geometry/roman_reference_model_discrepancy_cards.csv,
+reference_model.roman.mirror.card,"RCM-01 outside_tolerance, note: the scale anchor of the conversion; the aperture stop is 2.36 m per the technical repository",descriptive,geometry/roman_reference_model_scale.csv; geometry/roman_reference_model_discrepancy_cards.csv,
+reference_model.roman.scale_m_per_unit,0.036893,descriptive,geometry/roman_reference_model_scale.csv; geometry/roman_reference_model_discrepancy_cards.csv,
+reference_model.roman.width,"183.50 model units, 6.770 m at the adopted scale against 4.4 m published, +53.9 percent",descriptive,geometry/roman_reference_model_scale.csv; geometry/roman_reference_model_discrepancy_cards.csv,
+reference_model.roman.width.card,"RCM-03 outside_tolerance, note: none",descriptive,geometry/roman_reference_model_scale.csv; geometry/roman_reference_model_discrepancy_cards.csv,
+registration.q1.claim,43 of 47,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,at least 43 of the 47 are sound
+registration.q1.digests_printed_in_text,6 of 6,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.edition_sha256,21a9a9066c6a7015666c308965fe3e66d9ebfe6b9a962c24efd439800a513dd5,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.first_step,0.0125,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,Holm's first step of 0.0125
+registration.q1.frame_by_family,"24 film perforation, 16 micrometeoroid crater, 6 membrane or panel tear, 1 segment figure",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.frame_families,4,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,in 4 families
+registration.q1.frame_scenes,47,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,the 47 single-damage Webb scenes
+registration.q1.level,0.012080,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,0.012080
+registration.q1.level_first_alone,0.011762,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_first_if_unsound_scenes_read_together,0.0572,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_largest_over_unsound_counts,0.012080,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_one_scene_fewer,0.015070 and 0.013543,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_second_alone,0.008611,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_second_if_unsound_scenes_read_together,0.0530,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.level_third_rule_smallest,2 allowed: 0.012503,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.null_unsound,5,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,at least 5 unsound
+registration.q1.order_follows_seed_rule,True,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.pilot_places,"39, 40",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.pilot_scenes,2,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,2 pilot scenes
+registration.q1.removed_places_of_54,"5, 22, 29, 36, 40, 46",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.removed_scenes,6,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.rule_first,"28 scenes, 0 not resolved allowed",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,28 scenes with 0 not resolved allowed
+registration.q1.rule_second,"38 scenes, 1 not resolved allowed",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,38 scenes with 1 allowed
+registration.q1.rules,2,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,Two count rules
+registration.q1.samples_follow_order,True,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.single_scenes,54,registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration.q1.tokens_in_edition,"1 ${DT_WORK}, 4 job-number, 1 a recorded decision, 2 [Left out of this edition:",registered,damage/webb_damage_scenes.csv; ../registrations/Q1_ORDER.csv; ../registrations/Q1_REGISTRATION.md; ../registrations/q1_registration.py,
+registration_addenda.first.edition_sha256,407a97fe22f1f037b1c5e40c6a5b65978ba94ad29bdcfc095f503fe8acceaf82,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+registration_addenda.first.script_digest_printed_is_the_script_here,True,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+registration_addenda.first.states_no_parameter_changes,True,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,Two addenda were written the same day
+registration_addenda.first.tokens_in_edition,"1 ${DT_RECORDS}, 2 job-number, 1 a recorded decision, 1 record name without its account",descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+registration_addenda.first.working_paths_left,0,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+registration_addenda.registration_digest_named,4a32829015c1b0355c0b92953bd6d9e6d130eb58ae5606fac228a021e059f852,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+registration_addenda.second_summary.quotes_no_parameter_changes,True,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,each states that the frozen text is not edited and that no parameter of the first question changes
+registration_addenda.second_summary.sha256,5e9806793b49d8b2caaaada8520ebac0f5cf7ceaac01c0355efc72ef17e6f5f0,descriptive,../registrations/Q1_REGISTRATION_ADDENDUM_20261217.md; ../registrations/Q1_ADDENDUM_2_SUMMARY.md; ../registrations/q1_registration.py,
+render.roman.raster.difference_levels_mean,7.27,descriptive,rendering/roman_views_by_path.csv,a mean of 7.27 levels (median 4.47)
+render.roman.raster.difference_levels_median,4.47,descriptive,rendering/roman_views_by_path.csv,a mean of 7.27 levels (median 4.47)
+render.roman.raster.label_agreement_by_pose,lowest 0.7555 (secondary_instrument_side); below 0.99 in 4 of 12 poses,descriptive,rendering/roman_views_by_path.csv,the rasterizer's lowest pose reads 0.7555 and it is below 0.99 in 4 of 12 poses
+render.roman.raster.ssim_median,0.842,descriptive,rendering/roman_views_by_path.csv,
+render.roman.raster.views,36,descriptive,rendering/roman_views_by_path.csv,
+render.roman.raster_normal_inputs_dropped.difference_levels_mean,6.66,descriptive,rendering/roman_views_by_path.csv,a mean of 6.66 levels (median 4.38)
+render.roman.raster_normal_inputs_dropped.difference_levels_median,4.38,descriptive,rendering/roman_views_by_path.csv,a mean of 6.66 levels (median 4.38)
+render.roman.raster_normal_inputs_dropped.label_agreement_by_pose,lowest 0.7555 (secondary_instrument_side); below 0.99 in 4 of 12 poses,descriptive,rendering/roman_views_by_path.csv,in both of its lanes
+render.roman.raster_normal_inputs_dropped.ssim_median,0.845,descriptive,rendering/roman_views_by_path.csv,
+render.roman.raster_normal_inputs_dropped.views,36,descriptive,rendering/roman_views_by_path.csv,
+render.roman.realtime.difference_levels_mean,1.77,descriptive,rendering/roman_views_by_path.csv,a mean of 1.77 levels (median 1.31)
+render.roman.realtime.difference_levels_median,1.31,descriptive,rendering/roman_views_by_path.csv,a mean of 1.77 levels (median 1.31)
+render.roman.realtime.label_agreement_by_pose,lowest 1.0000 (approach); below 0.99 in 0 of 12 poses,descriptive,rendering/roman_views_by_path.csv,RTX Real-Time 2.0 reads 1.0000 in all 12 poses
+render.roman.realtime.ssim_median,0.964,descriptive,rendering/roman_views_by_path.csv,
+render.roman.realtime.views,36,descriptive,rendering/roman_views_by_path.csv,36 Roman views
+render.roman.views_are,36 views: 12 camera poses under 3 Sun presets,descriptive,rendering/roman_views_by_path.csv,again 12 camera poses under 3 Sun presets
+render.webb.card_share,0.25,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,a 0.25 share of an NVIDIA RTX PRO 6000 class card
+render.webb.cloud_rate_spread,0.0000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.cloud_rate_usd_per_card_hour,3.36,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,US$ 3.36312 per card-hour
+render.webb.configurations,16,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,16 configurations
+render.webb.damage.sites,6 (3 film_perforation; 3 micrometeoroid_crater),descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"six sites, 3 craters and 3 perforations"
+render.webb.damage.threshold_is_snr_3,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,at least 3 times its noise
+render.webb.pt16.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt16.card_hours_per_1000,0.074,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.074 |
+render.webb.pt16.damage_signal_over_reference,0.92 to 1.09 in 6 views that are not black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.82 to 1.16, 0.92 to 1.09 and 0.98 to 1.08 times the reference's"
+render.webb.pt16.damage_views_black,0 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt16.damage_views_observable,6 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,6 of 6 views
+render.webb.pt16.difference_levels,0.45,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,0.45 levels
+render.webb.pt16.label_agreement_min,1.0000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt16.seconds,1.066,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 1.066 |
+render.webb.pt16.ssim,0.990,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.45 levels, 0.990"
+render.webb.pt16.timed_views,27,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt16.usd_per_1000,0.249,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.249 |
+render.webb.pt4.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt4.card_hours_per_1000,0.056,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.056 |
+render.webb.pt4.damage_signal_over_reference,0.82 to 1.16 in 6 views that are not black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.82 to 1.16, 0.92 to 1.09 and 0.98 to 1.08 times the reference's"
+render.webb.pt4.damage_views_black,0 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt4.damage_views_observable,6 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,6 of 6 views
+render.webb.pt4.difference_levels,0.77,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,0.77 levels
+render.webb.pt4.label_agreement_min,1.0000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt4.seconds,0.807,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.807 |
+render.webb.pt4.ssim,0.977,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.77 levels, 0.977"
+render.webb.pt4.timed_views,27,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt4.usd_per_1000,0.188,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.188 |
+render.webb.pt64.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt64.card_hours_per_1000,0.188,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.188 |
+render.webb.pt64.damage_signal_over_reference,0.98 to 1.08 in 6 views that are not black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.82 to 1.16, 0.92 to 1.09 and 0.98 to 1.08 times the reference's"
+render.webb.pt64.damage_views_black,0 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt64.damage_views_observable,6 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,6 of 6 views
+render.webb.pt64.difference_levels,0.21,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,0.21 levels
+render.webb.pt64.label_agreement_min,1.0000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt64.seconds,2.712,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 2.712 |
+render.webb.pt64.ssim,0.997,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.21 levels, 0.997"
+render.webb.pt64.timed_views,27,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.pt64.usd_per_1000,0.633,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.633 |
+render.webb.raster.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.raster.card_hours_per_1000,0.000904,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.000904 |
+render.webb.raster.damage_signal_over_reference,0.15 to 4.31 in 3 views that are not black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,its signal is 0.15 to 4.31 times the reference's
+render.webb.raster.damage_views_black,3 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"the rasterizer in 3 of 6, with 3 of its 6 view pairs entirely black"
+render.webb.raster.damage_views_observable,3 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,the rasterizer in 3 of 6
+render.webb.raster.difference_levels,4.21,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,4.21 levels
+render.webb.raster.label_agreement_min,0.9995,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,0.9995 for the rasterizer
+render.webb.raster.label_agreement_one_value_per_pose,12 of 12,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"12 of 12 poses, for each path"
+render.webb.raster.seconds,0.013,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.013 |
+render.webb.raster.ssim,0.897,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"4.21 levels, 0.897"
+render.webb.raster.timed_views,36,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,36 for the rasterizer
+render.webb.raster.usd_per_1000,0.003,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.003 |
+render.webb.realtime.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.realtime.card_hours_per_1000,0.182,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.182 |
+render.webb.realtime.damage_signal_over_reference,0.06 to 1.07 in 5 views that are not black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.realtime.damage_views_black,1 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"RTX Real-Time 2.0 in 4 of 6, with 1 of its 6 view pairs entirely black"
+render.webb.realtime.damage_views_observable,4 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,RTX Real-Time 2.0 in 4 of 6
+render.webb.realtime.difference_levels,2.32,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,2.32 levels
+render.webb.realtime.label_agreement_min,1.0000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,1.0000 for RTX Real-Time 2.0
+render.webb.realtime.label_agreement_one_value_per_pose,12 of 12,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"12 of 12 poses, for each path"
+render.webb.realtime.seconds,2.622,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 2.622 |
+render.webb.realtime.ssim,0.944,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"2.32 levels, 0.944"
+render.webb.realtime.timed_views,27,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,27 of 36 for the RTX paths
+render.webb.realtime.usd_per_1000,0.612,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.612 |
+render.webb.reference.card_hours_matches_table,True,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.reference.card_hours_per_1000,0.479,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 0.479 |
+render.webb.reference.damage_views_black,0 of its 6 view pairs entirely black,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.reference.damage_views_observable,6 of 6,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,6 of 6 views
+render.webb.reference.difference_levels,0.00,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,0.00 levels
+render.webb.reference.seconds,6.900,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 6.900 |
+render.webb.reference.ssim,1.000,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,"0.00 levels, 1.000"
+render.webb.reference.timed_views,27,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,
+render.webb.reference.usd_per_1000,1.612,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,| 1.612 |
+render.webb.target_share_of_frame,0.14 to 0.96,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,the telescope covers 0.14 to 0.96 of a frame
+render.webb.views,36,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,36 Webb views
+render.webb.views_are,36 views: 12 camera poses under 3 Sun presets,descriptive,rendering/webb_views_by_configuration.csv; rendering/webb_configurations.csv; rendering/webb_damage_views_by_configuration.csv,The 36 views are 12 camera poses under 3 Sun presets
+reuse.epochs,"46 epochs, largest Sun-direction difference 0.00020 degrees",descriptive,reuse/epoch_fixtures.csv,"46 epochs, largest Sun-direction difference 0.00020 degrees"
+reuse.epochs.predicted,"11 epochs, largest position difference 658,178.8 m",descriptive,reuse/epoch_fixtures.csv,"11 epochs, largest position difference 658,178.8 m"
+reuse.epochs.reconstructed,"35 epochs, largest position difference 37.0 m",descriptive,reuse/epoch_fixtures.csv,"35 epochs, largest position difference 37.0 m"
+reuse.mission_checks,130 of 130,descriptive,reuse/mission_scene_checks.csv,130 of 130
+reuse.mission_checks_by_target,129 jwst; 1 roman,descriptive,reuse/mission_scene_checks.csv,129 Webb scenario combinations and the Roman composition
+reuse.mission_composition_errors,0,descriptive,reuse/mission_scene_checks.csv,0 composition errors
+reuse.mission_scene.input_files_in_their_release_manifests,8 of 8,descriptive,reuse/mission_scene_inputs.csv,8 of 8
+reuse.mission_scene.inputs,jwst_inspect_scene v7; jwst_measured_optics v2; roman_inspect_scene v9; inspector_microsat v6.2; jwst_anomaly_scenes v6.1,descriptive,reuse/mission_scene_inputs.csv,"composes Webb release 7, Roman release 9 and vehicle release 6.2"
+reuse.mission_scene.release,v8,descriptive,reuse/mission_scene_inputs.csv,Release 8 of the mission scene
+reuse.replay,"24 frames, largest pose gap 1.1e-14 m",descriptive,reuse/mission_replay.csv,"24 frames, largest pose gap 1.1e-14 m"
+reuse.replay.package,mission_scene v7; its manifest digest equals the published release's: yes,descriptive,reuse/mission_replay_package.csv,replays on release 7 of the mission scene
+visibility.camera_comparisons,14,retrospective,damage/site_verdicts.csv; damage/footprint_by_range.csv,"over the 14 family, telescope and station comparisons"
+visibility.roman.blanket_loss.close,"0 of 6 [0.00, 0.39]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 6 [0.00, 0.39]"
+visibility.roman.blanket_loss.close.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.blanket_loss.survey,"0 of 6 [0.00, 0.39]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 6 [0.00, 0.39]"
+visibility.roman.blanket_loss.survey.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.close.range_m,21.6 to 21.7,descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,21.6 to 21.7 m
+visibility.roman.film_perforation.close,"0 of 11 [0.00, 0.26]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 11 [0.00, 0.26]"
+visibility.roman.film_perforation.close.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.film_perforation.survey,"0 of 11 [0.00, 0.26]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 11 [0.00, 0.26]"
+visibility.roman.film_perforation.survey.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.micrometeoroid_crater.close,"7 of 7 [0.65, 1.00]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"7 of 7 [0.65, 1.00]"
+visibility.roman.micrometeoroid_crater.close.cameras,"both 0, telephoto only 7, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"both 0, telephoto only 7, navigation only 0"
+visibility.roman.micrometeoroid_crater.close.mcnemar,"p = 0.015625, Holm-adjusted 0.1875",retrospective,damage/site_verdicts.csv; damage/footprint_by_range.csv,"p = 0.015625, Holm-adjusted 0.1875"
+visibility.roman.micrometeoroid_crater.survey,"7 of 7 [0.65, 1.00]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"7 of 7 [0.65, 1.00]"
+visibility.roman.micrometeoroid_crater.survey.cameras,"both 0, telephoto only 7, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.micrometeoroid_crater.survey.mcnemar,"p = 0.015625, Holm-adjusted 0.1875",retrospective,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.roman.survey.range_m,30.4 to 35.4,descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,30.4 to 35.4 m on Roman
+visibility.webb.blanket_loss.close,"4 of 6 [0.30, 0.90]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"4 of 6 [0.30, 0.90]"
+visibility.webb.blanket_loss.close.cameras,"both 0, telephoto only 4, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.blanket_loss.survey,"1 of 6 [0.03, 0.56]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"1 of 6 [0.03, 0.56]"
+visibility.webb.blanket_loss.survey.cameras,"both 0, telephoto only 1, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.close.range_m,21.6 to 21.7,descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,21.6 to 21.7 m
+visibility.webb.film_perforation.close,"3 of 24 [0.04, 0.31]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"3 of 24 [0.04, 0.31]"
+visibility.webb.film_perforation.close.cameras,"both 0, telephoto only 3, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.film_perforation.survey,"0 of 24 [0.00, 0.14]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 24 [0.00, 0.14]"
+visibility.webb.film_perforation.survey.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.membrane_or_panel_tear.close,"0 of 12 [0.00, 0.24]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 12 [0.00, 0.24]"
+visibility.webb.membrane_or_panel_tear.close.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.membrane_or_panel_tear.survey,"0 of 12 [0.00, 0.24]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"0 of 12 [0.00, 0.24]"
+visibility.webb.membrane_or_panel_tear.survey.cameras,"both 0, telephoto only 0, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.micrometeoroid_crater.close,"13 of 13 [0.77, 1.00]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"13 of 13 [0.77, 1.00]"
+visibility.webb.micrometeoroid_crater.close.cameras,"both 1, telephoto only 12, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"both 1, telephoto only 12, navigation only 0"
+visibility.webb.micrometeoroid_crater.close.mcnemar,"p = 0.000488, Holm-adjusted 0.0068",retrospective,damage/site_verdicts.csv; damage/footprint_by_range.csv,"p = 0.000488, Holm-adjusted 0.0068"
+visibility.webb.micrometeoroid_crater.survey,"13 of 13 [0.77, 1.00]",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,"13 of 13 [0.77, 1.00]"
+visibility.webb.micrometeoroid_crater.survey.cameras,"both 1, telephoto only 12, navigation only 0",descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.micrometeoroid_crater.survey.mcnemar,"p = 0.000488, Holm-adjusted 0.0068",retrospective,damage/site_verdicts.csv; damage/footprint_by_range.csv,
+visibility.webb.survey.range_m,35.9 to 45.8,descriptive,damage/site_verdicts.csv; damage/footprint_by_range.csv,35.9 to 45.8 m on Webb

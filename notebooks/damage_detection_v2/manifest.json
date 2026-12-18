@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "damage_detection_v2",
+ "source_script": "notebooks/experiments/inspector_physics/damage_detection_v2.py",
+ "proof_set": "damage_detection_v2_full_21be74",
+ "executed_utc": "2026-11-12T05:33:52Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "damage_detection_v2.ipynb",
+   "sha256": "a6c601f9aef7e9db05c98ce1fdc0dd503ba76b19694e5a9ceb69300608f61906",
+   "bytes": 4976132,
+   "executed_source_sha256": "2a28abd736c3913a71ed24aa9435fe2b762240005181366b342eb0371656ff24"
+  },
+  "html": {
+   "name": "damage_detection_v2.html",
+   "sha256": "bb29dbf822d9730392dc7dbe719c07d00aa3d6bacc721f07afb3da1fcd825215",
+   "bytes": 5658444,
+   "executed_source_sha256": "8ede19f24a30181cf2a04975ba2d7fc03810ade1c3f1dd920c763b1b935a3c50"
+  },
+  "pdf": {
+   "name": "damage_detection_v2.pdf",
+   "sha256": "f68d9a4b20b0f73dae4e6e08b55a14b184ff683abf33ec2d762ecb56a02a3981",
+   "bytes": 4075337,
+   "executed_source_sha256": "32c8c82a3346156ae211e3d80f377a116ca84ee9805e70bcfdb6f92583c1ee6f"
+  }
+ }
+}

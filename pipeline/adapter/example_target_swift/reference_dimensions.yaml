@@ -1,0 +1,74 @@
+# Published Neil Gehrels Swift Observatory dimensions the rebuilt hierarchy is validated against, as data with a citation
+# per row. Schema 2: every entry gates; a known model gap gets a model_deviation block citing the run that measured it,
+# and an unexplained gap fails. The rebuild derives from NASA's Swift.glb through swift_reference_model_v1 at one uniform
+# scale, 0.19153 m per file unit, fitted to the press kit's height and approved by the project team by picture
+#; the array span and the BAT detector region are the gaps that scale leaves, measured on the census of record.
+
+schema: 2
+
+references:
+  observatory_height_m:
+    value: 5.6388
+    units: m
+    component: whole_observatory
+    measure: axis_extent
+    axis: Z
+    frame: stage world axes, Z up along the instrument boresight
+    published_state: deployed on orbit
+    model_state: deployed
+    source_url: https://swift.gsfc.nasa.gov/news/2004/swift_presskit.pdf
+    source_quote: "Spacecraft Dimensions (deployed on orbit): 18.5 ft H x 17.75 ft W"
+    retrieved_at_utc: 2026-11-21T23:10:19Z
+    note: 18.5 ft at 0.3048 m per ft; the approved scale is fitted to this row, so the model meets it by construction (census scale check ratio 1.0000)
+
+  observatory_width_m:
+    value: 5.4102
+    units: m
+    component: whole_observatory
+    measure: axis_extent
+    axis: X
+    frame: stage world axes, X along the solar array wings
+    published_state: deployed on orbit
+    model_state: deployed
+    source_url: https://swift.gsfc.nasa.gov/news/2004/swift_presskit.pdf
+    source_quote: "Spacecraft Dimensions (deployed on orbit): 18.5 ft H x 17.75 ft W"
+    retrieved_at_utc: 2026-11-21T23:10:19Z
+    note: 17.75 ft at 0.3048 m per ft; that W is the span across the array tips is our reading, as the press kit does not say which width it gives
+    model_deviation:
+      expected_m: 7.645
+      measured_on: sealed census of record swift_source_census_v1__20261122T010251Z (outputs/census/census_summary.json, scale check "width across the solar array tips")
+      explanation: the model's array tips span 39.9154 file units, 7.645 m at the scale its height fixes, 1.413 times the press kit width; the project team approved the scale with this discrepancy shown, so the gate scores the span against its own measured value and reports the published gap alongside
+
+  bat_detector_plane_long_m:
+    value: 1.2
+    units: m
+    component: bat_detector_plane
+    measure: axis_extent
+    axis: X
+    frame: stage world axes
+    published_state: flight
+    model_state: as modelled
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    source_quote: "The BAT's 32 768 pieces of 4 × 4 × 2 mm CdZnTe (CZT) form a 1.2 × 0.6 m sensitive area in the detector plane"
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    model_deviation:
+      expected_m: 1.57
+      measured_on: sealed census of record swift_source_census_v1__20261122T010251Z (outputs/census/census_islands.csv, the union of the 516 bat_detector_plane islands)
+      explanation: the model draws the detector region as a module grid 1.57 by 1.347 m at the approved scale, larger than the published sensitive area and not in its 2 to 1 proportion; the sensitive CZT is not separable from the module housings in a model this coarse
+
+  bat_detector_plane_short_m:
+    value: 0.6
+    units: m
+    component: bat_detector_plane
+    measure: axis_extent
+    axis: Y
+    frame: stage world axes
+    published_state: flight
+    model_state: as modelled
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    source_quote: "The BAT's 32 768 pieces of 4 × 4 × 2 mm CdZnTe (CZT) form a 1.2 × 0.6 m sensitive area in the detector plane"
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    model_deviation:
+      expected_m: 1.347
+      measured_on: sealed census of record swift_source_census_v1__20261122T010251Z (outputs/census/census_islands.csv, the union of the 516 bat_detector_plane islands)
+      explanation: the short side of the same module grid; see bat_detector_plane_long_m

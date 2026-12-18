@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "mission_frames_v1",
+  "study": "scene_reconstruction",
+  "record": "records:runs/scene_reconstruction/mission_frames_v1__20261108T023439Z__member__716c41",
+  "sealed": true,
+  "manifest_sha256": "78b227d65cc2526a42a62837dcb9f34ca6bbe01612c1856782b72da60f32a486",
+  "commit": "fbf330e378c3a278146bef258c6b4d131f53b929",
+  "protocol_sha256": "63a9136da1af81524269488d951796ca24e1edb2017037f2b89fe2f0daecf725",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

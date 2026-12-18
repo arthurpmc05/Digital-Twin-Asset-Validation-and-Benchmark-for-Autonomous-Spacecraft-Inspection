@@ -1,0 +1,1 @@
+{"notebooks":[{"title":"Notebook source","path":"notebooks/experiments/lighting_epochs/sim-to-real-gap-analysis.py"}],"code":[{"title":"Registered protocol","path":"studies/lighting_epochs/protocols/sim_to_real_gap_analysis_v1.md"},{"title":"Settings","path":"config/experiments/sim_to_real_gap_analysis.yaml"}]}

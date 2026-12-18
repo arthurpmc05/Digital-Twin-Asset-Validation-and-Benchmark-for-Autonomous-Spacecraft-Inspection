@@ -1,0 +1,29 @@
+Digital Twin Asset Validation and Benchmark for Autonomous Spacecraft Inspection
+
+Copyright 2026 Arthur Perotti, Michal Maciejewski, Swapnil Daingade, Chenchen Shen, Seema Kavatkar and Sarthak Baral.
+
+This file states which licence covers which part of this repository. The full text of each licence is in the LICENSES folder. Where one file combines parts of different kinds, such as an executed notebook, each part follows its kind: program text as code, prose and tables as documentation and data, and rendered pictures as scene-derived content.
+
+1. Code
+
+The files under pipeline/ and verify/, the Makefile, the requirement files and the continuous-integration definitions are licensed under the Apache License, Version 2.0. Full text: LICENSES/Apache-2.0.txt.
+
+2. Documentation and data
+
+README.md, the files under docs/, the README of each folder, AUTHORS.md, CITATION.cff, the tables and manifests under evidence/, the provenance table and sidecars under media/, and the prose and tables of the executed notebooks under notebooks/ are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). Full text: LICENSES/CC-BY-4.0.txt.
+
+3. Scene-derived content
+
+The pictures and the film under media/, and the rendered pictures embedded in the executed notebooks under notebooks/, are licensed under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0). Full text: LICENSES/CC-BY-NC-4.0.txt.
+
+4. The recorded copy of the application
+
+The folder twin-studio/ holds a recorded copy of the project's application. Its launcher and its checking script are licensed as code under section 1. The client under twin-studio/web/ is the built form of the application's own client, licensed as code under section 1, together with third-party packages that keep their own licences; twin-studio/THIRD_PARTY_LICENSES lists each package with the licence it states and the text of its licence file. The recorded answers, the index, the lists and the pages of the folder are licensed as documentation and data under section 2, and the pictures and films under twin-studio/snapshot/files/ as scene-derived content under section 3.
+
+Third-party material
+
+This repository was made with public sources and third-party software that keep their own terms. They are listed in the NOTICE file. The licence texts in the LICENSES folder are the property of their publishers and are reproduced unchanged.
+
+Materials not in this repository
+
+The authored scenes, the material libraries, the inspection vehicle model and the raw run records are not part of this repository and are not licensed by this file. They are available on request for research use: contact@arthurperotti.io.

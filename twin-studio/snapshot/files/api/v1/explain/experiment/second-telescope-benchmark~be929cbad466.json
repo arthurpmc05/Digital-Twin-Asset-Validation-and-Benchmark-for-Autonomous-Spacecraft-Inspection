@@ -1,0 +1,1 @@
+{"title":"What This Experiment Computes","steps":["Gives the unchanged pipeline only a second telescope's model and configuration.","Measures the result against the same bars as the first telescope."],"formulas":[],"expect":"The same checks, against the same bars, on the second telescope, and a list of what needed a change."}

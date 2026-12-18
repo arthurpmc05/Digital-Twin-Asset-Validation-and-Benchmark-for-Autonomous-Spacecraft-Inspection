@@ -1,0 +1,40 @@
+# Named lighting presets for the Swift release, as data rather than as numbers inside a notebook cell. A preset is a sun
+# direction and a dome scale; the sun's illuminance, angular diameter and spectrum-derived colour stay as the environment
+# stage derives them from the measured spectrum, because a preset chooses where the sun is, not how bright it is. The
+# dome is background-only because the star map has no established radiometric scale. The Earth is not drawn (the leo
+# limits in orbit_environment.yaml).
+#
+# Azimuth is measured in the observatory plane from the +x axis (along the solar array wings), elevation above that
+# plane toward +z, the instrument boresight. The direction is where the sun sits as seen from the target. Swift keeps
+# every instrument more than 46 degrees from the Sun (technical handbook v17 s3.6), so no mission preset raises the sun
+# above 44 degrees elevation; the sun shade and the telescope apertures face -y.
+
+presets:
+  instruments_sunlit:
+    category: mission_physics
+    sun_azimuth_deg: 270.0
+    sun_elevation_deg: 40.0
+    dome_intensity_scale: 1.0
+    note: the sun on the sun-shade side, 50 degrees from the boresight, lighting the shade, the bench and the coded mask, the regime the instruments are allowed closest to the sun
+  shade_backlit:
+    category: mission_physics
+    sun_azimuth_deg: 90.0
+    sun_elevation_deg: 20.0
+    dome_intensity_scale: 1.0
+    note: the sun behind the BAT's back wall and radiators, leaving the telescope bay and the shade's inner faces in shadow against the star background
+  grazing_relief:
+    category: controlled_variation
+    sun_azimuth_deg: 0.0
+    sun_elevation_deg: 8.0
+    dome_intensity_scale: 1.0
+    note: a controlled low-angle variation along the wings and across the bench, which throws the blanket panels, the wheel drums and the cell gaps into relief
+
+presentation_presets:
+  per_view_sun_variants:
+    category: presentation
+    variant_set: validationSun
+    selection_source: camera_rig_view_name
+    note: per-view sun orientation and exposure are for readable validation imagery, not mission training or evaluation
+  gallery_fill:
+    category: presentation
+    note: gallery fill illumination is presentation-only and must not enter mission training or evaluation

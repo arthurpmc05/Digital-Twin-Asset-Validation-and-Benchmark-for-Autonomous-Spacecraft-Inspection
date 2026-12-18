@@ -1,0 +1,7 @@
+measure,reference,published_m,measured_units,implied_m_per_unit,fit,model_m,residual_frac,within_tolerance
+primary_mirror_diameter,primary_mirror_diameter_m,2.4,57.46947926237352,0.041761297140747375,True,2.1202477531921415,-0.11656343616994103,False
+high_gain_antenna_diameter,high_gain_antenna_diameter_m,1.707,47.78297034576538,0.035724024430626,True,1.762878954478133,0.032735181299433425,True
+solar_array_panel_size[0],solar_array_sun_shield_panel_size_m,2.1,58.89249801635742,0.03565819197237523,True,2.172747834184872,0.03464182580232,True
+solar_array_panel_size[1],solar_array_sun_shield_panel_size_m,3.0,79.75394439697266,0.03761569440462528,True,2.942398705996356,-0.019200431334548074,True
+deployed_length,observatory_deployed_length_m,12.7,344.23448181152344,0.03689345684710793,True,12.7,0.0,True
+deployed_width,observatory_deployed_width_m,4.4,183.50079345703125,0.02397809795318574,False,6.769978604817048,0.5386315010947835,False

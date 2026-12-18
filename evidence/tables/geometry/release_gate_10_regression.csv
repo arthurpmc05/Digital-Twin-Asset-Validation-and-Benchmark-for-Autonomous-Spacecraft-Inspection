@@ -1,0 +1,22 @@
+telescope,release,evaluation_utc,evaluation,preset,views,views_judged,first_comparison_failed_views,confirmation_views_judged,confirmation_failed_views,outcome,preset_passed,accepted_change_entry,seeded_change_refused,gate_passed
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,grazing_relief,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,mirror_specular,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,sunshield_backlit,12,11,11,11,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,grazing_relief,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,mirror_specular,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,sunshield_backlit,12,11,11,11,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,grazing_relief,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,mirror_specular,12,12,12,12,0,unconfirmed,True,no,True,True
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,sunshield_backlit,12,11,11,11,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,grazing_relief,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,mirror_specular,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,sunshield_backlit,12,12,12,12,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,grazing_relief,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,mirror_specular,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,sunshield_backlit,12,12,12,12,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,grazing_relief,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,mirror_specular,12,10,10,10,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,sunshield_backlit,12,12,12,12,0,unconfirmed,True,no,True,True
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,grazing_relief,12,12,12,12,4,regression,False,yes,True,False
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,mirror_specular,12,12,3,12,3,regression,False,yes,True,False
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,sunshield_backlit,12,12,12,12,4,regression,False,yes,True,False

@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "jwst_anomaly_scenes",
+  "version": "v4",
+  "path": "assets:digital_twin/jwst_anomaly_scenes/versions/v4",
+  "status": "retired",
+  "manifest_sha256": "6118e15125030df97ce83bb1fdfbf3cbf3b3fe005da477ab5047baafdc4fee1a",
+  "commit": null,
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

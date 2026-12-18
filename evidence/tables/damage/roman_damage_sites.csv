@@ -1,0 +1,121 @@
+scene,scene_kind,anomaly_key,family_class,drawn,status,location,characteristic_size_m
+combined_full,combined,A1001,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full,combined,A1002,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full,combined,A1003,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full,combined,A1004,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full,combined,A1005,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full,combined,A1006,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0026136742343384
+combined_full,combined,A1007,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0051879444822281
+combined_full,combined,A1008,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_full,combined,A1009,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_full,combined,A1010,film_perforation,True,authored,aperture cover (Cover_001),0.0011441153554859
+combined_full,combined,A1011,film_perforation,True,authored,aperture cover (Cover_001),0.0014166101979499
+combined_full,combined,A1012,film_perforation,True,authored,aperture cover (Cover_001),0.001814247995579
+combined_full,combined,A1013,film_perforation,True,authored,aperture cover (Cover_001),0.0009713048670105
+combined_full,combined,A1014,film_perforation,True,authored,aperture cover (Cover_001),0.0011298518880443
+combined_full,combined,A1015,film_perforation,True,authored,aperture cover (Cover_001),0.0011841978442384
+combined_full,combined,A1016,film_perforation,True,authored,aperture cover (Cover_001),0.0006200612389548
+combined_full,combined,A1017,film_perforation,True,authored,aperture cover (Cover_001),0.0007320110902993
+combined_full,combined,A1018,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0013258395300172
+combined_full,combined,A1019,blanket_loss,True,authored,spacecraft bus (Panel_000),0.0015155905260499
+combined_full,combined,A1020,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0008683089371104
+combined_full,combined,A1021,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0009846313482724
+combined_full,combined,A1022,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0005549000919421
+combined_full,combined,A1023,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0006305022665866
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full,combined,,segment_figure,False,not_drawn,,
+combined_full,combined,,leak_plume,False,not_drawn,,
+combined_full_low,combined,A1001,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full_low,combined,A1002,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full_low,combined,A1003,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full_low,combined,A1004,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full_low,combined,A1005,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_full_low,combined,A1006,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0026136742343384
+combined_full_low,combined,A1007,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0051879444822281
+combined_full_low,combined,A1008,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_full_low,combined,A1009,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_full_low,combined,A1010,film_perforation,True,authored,aperture cover (Cover_001),0.0011441153554859
+combined_full_low,combined,A1011,film_perforation,True,authored,aperture cover (Cover_001),0.0014166101979499
+combined_full_low,combined,A1012,film_perforation,True,authored,aperture cover (Cover_001),0.001814247995579
+combined_full_low,combined,A1013,film_perforation,True,authored,aperture cover (Cover_001),0.0009713048670105
+combined_full_low,combined,A1014,film_perforation,True,authored,aperture cover (Cover_001),0.0011298518880443
+combined_full_low,combined,A1015,film_perforation,True,authored,aperture cover (Cover_001),0.0011841978442384
+combined_full_low,combined,A1016,film_perforation,True,authored,aperture cover (Cover_001),0.0006200612389548
+combined_full_low,combined,A1017,film_perforation,True,authored,aperture cover (Cover_001),0.0007320110902993
+combined_full_low,combined,A1018,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0013258395300172
+combined_full_low,combined,A1019,blanket_loss,True,authored,spacecraft bus (Panel_000),0.0015155905260499
+combined_full_low,combined,A1020,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0008683089371104
+combined_full_low,combined,A1021,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0009846313482724
+combined_full_low,combined,A1022,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0005549000919421
+combined_full_low,combined,A1023,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0006305022665866
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full_low,combined,,segment_figure,False,not_drawn,,
+combined_full_low,combined,,leak_plume,False,not_drawn,,
+combined_p50,combined,A1001,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p50,combined,A1002,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p50,combined,A1003,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p50,combined,A1004,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p50,combined,A1005,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p50,combined,A1006,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0026136742343384
+combined_p50,combined,A1007,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0051879444822281
+combined_p50,combined,A1008,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_p50,combined,A1009,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_p50,combined,A1010,film_perforation,True,authored,aperture cover (Cover_001),0.0014166101979499
+combined_p50,combined,A1011,film_perforation,True,authored,aperture cover (Cover_001),0.0009713048670105
+combined_p50,combined,A1012,film_perforation,True,authored,aperture cover (Cover_001),0.0006200612389548
+combined_p50,combined,A1013,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0013258395300172
+combined_p50,combined,A1014,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0008683089371104
+combined_p50,combined,A1015,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0005549000919421
+combined_p50,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_p50,combined,,segment_figure,False,not_drawn,,
+combined_p50,combined,,leak_plume,False,not_drawn,,
+combined_p90,combined,A1001,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p90,combined,A1002,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p90,combined,A1003,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p90,combined,A1004,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p90,combined,A1005,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+combined_p90,combined,A1006,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0026136742343384
+combined_p90,combined,A1007,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0051879444822281
+combined_p90,combined,A1008,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_p90,combined,A1009,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+combined_p90,combined,A1010,film_perforation,True,authored,aperture cover (Cover_001),0.001814247995579
+combined_p90,combined,A1011,film_perforation,True,authored,aperture cover (Cover_001),0.0011298518880443
+combined_p90,combined,A1012,film_perforation,True,authored,aperture cover (Cover_001),0.0007320110902993
+combined_p90,combined,A1013,blanket_loss,True,authored,spacecraft bus (Panel_000),0.0015155905260499
+combined_p90,combined,A1014,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0009846313482724
+combined_p90,combined,A1015,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0006305022665866
+combined_p90,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_p90,combined,,segment_figure,False,not_drawn,,
+combined_p90,combined,,leak_plume,False,not_drawn,,
+crater_flight_01,single,A0101,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+crater_flight_02,single,A0102,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+crater_flight_03,single,A0103,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+crater_flight_04,single,A0104,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+crater_flight_05,single,A0105,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0041686730147024
+crater_band_1y,single,A0111,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0026136742343384
+crater_band_10y,single,A0112,micrometeoroid_crater,True,authored,primary mirror (Segment_00),0.0051879444822281
+crater_micro_01,single,A0121,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+crater_micro_02,single,A0122,micrometeoroid_crater,True,authored,primary mirror (Segment_00),2.9124731758421416e-06
+mli_opening_roman_mli_once_per_1_years_p50,single,A0801,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0005549000919421
+mli_opening_roman_mli_once_per_1_years_p90,single,A0802,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0006305022665866
+mli_opening_roman_mli_once_per_10_years_p50,single,A0803,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0008683089371104
+mli_opening_roman_mli_once_per_10_years_p90,single,A0804,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0009846313482724
+mli_opening_roman_mli_once_per_100_years_p50,single,A0805,blanket_loss,True,authored,spacecraft bus (Panel_001),0.0013258395300172
+mli_opening_roman_mli_once_per_100_years_p90,single,A0806,blanket_loss,True,authored,spacecraft bus (Panel_000),0.0015155905260499
+perforation_a_roman_perforation_once_per_1_years_p50,single,A0201,film_perforation,True,authored,aperture cover (Cover_001),0.0006200612389548
+perforation_a_roman_perforation_once_per_1_years_p90,single,A0202,film_perforation,True,authored,aperture cover (Cover_001),0.0007320110902993
+perforation_a_roman_perforation_once_per_10_years_p50,single,A0203,film_perforation,True,authored,aperture cover (Cover_001),0.0009713048670105
+perforation_a_roman_perforation_once_per_10_years_p90,single,A0204,film_perforation,True,authored,aperture cover (Cover_001),0.0011298518880443
+perforation_a_roman_perforation_once_per_100_years_p50,single,A0205,film_perforation,True,authored,aperture cover (Cover_001),0.0014166101979499
+perforation_a_roman_perforation_once_per_100_years_p90,single,A0206,film_perforation,True,authored,aperture cover (Cover_001),0.001814247995579
+perforation_c_roman_perforation_once_per_1_years_p10,single,A0213,film_perforation,True,authored,aperture cover (Cover_001),0.0004522741992354
+perforation_c_roman_perforation_once_per_10_years_p10,single,A0214,film_perforation,True,authored,aperture cover (Cover_001),0.0007192487585378
+perforation_c_roman_perforation_once_per_100_years_p10,single,A0215,film_perforation,True,authored,aperture cover (Cover_001),0.0011441153554859
+perforation_f_roman_perforation_once_per_1_years_p95,single,A0222,film_perforation,True,authored,aperture cover (Cover_001),0.0007559426618448
+perforation_f_roman_perforation_once_per_10_years_p95,single,A0223,film_perforation,True,authored,aperture cover (Cover_001),0.0011841978442384

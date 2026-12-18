@@ -1,0 +1,26 @@
+rule,kind,field,check,expected,measured,detail,verdict
+stage.opens: opens_without_error,custom,stage.opens,opens_without_error,stage opens,338 prims,,passed
+stage.up_axis: equals,custom,stage.up_axis,equals,Z,Z,,passed
+stage.meters_per_unit: equals,custom,stage.meters_per_unit,equals,1,1,,passed
+stage.default_prim: equals,custom,stage.default_prim,equals,World,World,,passed
+component.primary_mirror_segments: exactly,custom,component.primary_mirror_segments,exactly,1,1,pattern=/PrimaryMirror/Segment_ example=/World/PrimaryMirror/Segment_00,passed
+component.solar_array_sunshield: at_least,custom,component.solar_array_sunshield,at_least,1,15,pattern=/SolarArraySunShield example=/World/SolarArraySunShield,passed
+component.high_gain_antenna: at_least,custom,component.high_gain_antenna,at_least,1,13,pattern=/HighGainAntenna example=/World/HighGainAntenna,passed
+component.support_truss: at_least,custom,component.support_truss,at_least,1,3,pattern=/SupportTruss example=/World/SupportTruss,passed
+component.instrument_module: at_least,custom,component.instrument_module,at_least,1,19,pattern=/Instruments example=/World/Instruments,passed
+component.optical_barrel: at_least,custom,component.optical_barrel,at_least,1,31,pattern=/OpticalBarrel example=/World/OpticalBarrel,passed
+component.spacecraft_bus: at_least,custom,component.spacecraft_bus,at_least,1,8,pattern=/Bus example=/World/Bus,passed
+component.secondary_mirror: at_least,custom,component.secondary_mirror,at_least,1,5,pattern=/SecondaryMirror example=/World/SecondaryMirror,passed
+component.aperture_cover: at_least,custom,component.aperture_cover,at_least,1,7,pattern=/ApertureCover example=/World/ApertureCover,passed
+component.star_tracker: at_least,custom,component.star_tracker,at_least,1,4,pattern=/StarTracker example=/World/StarTracker,passed
+component.wide_field_instrument: at_least,custom,component.wide_field_instrument,at_least,1,5,pattern=/Instruments/WideFieldInstrument example=/World/Instruments/WideFieldInstrument,passed
+component.coronagraph: at_least,custom,component.coronagraph,at_least,1,9,pattern=/Instruments/Coronagraph example=/World/Instruments/Coronagraph,passed
+component.secondary_support: at_least,custom,component.secondary_support,at_least,1,3,pattern=/SecondarySupport example=/World/SecondarySupport,passed
+labels.coverage: at_least,custom,labels.coverage,at_least,1.000 over ['Mesh'],1.000 (52/52),,passed
+residual.fraction: at_most,custom,residual.fraction,at_most,0.200,0.1731 (9/52 unassigned),attribute=semantic:class residual_class=unclassified_structure,passed
+zone.approach_corridor: exists,custom,zone.approach_corridor,exists,/World/Zones/ApproachCorridor,present,,passed
+zone.keep_out_shell: exists,custom,zone.keep_out_shell,exists,/World/Zones/KeepOutShell,present,,passed
+zone.standoff_shell: exists,custom,zone.standoff_shell,exists,/World/Zones/StandoffShell,present,,passed
+zone.mirror_survey_zone: exists,custom,zone.mirror_survey_zone,exists,/World/Zones/MirrorSurvey,present,,passed
+zone.sunshield_survey_zone: exists,custom,zone.sunshield_survey_zone,exists,/World/Zones/SunshieldSurvey,present,,passed
+references.unresolved: at_most,custom,references.unresolved,at_most,1,1,layers=19 assets=27 mdl_search_path=OmniPBR.mdl first=gltf/pbr.mdl,passed

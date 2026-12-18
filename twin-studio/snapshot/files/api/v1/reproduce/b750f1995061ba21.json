@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "roman_side_by_side",
+  "version": "v3",
+  "path": "assets:digital_twin/roman_side_by_side/versions/v3",
+  "status": "current",
+  "manifest_sha256": "7121aeee359465fd35aa0033503b0844f5864731868b4b2bb11e8cfaa0db4407",
+  "commit": "92725ebaf255e7e6ddba63040740ac3de82bbd29",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

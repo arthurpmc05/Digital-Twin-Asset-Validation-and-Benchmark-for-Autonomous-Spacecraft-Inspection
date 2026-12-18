@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:09 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "photo_validation_scene_comparison_v1",
+  "study": "lighting_epochs",
+  "record": "records:runs/lighting_epochs/photo_validation_scene_comparison_v1__20261203T135008Z__member__ce411c",
+  "sealed": true,
+  "manifest_sha256": "f83468b8f9a9eb82cbd7329eabb4530b46140099eebe41d63b0bfd7b0a819a23",
+  "commit": "453c1947a8c7f2bf4c248de389c38aa215f405e0",
+  "protocol_sha256": "0eb5267ad9ad4b1c19af2b3288873bc72fb62b6f461a8ef937b4df0243ab341e",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

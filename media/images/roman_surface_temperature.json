@@ -1,0 +1,23 @@
+{
+ "file": "images/roman_surface_temperature.png",
+ "sha256": "96d1bdf118715a9090b73944fca9b8b2df239558034c4c36578e4c7b6f3a16dc",
+ "bytes": 320034,
+ "kind": "data rendering",
+ "subject": "modelled surface temperature of the Roman twin, Sun side",
+ "scene": "Roman twin with its per-face thermal state",
+ "camera": "presentation camera, not an inspector thermal camera",
+ "renderer": "mesh ray cast of the per-face temperature, primary visibility, no shading",
+ "pixels": "3840x2160",
+ "mean_luma_8bit": 68.31,
+ "share_darker_than_10_of_255": 0.0,
+ "bytes_are": "the source file's own bytes",
+ "metadata": "none in the source file",
+ "source_kind": "sealed run record",
+ "source": "reuse_reproduction / ts2_media_v1 / 20261203T201245Z / 3db13b",
+ "source_file": "outputs/thermal/roman/thermal_roman_sun_side.png",
+ "source_sha256": "96d1bdf118715a9090b73944fca9b8b2df239558034c4c36578e4c7b6f3a16dc",
+ "source_manifest_sha256": "56ba8fee7b465e2fbc8e0cd2481970e7d143c36fbef35f6b9fc75570e3addb55",
+ "credit": "Geometry derived from NASA's Nancy Grace Roman Space Telescope model (NASA, public domain).",
+ "licence_class": "scene content",
+ "caveat": "A modelled steady state from our radiative model, not flight telemetry."
+}

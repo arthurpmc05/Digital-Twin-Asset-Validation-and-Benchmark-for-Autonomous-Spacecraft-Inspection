@@ -1,0 +1,35 @@
+# Provenance the Swift release manifest records for every file it ships. Every file is a derived work of NASA's 3D
+# Resources Swift.glb through swift_reference_model_v1 and the measured lighting corpus; licences carry forward from the
+# sources' rows.
+schema: release_provenance_v1
+license_review_status: complete
+license_review_owed_for: []
+
+upstream:
+  swift_geometry:
+    license: NASA media usage / US Gov public domain
+    license_documented_in: the raw manifest rows of swift_geometry/Swift.glb and swift_geometry/citations_20261121/nasa_images_and_media_usage_guidelines.html, and the intake record provenance/swift_geometry_swift_intake_20261121_record.json
+    contributes: NASA's 3D Resources Swift model (April 15, 2025, NASA/Christopher R. Meaney) the hierarchy is rebuilt from, through the reference model's geometry layer
+  jwst_ephemeris:
+    license: JPL Horizons, US Gov public domain
+    license_documented_in: the raw manifest rows under jwst_ephemeris/
+    contributes: the reference object's sun-centred and Earth-centred states whose difference places the Earth, and so Swift at the geocentre, relative to the sun
+  env_lighting:
+    license: NASA SVS Deep Star Maps 2020 with Gaia DR2 under CC BY-NC 3.0 IGO (credit NASA/GSFC Scientific Visualization Studio and ESA/Gaia/DPAC), TSIS-1 HSRS NASA open mission data (cite Coddington et al. 2021 and LASP LISIRD), refractiveindex.info optical constants CC0 1.0, scene content distributed under CC BY-NC 4.0
+    license_documented_in: decisions a recorded decision, a recorded decision and a recorded decision, as for the other targets
+    sources: NASA SVS Deep Star Maps 2020; TSIS-1 Hybrid Solar Reference Spectrum via LASP LISIRD; refractiveindex.info n and k data for aluminium and silicon
+    contributes: the measured solar spectrum and optical constants behind the authored sun and the material layers, and the star map used as background only
+
+roles:
+  root:
+    intended_use: the published interface contract and the acceptance evidence a consumer reads before loading the scene
+    derives_from: [swift_geometry, env_lighting, jwst_ephemeris]
+  layers:
+    intended_use: the composed USD layers the scene references
+    derives_from: [swift_geometry, env_lighting]
+  validation_renders:
+    intended_use: path-traced validation evidence, each render reproducible from its own settings sidecar
+    derives_from: [swift_geometry, env_lighting]
+  package:
+    intended_use: the release candidate layers the gate scores the eight acceptance dimensions against
+    derives_from: [swift_geometry, env_lighting]

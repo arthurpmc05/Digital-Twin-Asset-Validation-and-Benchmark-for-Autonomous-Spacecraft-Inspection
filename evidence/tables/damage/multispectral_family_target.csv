@@ -1,0 +1,4 @@
+family_class,sites,v2_best,v3_visible_best,L,T,v3_best,required,met
+film_perforation,9,0,6,1,6,7,1,True
+membrane_or_panel_tear,3,0,0,3,3,3,1,True
+micrometeoroid_crater,5,0,5,0,0,5,1,True

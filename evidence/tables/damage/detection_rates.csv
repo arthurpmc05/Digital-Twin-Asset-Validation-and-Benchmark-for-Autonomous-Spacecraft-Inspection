@@ -1,0 +1,127 @@
+renderer,telescope,family,distance,measure,sites,detected,rate,wilson_low,wilson_high
+path_tracer,jwst,blanket_loss,site,detected,6,4,0.6666666666666666,0.29999331299474324,0.9032285897864654
+path_tracer,jwst,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+path_tracer,jwst,blanket_loss,site,telephoto,6,4,0.6666666666666666,0.29999331299474324,0.9032285897864654
+path_tracer,jwst,blanket_loss,survey,detected,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+path_tracer,jwst,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+path_tracer,jwst,blanket_loss,survey,telephoto,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+path_tracer,jwst,film_perforation,site,detected,24,3,0.125,0.04344334046194118,0.3100388144515548
+path_tracer,jwst,film_perforation,site,navigation camera,24,0,0.0,0.0,0.13797620655132792
+path_tracer,jwst,film_perforation,site,telephoto,24,3,0.125,0.04344334046194118,0.3100388144515548
+path_tracer,jwst,film_perforation,survey,detected,24,0,0.0,0.0,0.13797620655132792
+path_tracer,jwst,film_perforation,survey,navigation camera,24,0,0.0,0.0,0.13797620655132792
+path_tracer,jwst,film_perforation,survey,telephoto,24,0,0.0,0.0,0.13797620655132792
+path_tracer,jwst,membrane_or_panel_tear,site,detected,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,membrane_or_panel_tear,site,navigation camera,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,membrane_or_panel_tear,site,telephoto,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,membrane_or_panel_tear,survey,detected,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,membrane_or_panel_tear,survey,navigation camera,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,membrane_or_panel_tear,survey,telephoto,12,0,0.0,0.0,0.2424940095530979
+path_tracer,jwst,micrometeoroid_crater,site,detected,13,13,1.0,0.7719046248681998,1.0
+path_tracer,jwst,micrometeoroid_crater,site,navigation camera,13,1,0.07692307692307693,0.013710421090225994,0.333139511713605
+path_tracer,jwst,micrometeoroid_crater,site,telephoto,13,13,1.0,0.7719046248681998,1.0
+path_tracer,jwst,micrometeoroid_crater,survey,detected,13,13,1.0,0.7719046248681998,1.0
+path_tracer,jwst,micrometeoroid_crater,survey,navigation camera,13,1,0.07692307692307693,0.013710421090225994,0.333139511713605
+path_tracer,jwst,micrometeoroid_crater,survey,telephoto,13,13,1.0,0.7719046248681998,1.0
+path_tracer,roman,blanket_loss,site,detected,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,blanket_loss,site,telephoto,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,blanket_loss,survey,detected,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,blanket_loss,survey,telephoto,6,0,0.0,0.0,0.39033429165637346
+path_tracer,roman,film_perforation,site,detected,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,film_perforation,site,navigation camera,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,film_perforation,site,telephoto,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,film_perforation,survey,detected,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,film_perforation,survey,navigation camera,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,film_perforation,survey,telephoto,11,0,0.0,0.0,0.25883296999442634
+path_tracer,roman,micrometeoroid_crater,site,detected,7,7,1.0,0.6456695613241317,1.0
+path_tracer,roman,micrometeoroid_crater,site,navigation camera,7,0,0.0,0.0,0.35433043867586833
+path_tracer,roman,micrometeoroid_crater,site,telephoto,7,7,1.0,0.6456695613241317,1.0
+path_tracer,roman,micrometeoroid_crater,survey,detected,7,7,1.0,0.6456695613241317,1.0
+path_tracer,roman,micrometeoroid_crater,survey,navigation camera,7,0,0.0,0.0,0.35433043867586833
+path_tracer,roman,micrometeoroid_crater,survey,telephoto,7,7,1.0,0.6456695613241317,1.0
+rasterizer,jwst,blanket_loss,site,detected,6,3,0.5,0.18761630498040816,0.8123836950195918
+rasterizer,jwst,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rasterizer,jwst,blanket_loss,site,telephoto,6,3,0.5,0.18761630498040816,0.8123836950195918
+rasterizer,jwst,blanket_loss,survey,detected,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+rasterizer,jwst,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rasterizer,jwst,blanket_loss,survey,telephoto,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+rasterizer,jwst,film_perforation,site,detected,24,14,0.5833333333333334,0.38834665724338885,0.7553239749980565
+rasterizer,jwst,film_perforation,site,navigation camera,24,0,0.0,0.0,0.13797620655132792
+rasterizer,jwst,film_perforation,site,telephoto,24,14,0.5833333333333334,0.38834665724338885,0.7553239749980565
+rasterizer,jwst,film_perforation,survey,detected,24,4,0.16666666666666666,0.06678676282131818,0.3585307082129004
+rasterizer,jwst,film_perforation,survey,navigation camera,24,0,0.0,0.0,0.13797620655132792
+rasterizer,jwst,film_perforation,survey,telephoto,24,4,0.16666666666666666,0.06678676282131818,0.3585307082129004
+rasterizer,jwst,membrane_or_panel_tear,site,detected,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,membrane_or_panel_tear,site,navigation camera,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,membrane_or_panel_tear,site,telephoto,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,membrane_or_panel_tear,survey,detected,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,membrane_or_panel_tear,survey,navigation camera,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,membrane_or_panel_tear,survey,telephoto,12,0,0.0,0.0,0.2424940095530979
+rasterizer,jwst,micrometeoroid_crater,site,detected,13,13,1.0,0.7719046248681998,1.0
+rasterizer,jwst,micrometeoroid_crater,site,navigation camera,13,2,0.15384615384615385,0.04325817796522907,0.4223463125106327
+rasterizer,jwst,micrometeoroid_crater,site,telephoto,13,13,1.0,0.7719046248681998,1.0
+rasterizer,jwst,micrometeoroid_crater,survey,detected,13,12,0.9230769230769231,0.666860488286395,0.986289578909774
+rasterizer,jwst,micrometeoroid_crater,survey,navigation camera,13,1,0.07692307692307693,0.013710421090225994,0.333139511713605
+rasterizer,jwst,micrometeoroid_crater,survey,telephoto,13,12,0.9230769230769231,0.666860488286395,0.986289578909774
+rasterizer,roman,blanket_loss,site,detected,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,blanket_loss,site,telephoto,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,blanket_loss,survey,detected,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,blanket_loss,survey,telephoto,6,0,0.0,0.0,0.39033429165637346
+rasterizer,roman,film_perforation,site,detected,11,5,0.45454545454545453,0.21271271487637833,0.7199084642140241
+rasterizer,roman,film_perforation,site,navigation camera,11,0,0.0,0.0,0.25883296999442634
+rasterizer,roman,film_perforation,site,telephoto,11,5,0.45454545454545453,0.21271271487637833,0.7199084642140241
+rasterizer,roman,film_perforation,survey,detected,11,1,0.09090909090909091,0.016232172705325593,0.3773584391082959
+rasterizer,roman,film_perforation,survey,navigation camera,11,0,0.0,0.0,0.25883296999442634
+rasterizer,roman,film_perforation,survey,telephoto,11,1,0.09090909090909091,0.016232172705325593,0.3773584391082959
+rasterizer,roman,micrometeoroid_crater,site,detected,7,7,1.0,0.6456695613241317,1.0
+rasterizer,roman,micrometeoroid_crater,site,navigation camera,7,0,0.0,0.0,0.35433043867586833
+rasterizer,roman,micrometeoroid_crater,site,telephoto,7,7,1.0,0.6456695613241317,1.0
+rasterizer,roman,micrometeoroid_crater,survey,detected,7,7,1.0,0.6456695613241317,1.0
+rasterizer,roman,micrometeoroid_crater,survey,navigation camera,7,0,0.0,0.0,0.35433043867586833
+rasterizer,roman,micrometeoroid_crater,survey,telephoto,7,7,1.0,0.6456695613241317,1.0
+rtx_realtime,jwst,blanket_loss,site,detected,6,3,0.5,0.18761630498040816,0.8123836950195918
+rtx_realtime,jwst,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,jwst,blanket_loss,site,telephoto,6,3,0.5,0.18761630498040816,0.8123836950195918
+rtx_realtime,jwst,blanket_loss,survey,detected,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+rtx_realtime,jwst,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,jwst,blanket_loss,survey,telephoto,6,1,0.16666666666666666,0.030053369411815023,0.5635028250257673
+rtx_realtime,jwst,film_perforation,site,detected,24,0,0.0,0.0,0.13797620655132792
+rtx_realtime,jwst,film_perforation,site,navigation camera,24,0,0.0,0.0,0.13797620655132792
+rtx_realtime,jwst,film_perforation,site,telephoto,24,0,0.0,0.0,0.13797620655132792
+rtx_realtime,jwst,film_perforation,survey,detected,24,1,0.041666666666666664,0.007393456083597233,0.20241806658845338
+rtx_realtime,jwst,film_perforation,survey,navigation camera,24,0,0.0,0.0,0.13797620655132792
+rtx_realtime,jwst,film_perforation,survey,telephoto,24,1,0.041666666666666664,0.007393456083597233,0.20241806658845338
+rtx_realtime,jwst,membrane_or_panel_tear,site,detected,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,membrane_or_panel_tear,site,navigation camera,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,membrane_or_panel_tear,site,telephoto,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,membrane_or_panel_tear,survey,detected,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,membrane_or_panel_tear,survey,navigation camera,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,membrane_or_panel_tear,survey,telephoto,12,0,0.0,0.0,0.2424940095530979
+rtx_realtime,jwst,micrometeoroid_crater,site,detected,13,13,1.0,0.7719046248681998,1.0
+rtx_realtime,jwst,micrometeoroid_crater,site,navigation camera,13,1,0.07692307692307693,0.013710421090225994,0.333139511713605
+rtx_realtime,jwst,micrometeoroid_crater,site,telephoto,13,13,1.0,0.7719046248681998,1.0
+rtx_realtime,jwst,micrometeoroid_crater,survey,detected,13,13,1.0,0.7719046248681998,1.0
+rtx_realtime,jwst,micrometeoroid_crater,survey,navigation camera,13,1,0.07692307692307693,0.013710421090225994,0.333139511713605
+rtx_realtime,jwst,micrometeoroid_crater,survey,telephoto,13,13,1.0,0.7719046248681998,1.0
+rtx_realtime,roman,blanket_loss,site,detected,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,blanket_loss,site,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,blanket_loss,site,telephoto,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,blanket_loss,survey,detected,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,blanket_loss,survey,navigation camera,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,blanket_loss,survey,telephoto,6,0,0.0,0.0,0.39033429165637346
+rtx_realtime,roman,film_perforation,site,detected,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,film_perforation,site,navigation camera,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,film_perforation,site,telephoto,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,film_perforation,survey,detected,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,film_perforation,survey,navigation camera,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,film_perforation,survey,telephoto,11,0,0.0,0.0,0.25883296999442634
+rtx_realtime,roman,micrometeoroid_crater,site,detected,7,7,1.0,0.6456695613241317,1.0
+rtx_realtime,roman,micrometeoroid_crater,site,navigation camera,7,0,0.0,0.0,0.35433043867586833
+rtx_realtime,roman,micrometeoroid_crater,site,telephoto,7,7,1.0,0.6456695613241317,1.0
+rtx_realtime,roman,micrometeoroid_crater,survey,detected,7,7,1.0,0.6456695613241317,1.0
+rtx_realtime,roman,micrometeoroid_crater,survey,navigation camera,7,0,0.0,0.0,0.35433043867586833
+rtx_realtime,roman,micrometeoroid_crater,survey,telephoto,7,7,1.0,0.6456695613241317,1.0

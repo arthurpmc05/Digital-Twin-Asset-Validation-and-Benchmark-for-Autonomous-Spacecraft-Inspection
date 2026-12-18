@@ -1,0 +1,1 @@
+{"page":"glossary","title":"Glossary","route":"/glossary","data_science":"Data provenance: each term is defined once, in the layer this page reads, in the words the other pages use for it.","code":[{"title":"Glossary endpoint","path":"src/apps/studio/routes/glossary.py"},{"title":"Glossary terms","path":"config/result_glossary_v1.yaml"}]}

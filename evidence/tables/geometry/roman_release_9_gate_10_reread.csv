@@ -1,0 +1,2 @@
+evaluation_utc,evaluation,reading,gate_passed,accepted_change_entries,accepted_label_classes,scope_holds,scope_views,scope_views_with_change_outside_the_accepted_classes,canary_refused,control_preset,control_view,control_label_class,control_pixels,control_verdict,control_failed,control_other_views_failed
+20261215T093858Z,cdce5c,reread of the regression check under the registered accepted-change entries,true,roman_v9_secondary_support_relabel,optical_barrel; secondary_support_strut,true,11,0,true,grazing_relief,approach,high_gain_antenna,6150,regression,true,0

@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "fidelity_compute_curve_v1",
+ "source_script": "notebooks/experiments/render_fidelity_regression/fidelity_compute_curve_v1.py",
+ "proof_set": "fidelity_compute_curve_v1_full_b32a08",
+ "executed_utc": "2026-11-19T15:11:33Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "fidelity_compute_curve_v1.ipynb",
+   "sha256": "c2b3e462c4000796b982d11603928266ba50825ab729bc6c6be158edefb591cb",
+   "bytes": 996616,
+   "executed_source_sha256": "67af568ff940ba239141fff6f881a56f882b1ece3cced263ef6c3f21c6244c90"
+  },
+  "html": {
+   "name": "fidelity_compute_curve_v1.html",
+   "sha256": "e53dc4ea9ad527b2ed3e379adc992e1b167cb3915f7cd0b5a05f67ad27adb906",
+   "bytes": 1581321,
+   "executed_source_sha256": "f3d2fb5343edcec500c01386dc101fc95b3ff5708100ac2b7e367a0bfa930900"
+  },
+  "pdf": {
+   "name": "fidelity_compute_curve_v1.pdf",
+   "sha256": "c6ddf4f7be1e194cbf15bc2a5dc475a4146b00ba0c10f0d429ca3318b9a5085d",
+   "bytes": 825418,
+   "executed_source_sha256": "055734c8e39367a72e0f96be75c7b83f69c25fcfba77ba801fff23ec56134932"
+  }
+ }
+}

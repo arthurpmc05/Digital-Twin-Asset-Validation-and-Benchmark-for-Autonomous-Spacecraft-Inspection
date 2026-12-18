@@ -1,0 +1,35 @@
+# Swift's low Earth orbit as published, for the leo regime of target adapter schema v1.3. The lighting stage places the
+# spacecraft at the geocentre; the apogee radius over the sun distance bounds the error of that sun direction, and the
+# altitude fixes the Earth's angular size, which the run reports. Every value carries the page it is quoted from.
+schema: 1
+target: swift
+regime: leo
+orbit:
+  perigee_altitude_km:
+    value: 584.0
+    units: km
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    source_quote: "Swift was launched on November 20, 2004 in a 584 × 601 km orbit with an inclination of 20.6 degrees and an orbital period of approximately 95 minutes."
+  apogee_altitude_km:
+    value: 601.0
+    units: km
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    source_quote: "Swift was launched on November 20, 2004 in a 584 × 601 km orbit with an inclination of 20.6 degrees and an orbital period of approximately 95 minutes."
+  inclination_deg:
+    value: 20.6
+    units: deg
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    source_quote: "Swift was launched on November 20, 2004 in a 584 × 601 km orbit with an inclination of 20.6 degrees and an orbital period of approximately 95 minutes."
+  period_min:
+    value: 95.0
+    units: min
+    source_url: https://swift.gsfc.nasa.gov/proposals/tech_appd/swiftta_v17.pdf
+    retrieved_at_utc: 2026-11-21T23:10:26Z
+    source_quote: "Swift was launched on November 20, 2004 in a 584 × 601 km orbit with an inclination of 20.6 degrees and an orbital period of approximately 95 minutes."
+limits:
+  - "these are the launch orbit's elements; NASA's 2026 Swift Boost fact sheet (FS-2026-5-624-GSFC, https://assets.science.nasa.gov/content/dam/science/missions/swift-observatory/homepage/swift-boost-hub/SwiftBoost_NASAfacts.pdf, retrieved 2026-11-21T23:10:35Z) states the orbit 'has entered a phase of rapid decay' and that a boost needs 'Swift's average altitude ... above about 185 miles (about 300 kilometers)', so the altitude at the programme epoch is lower and not published in the held sources; the sun direction does not depend on it, the Earth's angular size does"
+  - "the Earth's disc, albedo and eclipse are not modelled by the lighting presets, which place the sun and the star background only"
+  - "the handbook's pointing constraints keep every instrument more than 46 degrees from the Sun and 28 degrees from the Earth's limb (technical handbook v17 s3.6), which the lighting presets respect for the instrument boresight"

@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "onboard_exposure_v1",
+ "source_script": "notebooks/experiments/render_fidelity_regression/onboard_exposure_v1.py",
+ "proof_set": "onboard_exposure_v1_full_170331",
+ "executed_utc": "2026-11-06T18:22:21Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "onboard_exposure_v1.ipynb",
+   "sha256": "aa2c3e0f55512044ce601de5351beff13098d85f08427a8ad6c43e4ed4f70701",
+   "bytes": 1122538,
+   "executed_source_sha256": "d6864b6881e0053fa6b7894fbe623d31da18013adbfd9e07e5c9fae7f47ba847"
+  },
+  "html": {
+   "name": "onboard_exposure_v1.html",
+   "sha256": "78cf58838fd17f0b97ee5ad526a8e1965aacc83498bf7e1c9eb1e2db1adb12cf",
+   "bytes": 1622867,
+   "executed_source_sha256": "210f6c8de005de25eb0af3b962d5f038c107b047ce8fc0c19035911d20261ede"
+  },
+  "pdf": {
+   "name": "onboard_exposure_v1.pdf",
+   "sha256": "c8a36a19ce9032e650f625586954c6e56632700134849c4c37608cbd7515f4a5",
+   "bytes": 964329,
+   "executed_source_sha256": "6af89581f2ea05cb7bca5e80a55fc2f2f40f9d22f4a553c764ddc5fc8ea72d3b"
+  }
+ }
+}

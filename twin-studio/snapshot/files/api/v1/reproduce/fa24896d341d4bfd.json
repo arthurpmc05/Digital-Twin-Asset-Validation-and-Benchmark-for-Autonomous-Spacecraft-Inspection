@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "damage_visibility_v1",
+  "study": "inspector_physics",
+  "record": "records:runs/inspector_physics/damage_visibility_v1__20261203T075442Z__member__c459cf",
+  "sealed": true,
+  "manifest_sha256": "9ffc5fac7089f3b82b9c3cd13fc7529af9bc3b2698ecd94cebda6d4e04a19223",
+  "commit": "fb70c094eed2830a9c12d594435c393e84ff3483",
+  "protocol_sha256": "98b76f9af381dd28a9efd726df04bacb6eb40ba49e6a100286cc668a334de391",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

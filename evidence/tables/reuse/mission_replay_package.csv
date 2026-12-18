@@ -1,0 +1,2 @@
+package,version,manifest_sha256,equals_the_published_release_manifest,scenario,lighting,frames,targets
+mission_scene,v7,b816a7a5add4cefb7b6a103a87042ff175ab69e9a2cf16068eae21bb5524520f,yes,combined_full,mirror_specular,24,jwst; roman

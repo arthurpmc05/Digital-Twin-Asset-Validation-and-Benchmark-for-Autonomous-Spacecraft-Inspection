@@ -1,0 +1,24 @@
+id,view,criterion,detected,configured,passed
+PV-01,all,"photographs, models, scene manifests, inspector, observatory states and weights hashed; pinned inputs match their pins",True,True,True
+PV-02,J1,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.9489,0.9,True
+PV-02 comparison,J1,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.9489,0.9,True
+PV-02,J2,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.959,0.9,True
+PV-02 comparison,J2,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.959,0.9,True
+PV-02,J3,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.9385,0.9,True
+PV-02 comparison,J3,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.9385,0.9,True
+PV-02,J4,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.7837,0.9,False
+PV-02 comparison,J4,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.7837,0.9,False
+PV-02,J5,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.9431,0.9,True
+PV-02 comparison,J5,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.9497,0.9,True
+PV-02,J6,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.8674,0.9,False
+PV-02 comparison,J6,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.8674,0.9,False
+PV-02,R1,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.9841,0.9,True
+PV-02 comparison,R1,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.6617,0.9,False
+PV-03,R1,"check feature at the reused camera within 0.05 of the outline width (S2R-09; the camera is the sealed one, so its sealed error stands)",49.2,66.8,True
+PV-02,R2,Reconstructed Twin silhouette overlap under the photo-matched lighting (S2R-02),0.9356,0.9,True
+PV-02 comparison,R2,NASA model silhouette overlap under the photo-matched lighting (S2R-02),0.8989,0.9,False
+PV-04,J5,photo-matched dome's median part luma within the tolerance of the photograph's (S2R-07),0.003,0.03,True
+PV-04,J6,photo-matched dome's median part luma within the tolerance of the photograph's (S2R-07),0.0082,0.03,True
+PV-04,R2,photo-matched dome's median part luma within the tolerance of the photograph's (S2R-07),0.0014,0.03,True
+PV-05,all,every render of section 7 produced its buffers and every measure was computed,True,True,True
+PV-06,all,figures and slider pairs published with sidecars,True,True,True

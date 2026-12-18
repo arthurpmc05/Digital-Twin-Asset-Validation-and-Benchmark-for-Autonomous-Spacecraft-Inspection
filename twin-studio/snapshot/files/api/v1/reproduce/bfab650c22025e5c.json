@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "thermal_spot_v1",
+  "study": "semantics_zones_anomalies",
+  "record": "records:runs/semantics_zones_anomalies/thermal_spot_v1__20261109T181953Z__member__6c9d51",
+  "sealed": true,
+  "manifest_sha256": "6577ceb68e662ddfd3d5a12c86383c5ba123de3db1d69661de42f1c0c572689a",
+  "commit": "a9fc21b74d78515eb368caf45c77a9936d0c4b8b",
+  "protocol_sha256": "3391a41e246eb8c27ae5cdbe7ceb0294abcca109c2adf6a2c7c57a895359bf34",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

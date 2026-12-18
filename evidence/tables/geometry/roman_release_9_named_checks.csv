@@ -1,0 +1,11 @@
+evaluation_utc,evaluation,check,status
+20261215T093858Z,cdce5c,target_adapter,PASS
+20261215T093858Z,cdce5c,telemetry_schema,FAIL
+20261215T093858Z,cdce5c,fault_truth,PASS
+20261215T093858Z,cdce5c,mission_frames,PASS
+20261215T093858Z,cdce5c,provenance,PASS
+20261217T123631Z,623d4e,target_adapter,PASS
+20261217T123631Z,623d4e,telemetry_schema,PASS
+20261217T123631Z,623d4e,fault_truth,PASS
+20261217T123631Z,623d4e,mission_frames,PASS
+20261217T123631Z,623d4e,provenance,PASS

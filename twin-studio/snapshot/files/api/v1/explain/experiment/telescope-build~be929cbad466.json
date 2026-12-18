@@ -1,0 +1,1 @@
+{"title":"What This Experiment Computes","steps":["Runs the unchanged chain of build stages on a raw model and a configuration: import, clean, label, scale, materials, safety zones, renders.","Hands the result to the release checks."],"formulas":[],"expect":"A scene that passes the release checks, with a record of every stage."}

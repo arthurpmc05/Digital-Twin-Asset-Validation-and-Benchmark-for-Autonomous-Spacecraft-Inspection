@@ -1,0 +1,35 @@
+Digital Twin Asset Validation and Benchmark for Autonomous Spacecraft Inspection
+Copyright 2026 Arthur Perotti, Michal Maciejewski, Swapnil Daingade, Chenchen Shen, Seema Kavatkar and Sarthak Baral.
+
+This repository contains no third-party file other than the licence texts in the LICENSES folder and the third-party packages built into the application client under twin-studio/web/, which twin-studio/THIRD_PARTY_LICENSES lists with the licence each states. The work it reports was made with the public sources and the software listed here. Each keeps its own terms, and none of their owners endorses this work.
+
+Spacecraft geometry
+  The twins of the James Webb Space Telescope and the Nancy Grace Roman Space Telescope, and the example target layer for the Neil Gehrels Swift Observatory, start from spacecraft models published by NASA. The pictures in this repository are renders of geometry derived from those models, and each carries that credit in media/PROVENANCE.csv. The NASA models themselves are not in this repository.
+
+Published dimensions and engineering references
+  Reference dimensions are quoted from public NASA pages and documents. Each row of the reference-dimension files under pipeline/adapter/ records its source address, the quoted sentence and the retrieval time.
+
+Photographs of the hardware
+  The twins' silhouettes were compared with photographs of the observatories. No photograph is in this repository. The five with a public address are credited in docs/results.md, section 2.5, with each one's title, author or agency, licence and address; two of them are offered under CC BY 2.0 and are credited as that licence asks.
+
+Star background
+  NASA/GSFC Scientific Visualization Studio, Deep Star Maps 2020, with Gaia DR2 data, credit NASA/GSFC Scientific Visualization Studio and ESA/Gaia/DPAC, under CC BY-NC 3.0 IGO. Used as the star background of the scenes. The map is not in this repository.
+
+Solar spectrum
+  TSIS-1 Hybrid Solar Reference Spectrum, NASA open mission data distributed by LASP LISIRD. Cite Coddington et al. 2021. The spectrum is not in this repository.
+
+Optical constants
+  Optical-constant tables from refractiveindex.info, released under CC0 1.0. The tables are not in this repository.
+
+Ephemerides
+  Spacecraft and Sun state vectors from the JPL Horizons system of NASA's Jet Propulsion Laboratory. The comparison table evidence/tables/reuse/epoch_fixtures.csv is derived from them.
+
+Inspection vehicle
+  The inspection vehicle model was designed by the project team on a reconstruction supplied to the project. Its design files are not in this repository.
+
+Software
+  The scenes were authored in OpenUSD and rendered with NVIDIA Omniverse Kit and NVIDIA Isaac Sim; the rasterized path uses NVIDIA nvdiffrast. This software is used under its own licence terms and none of it is redistributed here. NVIDIA, Omniverse and Isaac Sim are trademarks of NVIDIA Corporation.
+  The verification code uses NumPy and pandas, and the pipeline self-check also uses PyYAML, each under its own open-source licence. None of them is redistributed here.
+
+Names
+  NASA, ESA, the James Webb Space Telescope, the Nancy Grace Roman Space Telescope and the Neil Gehrels Swift Observatory are named to identify the subjects of the work. Their use does not imply endorsement.

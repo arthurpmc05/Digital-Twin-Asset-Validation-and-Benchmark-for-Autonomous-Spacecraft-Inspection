@@ -1,0 +1,13 @@
+defect,rule,severity,path,location,message
+stage_metadata,StageMetadataChecker,FAILURE,,,Stage does not specify an upAxis.
+stage_metadata,StageMetadataChecker,FAILURE,,,Stage does not specify its linear scale in metersPerUnit.
+default_root,StageMetadataChecker,FAILURE,,,Stage has missing or invalid defaultPrim.
+default_root,DefaultPrimChecker,FAILURE,,,Stage has missing or invalid defaultPrim.
+zero_area_face,ManifoldChecker,WARNING,/World/Panel,/World/Panel,3 vertices are non-manifold.
+zero_area_face,ManifoldChecker,WARNING,/World/Panel,/World/Panel,1 edges are non-manifold.
+zero_area_face,UnusedMeshTopologyChecker,FAILURE,/World/Panel,/World/Panel,Some points are not referenced by the faces.
+zero_area_face,ZeroAreaFaceChecker,WARNING,/World/Panel,/World/Panel,The mesh contains zero area faces.
+dangling_material,UsdDanglingMaterialBinding,FAILURE,,/World/Panel,Prim 'Panel' has a material binding to '/World/Looks/Missing' but that location does not exist
+missing_reference,MissingReferenceChecker,FAILURE,,/World/Bracket,Could not open asset @<fixture>/not_delivered.usd@ for reference introduced by @<fixture>/missing_reference.usda@</World/Bracket>.
+untyped_item,TypeChecker,FAILURE,,/World/Untyped,Missing type for Prim </World/Untyped>
+wrong_extent,ExtentsChecker,FAILURE,,/World/Panel,Prim has incorrect extent value

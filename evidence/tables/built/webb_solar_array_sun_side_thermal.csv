@@ -1,0 +1,6 @@
+panel,sun_side_triangles,sun_side_area_m2,cosine_to_sun_side,sun_side_temperature_k,sun_side_emittance,sun_side_solved_as,carries_the_electrical_draw
+Panel_001,2,2.4069,0.9891,369.96,0.82,solved_with_power,yes
+Panel_002,2,2.4069,0.9891,243.64,0.87,solved,no
+Panel_003,2,2.4069,0.9891,243.28,0.87,solved,no
+Panel_004,2,2.4069,0.9891,368.05,0.82,solved_with_power,yes
+Panel_005,2,2.4069,0.9891,368.08,0.82,solved_with_power,yes

@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "pipeline_end_to_end",
+ "source_script": "notebooks/syntheses/m3/pipeline_end_to_end.py",
+ "proof_set": "pipeline_end_to_end_full_df5f3d_r2",
+ "executed_utc": "2026-09-13T09:01:13Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "pipeline_end_to_end.ipynb",
+   "sha256": "15221a97be6cbdfb54ffaecf66c593f6c4f55d5327dbbcb63da36fa5f3b24cf7",
+   "bytes": 535430,
+   "executed_source_sha256": "fdde812c155faafba4a3671970ee2dd3266fa8a6876963befd4547395d2fbbbc"
+  },
+  "html": {
+   "name": "pipeline_end_to_end.html",
+   "sha256": "f465abdc9c09eb57a86b7fa164cb9bb920c15e84d474132978ec6569b2f09fb5",
+   "bytes": 854902,
+   "executed_source_sha256": "b67bb5cb89fa1b85b91c820b6f725a0b84bbc28fda1d0a93248cd6bd2a74310e"
+  },
+  "pdf": {
+   "name": "pipeline_end_to_end.pdf",
+   "sha256": "20e822d15b18cc387ed8e9d0222ed1cfbaf96f9cda97cea1827fecd82f60b34d",
+   "bytes": 443853,
+   "executed_source_sha256": "061d268e0f377d02b6b8ff4906c4667b50344e5e01ca3d7133b2562f90a03c99"
+  }
+ }
+}

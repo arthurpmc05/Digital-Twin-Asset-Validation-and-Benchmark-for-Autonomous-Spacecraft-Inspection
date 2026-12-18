@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "force_attitude_dynamics_v1",
+  "study": "inspector_physics",
+  "record": "records:runs/inspector_physics/force_attitude_dynamics_v1__20261009T000034Z__member__b617c6",
+  "sealed": true,
+  "manifest_sha256": "8aeb2bf8d02f7d06fb4342d24658088290f2835ffe5bcf5c4d5457fa5676e4ef",
+  "commit": "eb198cd19fdfc24b75da461b74c1a51898b6e9cf",
+  "protocol_sha256": "02726c9008025fb2cd155695820b2937c7a8ad98217add99f60dc76b045fec15",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

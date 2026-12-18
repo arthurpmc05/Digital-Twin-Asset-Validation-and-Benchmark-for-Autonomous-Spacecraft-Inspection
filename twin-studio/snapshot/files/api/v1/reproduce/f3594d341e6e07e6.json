@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "floodlight_attribution_v1",
+  "study": "render_fidelity_regression",
+  "record": "records:runs/render_fidelity_regression/floodlight_attribution_v1__20261015T164512Z__member__6a8ced",
+  "sealed": true,
+  "manifest_sha256": "bd9f15888cc889e853a617fce17cd7b230887d52694e36e277d245cdc2fa23a7",
+  "commit": "e30018051bff54b8db4308ae1ddfebace8703c4c",
+  "protocol_sha256": "b492f2f6485b537d0c8ffec9fd93d1394a2b221c974346165d4fa399f9926999",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

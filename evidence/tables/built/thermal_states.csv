@@ -1,0 +1,3 @@
+telescope,scene_file,mesh_parts,bodies,cases,floor_k,irradiance_w_m2,triangles,area_m2,temperature_min_k,temperature_max_k,state_triangles_in_array
+webb,jwst_inspect_scene_v7.usda,1600,15,9,19.0,1335.4949789573989,492930,1856.8821390945034,19.0,510.8026684115757,492930
+roman,roman_inspect_scene_v9.usda,52,12,25,50.0,1326.5416920095786,311977,745.1806064032614,50.0,509.1636585065467,311977

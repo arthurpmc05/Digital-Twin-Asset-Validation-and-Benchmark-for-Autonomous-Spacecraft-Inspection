@@ -1,0 +1,15 @@
+renderer,telescope,family,pairs,agreeing,share,wilson_low,wilson_high,misses,false_detections,unscored,meets
+rasterizer,jwst,blanket_loss,24,23,0.9583333333333334,0.7975819334115467,0.9926065439164028,1,0,0,False
+rasterizer,jwst,film_perforation,96,81,0.84375,0.7580851324863729,0.9029629004602313,0,15,0,False
+rasterizer,jwst,membrane_or_panel_tear,48,48,1.0,0.9258998692515198,1.0,0,0,0,True
+rasterizer,jwst,micrometeoroid_crater,136,132,0.9705882352941176,0.9268181215709324,0.9885041371066778,2,2,0,False
+rasterizer,roman,blanket_loss,24,24,1.0,0.862023793448672,0.9999999999999999,0,0,0,True
+rasterizer,roman,film_perforation,44,38,0.8636363636363636,0.7329054682937222,0.9359704553982842,0,6,0,False
+rasterizer,roman,micrometeoroid_crater,36,36,1.0,0.9035813700311206,1.0,0,0,0,True
+rtx_realtime,jwst,blanket_loss,24,23,0.9583333333333334,0.7975819334115467,0.9926065439164028,1,0,0,False
+rtx_realtime,jwst,film_perforation,96,92,0.9583333333333334,0.8977180846850661,0.983679292577073,3,1,0,False
+rtx_realtime,jwst,membrane_or_panel_tear,48,48,1.0,0.9258998692515198,1.0,0,0,0,True
+rtx_realtime,jwst,micrometeoroid_crater,136,135,0.9926470588235294,0.9595271455748655,0.9987008439782574,0,1,0,False
+rtx_realtime,roman,blanket_loss,24,24,1.0,0.862023793448672,0.9999999999999999,0,0,0,True
+rtx_realtime,roman,film_perforation,44,44,1.0,0.9197043950765086,0.9999999999999999,0,0,0,True
+rtx_realtime,roman,micrometeoroid_crater,36,36,1.0,0.9035813700311206,1.0,0,0,0,True

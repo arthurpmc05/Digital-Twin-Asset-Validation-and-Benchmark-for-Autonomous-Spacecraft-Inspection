@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "mli_damage_bands_v1",
+  "study": "semantics_zones_anomalies",
+  "record": "records:runs/semantics_zones_anomalies/mli_damage_bands_v1__20261120T001507Z__member__6f7a1c",
+  "sealed": true,
+  "manifest_sha256": "d01a8869424706b474b4ebb4d294a91c90fb3a0f5cce963ff20783ab78d301f2",
+  "commit": "9f2a26f1ec0f6584fa3c546a43b904f0b43f2da5",
+  "protocol_sha256": "1d19982967bfc4c0112cef069ac314282b6cdf2ab1503532f3cd5abe08beff40",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

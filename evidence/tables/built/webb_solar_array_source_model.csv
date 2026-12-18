@@ -1,0 +1,16 @@
+panel_mesh,primitive,material,triangles,smallest_extent_m,shape
+slrpnl1,1,sacells_blinn,2,0.0003,flat face
+slrpnl1,2,sc_rad_smli,2,0.0003,flat face
+slrpnl1,3,sa_edge_gold,40,0.0194,across the thickness
+slrpnl2,1,sacells_blinn,40,0.0194,across the thickness
+slrpnl2,2,sc_rad_smli,2,0.0003,flat face
+slrpnl2,3,sa_edge_gold,2,0.0003,flat face
+slrpnl3,1,sacells_blinn,40,0.0194,across the thickness
+slrpnl3,2,sc_rad_smli,2,0.0003,flat face
+slrpnl3,3,sa_edge_gold,2,0.0003,flat face
+slrpnl4,1,sacells_blinn,2,0.0003,flat face
+slrpnl4,2,sc_rad_smli,2,0.0003,flat face
+slrpnl4,3,sa_edge_gold,40,0.0194,across the thickness
+slrpnl5,1,sacells_blinn,2,0.0003,flat face
+slrpnl5,2,sc_rad_smli,2,0.0003,flat face
+slrpnl5,3,sa_edge_gold,40,0.0194,across the thickness

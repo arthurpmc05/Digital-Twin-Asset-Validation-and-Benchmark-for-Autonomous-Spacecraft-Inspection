@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": null,
+  "study": null,
+  "record": "records:runs/semantics_zones_anomalies/sph_crater_bands_v1__20261105T132408Z__member__842571",
+  "sealed": true,
+  "manifest_sha256": "532d4f32ce2f5d40e0e68802ea8faf7d7675503101d307704df607d0f7791ddf",
+  "commit": "17cd16f6dac9e74211a20213bfb3c1864d90be84",
+  "protocol_sha256": "bef7c73b1ff51f59fb97736ce8635c1276f70f6e5a9a3fa8eb8e4ef3d85b2fd4",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

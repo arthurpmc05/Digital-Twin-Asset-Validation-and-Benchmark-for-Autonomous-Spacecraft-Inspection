@@ -1,0 +1,94 @@
+# The required Swift scene hierarchy and safety regions, as data rather than literals inside a notebook cell.
+# Counts are this target's floors over the approved mapping: every approved class is present at least once. The three
+# safety shells are shared with the other targets because the safety-region concept is target-agnostic, and radii
+# follow the measured envelope by ratio. Swift carries no mirror and no sunshield membrane, so it declares neither
+# survey zone those targets carry.
+components:
+  spacecraft_bus:
+    pattern: /SpacecraftBus
+    count: 1
+    compare: at_least
+    type: ''
+    note: the octagonal bus below the optical bench, its blankets and the equipment no other class claims
+  optical_bench:
+    pattern: /OpticalBench
+    count: 1
+    compare: at_least
+    type: ''
+    note: the round plate and rim the instruments mount on
+  solar_array_wing:
+    pattern: /SolarArrayWing
+    count: 1
+    compare: at_least
+    type: ''
+    note: the two three-panel wings with cells, edges, booms and drives
+  bat_coded_mask:
+    pattern: /BatCodedMask
+    count: 1
+    compare: at_least
+    type: ''
+    note: the flat D-shaped plate on top of the BAT
+  bat_shield:
+    pattern: /BatShield
+    count: 1
+    compare: at_least
+    type: ''
+    note: the BAT walls between the detector plane and the mask and the shield under the detector plane
+  bat_detector_plane:
+    pattern: /BatDetectorPlane
+    count: 1
+    compare: at_least
+    type: ''
+    note: the modular detector array at the bottom of the BAT
+  xrt:
+    pattern: /Xrt
+    count: 1
+    compare: at_least
+    type: ''
+    note: the XRT tube, its door and its focal plane camera under the bus
+  uvot:
+    pattern: /Uvot
+    count: 1
+    compare: at_least
+    type: ''
+    note: the UVOT tube and its door
+  star_trackers:
+    pattern: /StarTrackers
+    count: 1
+    compare: at_least
+    type: ''
+    note: the box with two conical baffles beside the XRT
+  sun_shade:
+    pattern: /SunShade
+    count: 1
+    compare: at_least
+    type: ''
+    note: the tall panels and strut frame around the XRT and UVOT apertures
+  radiators:
+    pattern: /Radiators
+    count: 1
+    compare: at_least
+    type: ''
+    note: the dark radiator panels and louvres on the BAT back wall and the bus
+  antennas:
+    pattern: /Antennas
+    count: 1
+    compare: at_least
+    type: ''
+    note: two masts with end discs under the bus
+  reaction_wheels:
+    pattern: /ReactionWheels
+    count: 1
+    compare: at_least
+    type: ''
+    note: six drum-shaped units on three bus faces
+zones:
+  approach_corridor:
+    path: /World/Zones/ApproachCorridor
+    note: the volume the inspector may transit, sized from the measured envelope
+  keep_out_shell:
+    path: /World/Zones/KeepOutShell
+    note: the inner boundary the inspector may never cross, sized from the observatory envelope
+  standoff_shell:
+    path: /World/Zones/StandoffShell
+    note: the nominal inspection distance the policy holds

@@ -1,0 +1,81 @@
+telescope,release,evaluation_utc,evaluation,gate,verdict,measured,basis
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-01,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-02,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-03,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-04,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-05,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-07,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-08,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-09,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T200612Z,056b2c,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-01,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-02,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-03,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-04,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-05,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-07,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-08,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-09,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T204000Z,705d35,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-01,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-02,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-03,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-04,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-05,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-07,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-08,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-09,PASS,yes,met as stated
+webb,jwst_inspect_scene v7,20261209T212232Z,823eb2,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-01,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-02,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-03,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-04,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-05,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-07,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-08,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-09,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200613Z,b7be1b,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-01,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-02,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-03,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-04,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-05,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-07,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-08,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-09,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T200842Z,ad5337,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-01,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-02,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-03,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-04,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-05,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-07,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-08,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-09,PASS,yes,met as stated
+roman,roman_inspect_scene v8,20261209T212238Z,6cf81b,GATE-10,PASS,yes,"first comparison failed, not repeated on confirmation"
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-01,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-02,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-03,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-04,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-05,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-06,PASS,yes,"tolerance exceeded, accepted as a declared change"
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-07,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-08,BLOCKED,no,not measured
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-09,FAIL,yes,not met
+roman,roman_inspect_scene v9,20261215T093858Z,cdce5c,GATE-10,FAIL,yes,not met
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-01,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-02,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-03,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-04,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-05,BLOCKED,no,not measured
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-06,BLOCKED,no,not measured
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-07,BLOCKED,no,not measured
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-08,BLOCKED,no,not measured
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-09,PASS,yes,met as stated
+roman,roman_inspect_scene v9,20261217T123631Z,623d4e,GATE-10,BLOCKED,no,not measured

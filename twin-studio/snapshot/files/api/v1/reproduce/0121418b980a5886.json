@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "render_regression_golden",
+  "version": "v4",
+  "path": "assets:digital_twin/render_regression_golden/versions/v4",
+  "status": "current",
+  "manifest_sha256": "733b52b512b514b5f6569f0eaba9662e71a365af418a2636f0232d2e95167055",
+  "commit": "6d0073fde224f5f78544802c0a67dbb4f72425bc",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

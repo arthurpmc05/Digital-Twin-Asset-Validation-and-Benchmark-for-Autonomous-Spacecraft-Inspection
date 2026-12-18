@@ -1,0 +1,96 @@
+# Semantic class vocabulary for the Swift target, as data rather than literals inside a notebook cell.
+# Integer ids are stable mask values; zone class ids are shared with the other targets so the mask semantics of other targets stay
+# stable across targets. Each class is one the project team approved by picture over the census of
+# record, and its evidence names what the class holds in NASA's Swift.glb.
+schema_version: semantic_labels_swift_v1
+migration:
+  from: none
+  rule: the first Swift vocabulary
+  appended: []
+  narrowed: {}
+  history: {}
+background_id: 0
+classes:
+  spacecraft_bus:
+    id: 1
+    subtree: spacecraft_bus
+    evidence: the octagonal SA-200 bus below the optical bench with its blankets and equipment no other class claims (Gehrels et al. 2004 s3)
+    group2_mask: bus
+  optical_bench:
+    id: 2
+    subtree: optical_bench
+    evidence: the round plate and rim the three instruments mount on
+    group2_mask: structure
+  solar_array_wing:
+    id: 3
+    subtree: solar_array_wing
+    evidence: the two three-panel wings with their cells, edges, booms and drives (press kit 2004 schematic, Solar Array Wing (2))
+    group2_mask: solar
+  bat_coded_mask:
+    id: 4
+    subtree: bat_coded_mask
+    evidence: the flat D-shaped plate on top of the BAT (technical handbook v17 s4.1, D-shaped mask of 2.7 m2)
+    group2_mask: instrument
+  bat_shield:
+    id: 5
+    subtree: bat_shield
+    evidence: the BAT walls between the detector plane and the mask and the shield under the detector plane (handbook v17 s4.1, graded-Z fringe shield)
+    group2_mask: instrument
+  bat_detector_plane:
+    id: 6
+    subtree: bat_detector_plane
+    evidence: the modular detector array at the bottom of the BAT, 514 module islands in the census
+    group2_mask: instrument
+  xrt:
+    id: 7
+    subtree: xrt
+    evidence: the long tube from below the bench to its open door with its focal plane camera under the bus; only it exceeds the 3.5 m XRT focal length (HEASARC)
+    group2_mask: instrument
+  uvot:
+    id: 8
+    subtree: uvot
+    evidence: the shorter tube beside the XRT with its open door
+    group2_mask: instrument
+  star_trackers:
+    id: 9
+    subtree: star_trackers
+    evidence: the box with two conical baffles beside the XRT (press kit 2004 schematic, Star Trackers (2))
+    group2_mask: structure
+  sun_shade:
+    id: 10
+    subtree: sun_shade
+    evidence: the tall panels and strut frame around the XRT and UVOT apertures (press kit 2004 schematic, Sun Shade; clean-room photograph arrive8.jpg)
+    group2_mask: structure
+  radiators:
+    id: 11
+    subtree: radiators
+    evidence: the dark radiator panels and louvres on the BAT back wall and the bus (press kit 2004 schematic, XRT Radiator)
+    group2_mask: structure
+  antennas:
+    id: 12
+    subtree: antennas
+    evidence: two masts with end discs under the bus, identified by form (press kit 2004 schematic, +X Antennas)
+    group2_mask: antenna
+  reaction_wheels:
+    id: 13
+    subtree: reaction_wheels
+    evidence: six identical drum-shaped units, two on each of three bus faces, identified by their count (press kit 2004 schematic, Reaction Wheel (6))
+    group2_mask: bus
+  unclassified_structure:
+    id: 14
+    subtree: residual
+    evidence: the census classes every island, so the class labels nothing and exists for the residual gate
+    group2_mask: structure
+zone_classes:
+  approach_corridor:
+    id: 101
+    kind: safety
+    consumer: group3 safety gate
+  keep_out_shell:
+    id: 102
+    kind: safety
+    consumer: group3 safety gate
+  standoff_shell:
+    id: 103
+    kind: safety
+    consumer: group3 safety gate

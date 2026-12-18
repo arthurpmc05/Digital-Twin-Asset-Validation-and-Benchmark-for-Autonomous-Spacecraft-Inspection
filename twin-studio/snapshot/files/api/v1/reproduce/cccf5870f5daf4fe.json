@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "group1_handoff",
+  "version": "20260925_r7",
+  "path": "assets:digital_twin/group1_handoff/versions/20260925_r7",
+  "status": "retired",
+  "manifest_sha256": "1a46eec741006afc3f6bd73252966257a7dc8b22146a1d537af0f7da4c9c5b5f",
+  "commit": null,
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

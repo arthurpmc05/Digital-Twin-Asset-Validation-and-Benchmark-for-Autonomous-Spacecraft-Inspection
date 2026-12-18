@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:10 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "leak_plume_v3",
+  "study": "semantics_zones_anomalies",
+  "record": "records:runs/semantics_zones_anomalies/leak_plume_v3__20261109T232614Z__member__64dc5a",
+  "sealed": true,
+  "manifest_sha256": "2919a1b2d485e0efca265388f11966f04cd6cac00c78cac3f42c15ee6ef8c840",
+  "commit": "f143802e7c6915446b3600752c4a273d7bf45638",
+  "protocol_sha256": "7111eeaffebb84bbb757237f57538615c56ec1c6b5099162d2e1bac4768e61ab",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

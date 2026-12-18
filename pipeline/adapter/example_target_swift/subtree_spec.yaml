@@ -1,0 +1,98 @@
+# Component selection rules for the Swift subtree assembly over the reference geometry layer of swift_reference_model_v1.
+# Swift.glb is one node and one mesh of 56 material primitives, and several classes share a material (the XRT and UVOT
+# tubes, the bus blankets and their equipment), so the reference layer splits each primitive by the approved mapping
+# into one mesh per class and part, named <ClassPrim>_<part>_<material>; each rule claims its class's
+# meshes by that name. No mirror is claimed by a segment overlay (OPTICS_ABSENT_REASON), and no mesh is left residual.
+exclude_source_paths: []
+components:
+  spacecraft_bus:
+    prim: /World/SpacecraftBus
+    semantic_class: spacecraft_bus
+    member_prefix: Panel
+    required: 1
+    name_pattern: ^SpacecraftBus_[0-9]+_
+    note: the octagonal bus below the optical bench, its blankets and the equipment no other class claims
+  optical_bench:
+    prim: /World/OpticalBench
+    semantic_class: optical_bench
+    member_prefix: Plate
+    required: 1
+    name_pattern: ^OpticalBench_[0-9]+_
+    note: the round plate and rim the instruments mount on
+  solar_array_wing:
+    prim: /World/SolarArrayWing
+    semantic_class: solar_array_wing
+    member_prefix: Wing
+    required: 1
+    name_pattern: ^SolarArrayWing_[0-9]+_
+    note: the two three-panel wings with cells, edges, booms and drives
+  bat_coded_mask:
+    prim: /World/BatCodedMask
+    semantic_class: bat_coded_mask
+    member_prefix: Mask
+    required: 1
+    name_pattern: ^BatCodedMask_[0-9]+_
+    note: the flat D-shaped plate on top of the BAT
+  bat_shield:
+    prim: /World/BatShield
+    semantic_class: bat_shield
+    member_prefix: Wall
+    required: 1
+    name_pattern: ^BatShield_[0-9]+_
+    note: the BAT walls between the detector plane and the mask and the shield under the detector plane
+  bat_detector_plane:
+    prim: /World/BatDetectorPlane
+    semantic_class: bat_detector_plane
+    member_prefix: Module
+    required: 1
+    name_pattern: ^BatDetectorPlane_[0-9]+_
+    note: the modular detector array at the bottom of the BAT
+  xrt:
+    prim: /World/Xrt
+    semantic_class: xrt
+    member_prefix: Tube
+    required: 1
+    name_pattern: ^Xrt_[0-9]+_
+    note: the XRT tube, its door and its focal plane camera under the bus
+  uvot:
+    prim: /World/Uvot
+    semantic_class: uvot
+    member_prefix: Tube
+    required: 1
+    name_pattern: ^Uvot_[0-9]+_
+    note: the UVOT tube and its door
+  star_trackers:
+    prim: /World/StarTrackers
+    semantic_class: star_trackers
+    member_prefix: Head
+    required: 1
+    name_pattern: ^StarTrackers_[0-9]+_
+    note: the box with two conical baffles beside the XRT
+  sun_shade:
+    prim: /World/SunShade
+    semantic_class: sun_shade
+    member_prefix: Panel
+    required: 1
+    name_pattern: ^SunShade_[0-9]+_
+    note: the tall panels and strut frame around the XRT and UVOT apertures
+  radiators:
+    prim: /World/Radiators
+    semantic_class: radiators
+    member_prefix: Panel
+    required: 1
+    name_pattern: ^Radiators_[0-9]+_
+    note: the dark radiator panels and louvres on the BAT back wall and the bus
+  antennas:
+    prim: /World/Antennas
+    semantic_class: antennas
+    member_prefix: Mast
+    required: 1
+    name_pattern: ^Antennas_[0-9]+_
+    note: two masts with end discs under the bus
+  reaction_wheels:
+    prim: /World/ReactionWheels
+    semantic_class: reaction_wheels
+    member_prefix: Wheel
+    required: 1
+    name_pattern: ^ReactionWheels_[0-9]+_
+    note: six drum-shaped units on three bus faces

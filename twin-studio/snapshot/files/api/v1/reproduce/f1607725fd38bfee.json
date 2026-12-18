@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "mission_scene",
+  "version": "v7",
+  "path": "assets:digital_twin/mission_scene/versions/v7",
+  "status": "current",
+  "manifest_sha256": "b816a7a5add4cefb7b6a103a87042ff175ab69e9a2cf16068eae21bb5524520f",
+  "commit": "d4a2100eef12bb6239ad98aff6a6f9e9af2f4ef3",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

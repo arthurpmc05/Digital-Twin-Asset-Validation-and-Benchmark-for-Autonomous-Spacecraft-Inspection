@@ -1,0 +1,29 @@
+{
+ "schema": "public-notebook-proof-set-v1",
+ "notebook": "lane_fixtures_v1",
+ "source_script": "notebooks/experiments/render_fidelity_regression/lane_fixtures_v1.py",
+ "proof_set": "lane_fixtures_v1_full_ff7101",
+ "executed_utc": "2026-11-07T21:32:48Z",
+ "rule": "display copy of the executed notebook: figures kept byte for byte; workstation identifiers (private folders, accounts, scheduler job numbers, device ids, internal decision and request ids) withheld in text; HTML exported again from that notebook and the PDF printed from that HTML; executed_source_sha256 is the digest of each file as the run wrote it",
+ "operations_tooling_names_withheld": 0,
+ "files": {
+  "ipynb": {
+   "name": "lane_fixtures_v1.ipynb",
+   "sha256": "f3158e213703d824653e6ddf75e7480998311dc1a7b53db99878dbd5e13010dd",
+   "bytes": 496026,
+   "executed_source_sha256": "fbc4a9d40de6794f1788122c7a401a5151c4562435136f79040142b02d6d463e"
+  },
+  "html": {
+   "name": "lane_fixtures_v1.html",
+   "sha256": "af48c5bc479ac163c68272f8cd084337a37770938afab94e0f93284e6e0be144",
+   "bytes": 932305,
+   "executed_source_sha256": "4873aa1d5a81627431765020151d8834e5d2a80506c24ff83c384b3527c76d82"
+  },
+  "pdf": {
+   "name": "lane_fixtures_v1.pdf",
+   "sha256": "16a234570f6fa05d00b43d06996cf2cdb7a6419bd54362a7b7796f36f37e7804",
+   "bytes": 467512,
+   "executed_source_sha256": "0a008993ce9f18fd244376fa0cb084faec48ff9fd0f4eb8d488381e32b70b907"
+  }
+ }
+}

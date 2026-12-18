@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:12 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "flight_physics_validation",
+  "study": "lighting_epochs",
+  "record": "records:runs/lighting_epochs/flight_physics_validation__20260930T172324Z__member__6040fe",
+  "sealed": true,
+  "manifest_sha256": "b73d93ea17d11be323e8ec301447a1e3b9380dd5ad87b678c589e1cece9b82ca",
+  "commit": "3e927c27f86a3783a919efaed7df2bb7c7fa91ca",
+  "protocol_sha256": "371023574d8dd144fd417b8f0c24cd326b318e3ce56231d4c88e2a2f8d62e2e0",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

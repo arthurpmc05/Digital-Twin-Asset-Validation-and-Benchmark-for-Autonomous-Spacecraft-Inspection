@@ -1,0 +1,7 @@
+verify:
+  image: python:3.11
+  script:
+    - pip install -r requirements.txt
+    - make verify
+    - make selfcheck
+    - make verify-copy

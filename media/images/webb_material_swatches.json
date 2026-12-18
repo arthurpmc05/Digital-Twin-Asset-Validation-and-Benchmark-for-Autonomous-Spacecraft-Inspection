@@ -1,0 +1,23 @@
+{
+ "file": "images/webb_material_swatches.png",
+ "sha256": "658e7ed8daa7896e7a6a3a102711c9e9748b9ee9685f6b407e7bd0ec3c48a4c7",
+ "bytes": 2009618,
+ "kind": "presentation still",
+ "subject": "the Webb twin's materials on test spheres",
+ "scene": "material library of the Webb twin",
+ "camera": "presentation camera",
+ "renderer": "path traced, 1024 samples per pixel, denoiser on",
+ "pixels": "3840x2160",
+ "mean_luma_8bit": 29.96,
+ "share_darker_than_10_of_255": 0.6747,
+ "bytes_are": "the source file's own bytes",
+ "metadata": "none in the source file",
+ "source_kind": "sealed run record",
+ "source": "reuse_reproduction / showcase_media_v1 / 20261125T105605Z / 1957d4",
+ "source_file": "outputs/runs/20261125T105612Z_showcase_media_v1_full/stills/jwst_materials/swatches.png",
+ "source_sha256": "658e7ed8daa7896e7a6a3a102711c9e9748b9ee9685f6b407e7bd0ec3c48a4c7",
+ "source_manifest_sha256": "6a3165ce244de877b97701713df72aa84f1b26525339fad34f7156172677d426",
+ "credit": "",
+ "licence_class": "scene content",
+ "caveat": "Dark spheres are dark materials (black Kapton and similar), not unlit ones."
+}

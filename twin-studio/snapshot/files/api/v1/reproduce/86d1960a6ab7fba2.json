@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:26:01 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "published release",
+  "deliverable": "inspector_microsat",
+  "version": "v3.replaced_20261026T004610Z",
+  "path": "assets:digital_twin/inspector_microsat/versions/v3.replaced_20261026T004610Z",
+  "status": "withdrawn",
+  "manifest_sha256": "e6da21afe1c5dbe4cdf98c40d3ab57f9967ee672fe229d539267637665a16740",
+  "commit": null,
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

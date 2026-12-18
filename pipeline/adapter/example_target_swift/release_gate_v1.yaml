@@ -1,0 +1,18 @@
+# Target layer for release_gate_v1 (plan-item, plan-item): the labelled sample of a Swift candidate is rendered under Swift's own mission preset and labelled with the task its scripted approach performs, since the experiment defaults name JWST's mirror preset and task (job job-number stopped at the sample on mirror_specular).
+layer: target_experiment
+experiment: release_gate_v1
+target: swift
+knobs:
+  SAMPLE_PRESET:
+    value: instruments_sunlit
+    note: Swift's mission-physics preset that puts the sun on the optics a camera sees (the shade, the optical bench and the coded mask, 50 degrees from the boresight), the counterpart of JWST's and Roman's mirror_specular (config/targets/swift/lighting_presets.yaml)
+  SAMPLE_AZIMUTH_START_DEG:
+    value: 265.0
+    units: deg
+    note: the scripted approach starts 5 degrees short of the sample preset's sun azimuth (instruments_sunlit, 270 degrees), the geometry JWST's and Roman's samples have under mirror_specular (start 20, sun 25), so Swift's sample sweeps 25 to 98 degrees off the sun against their 40 to 91; the experiment default of 20 degrees put Swift's camera on its unlit side, 95 to 124 degrees off the sun, and job job-number's exposure probe read a median of 0.0017 there
+  SAMPLE_TASK_LABEL:
+    value: approach_hold
+    note: the sample is a scripted approach from the corridor to the standoff shell and an orbit at standoff; Swift has no primary mirror or sunshield for the mirror_inspection or sunshield_survey labels of the Benchmark schema
+  RELEASE_BUNDLE_REFERENCE:
+    value: true
+    note: Package the sealed Swift reference geometry unchanged and bind every layer to the package-relative copy. The final composition check still rejects any escaping dependency.

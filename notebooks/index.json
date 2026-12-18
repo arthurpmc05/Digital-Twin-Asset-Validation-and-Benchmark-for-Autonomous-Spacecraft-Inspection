@@ -1,0 +1,82 @@
+{
+ "schema": "public-notebook-index-v1",
+ "notebooks": [
+  {
+   "notebook": "pipeline_end_to_end",
+   "source_script": "notebooks/syntheses/m3/pipeline_end_to_end.py",
+   "executed_utc": "2026-09-13T09:01:13Z",
+   "bytes": 1834185,
+   "manifest": "pipeline_end_to_end/manifest.json"
+  },
+  {
+   "notebook": "target_swap_benchmark",
+   "source_script": "notebooks/syntheses/m3/target_swap_benchmark.py",
+   "executed_utc": "2026-09-30T15:56:57Z",
+   "bytes": 4022948,
+   "manifest": "target_swap_benchmark/manifest.json"
+  },
+  {
+   "notebook": "dimensions_original_v1",
+   "source_script": "notebooks/experiments/reuse_reproduction/dimensions_original_v1.py",
+   "executed_utc": "2026-11-24T18:26:47Z",
+   "bytes": 1015798,
+   "manifest": "dimensions_original_v1/manifest.json"
+  },
+  {
+   "notebook": "asset_validation_v1",
+   "source_script": "notebooks/experiments/reuse_reproduction/asset_validation_v1.py",
+   "executed_utc": "2026-11-19T14:50:41Z",
+   "bytes": 1612111,
+   "manifest": "asset_validation_v1/manifest.json"
+  },
+  {
+   "notebook": "raster_verdict_v1",
+   "source_script": "notebooks/experiments/render_fidelity_regression/raster_verdict_v1.py",
+   "executed_utc": "2026-09-28T22:50:55Z",
+   "bytes": 11058514,
+   "manifest": "raster_verdict_v1/manifest.json"
+  },
+  {
+   "notebook": "fidelity_compute_curve_v1",
+   "source_script": "notebooks/experiments/render_fidelity_regression/fidelity_compute_curve_v1.py",
+   "executed_utc": "2026-11-19T15:11:33Z",
+   "bytes": 3403355,
+   "manifest": "fidelity_compute_curve_v1/manifest.json"
+  },
+  {
+   "notebook": "raster_tradeoff_v1",
+   "source_script": "notebooks/experiments/render_fidelity_regression/raster_tradeoff_v1.py",
+   "executed_utc": "2026-11-19T11:33:54Z",
+   "bytes": 2340820,
+   "manifest": "raster_tradeoff_v1/manifest.json"
+  },
+  {
+   "notebook": "lane_fixtures_v1",
+   "source_script": "notebooks/experiments/render_fidelity_regression/lane_fixtures_v1.py",
+   "executed_utc": "2026-11-07T21:32:48Z",
+   "bytes": 1895843,
+   "manifest": "lane_fixtures_v1/manifest.json"
+  },
+  {
+   "notebook": "onboard_exposure_v1",
+   "source_script": "notebooks/experiments/render_fidelity_regression/onboard_exposure_v1.py",
+   "executed_utc": "2026-11-06T18:22:21Z",
+   "bytes": 3709734,
+   "manifest": "onboard_exposure_v1/manifest.json"
+  },
+  {
+   "notebook": "damage_detection_v2",
+   "source_script": "notebooks/experiments/inspector_physics/damage_detection_v2.py",
+   "executed_utc": "2026-11-12T05:33:52Z",
+   "bytes": 14709913,
+   "manifest": "damage_detection_v2/manifest.json"
+  },
+  {
+   "notebook": "thermal_zoom_sweep_v1",
+   "source_script": "notebooks/experiments/inspector_physics/thermal_zoom_sweep_v1.py",
+   "executed_utc": "2026-10-25T14:29:37Z",
+   "bytes": 3810240,
+   "manifest": "thermal_zoom_sweep_v1/manifest.json"
+  }
+ ]
+}

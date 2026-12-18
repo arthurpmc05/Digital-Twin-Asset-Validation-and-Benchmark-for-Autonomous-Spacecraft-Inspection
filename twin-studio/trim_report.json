@@ -1,0 +1,72 @@
+{
+ "schema": "twin-studio-snapshot-trim-report-v1",
+ "copy": "copy",
+ "budget_bytes": 660000000,
+ "file_ceiling_bytes": 50000000,
+ "repository_bytes": 655133562,
+ "largest_file_bytes": 38306298,
+ "files_placed": 9318,
+ "files_left_out": 4838,
+ "left_out_bytes": 3304078372,
+ "archives": [
+  "twin-studio-copy-deferred-answers-01.tar",
+  "twin-studio-copy-frames-01.tar",
+  "twin-studio-copy-pictures-01.tar",
+  "twin-studio-copy-proof-sets-01.tar",
+  "twin-studio-copy-reading-views-01.tar"
+ ],
+ "archive_members": 4838,
+ "archive_member_time": 1797582410,
+ "png_chunks_dropped": [
+  "eXIf",
+  "tIME",
+  "tEXt",
+  "zTXt",
+  "iTXt"
+ ],
+ "classes": {
+  "answers": {
+   "placed_files": 8518,
+   "placed_bytes": 104103659,
+   "left_out_files": 0,
+   "left_out_bytes": 0
+  },
+  "deferred_answers": {
+   "placed_files": 2,
+   "placed_bytes": 127208,
+   "left_out_files": 3144,
+   "left_out_bytes": 228181444
+  },
+  "films": {
+   "placed_files": 13,
+   "placed_bytes": 286707188,
+   "left_out_files": 0,
+   "left_out_bytes": 0
+  },
+  "frames": {
+   "placed_files": 25,
+   "placed_bytes": 16476994,
+   "left_out_files": 763,
+   "left_out_bytes": 383727075
+  },
+  "pictures": {
+   "placed_files": 760,
+   "placed_bytes": 237138907,
+   "left_out_files": 481,
+   "left_out_bytes": 802317784
+  },
+  "proof_sets": {
+   "placed_files": 0,
+   "placed_bytes": 0,
+   "left_out_files": 339,
+   "left_out_bytes": 1634944870
+  },
+  "reading_views": {
+   "placed_files": 0,
+   "placed_bytes": 0,
+   "left_out_files": 111,
+   "left_out_bytes": 254907199
+  }
+ },
+ "within_budget": true
+}

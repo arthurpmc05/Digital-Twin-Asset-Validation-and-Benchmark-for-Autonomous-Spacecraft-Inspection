@@ -1,0 +1,157 @@
+scene,scene_kind,anomaly_key,family_class,drawn,status,location,characteristic_size_m
+perforation_a_jwst_perforation_once_per_100_years_p50,single,A0005,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0021876642420259
+perforation_a_jwst_perforation_once_per_100_years_p90,single,A0006,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.002725316894374
+perforation_a_jwst_perforation_once_per_10_years_p50,single,A0003,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012369213619559
+perforation_a_jwst_perforation_once_per_10_years_p90,single,A0004,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015830246731791
+perforation_a_jwst_perforation_once_per_1_years_p50,single,A0001,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0006398035844111
+perforation_a_jwst_perforation_once_per_1_years_p90,single,A0002,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0008303838226181
+perforation_b_jwst_perforation_once_per_100_years_p50,single,A0025,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0020666995346927
+perforation_b_jwst_perforation_once_per_100_years_p90,single,A0026,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0027471043377133
+perforation_b_jwst_perforation_once_per_10_years_p50,single,A0023,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012412626637457
+perforation_b_jwst_perforation_once_per_10_years_p90,single,A0024,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015709940245162
+perforation_b_jwst_perforation_once_per_1_years_p50,single,A0021,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0006450508175238
+perforation_b_jwst_perforation_once_per_1_years_p90,single,A0022,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0008270758353745
+perforation_c_jwst_perforation_once_per_100_years_p10,single,A0043,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0011481144137776
+perforation_c_jwst_perforation_once_per_10_years_p10,single,A0042,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0007066606646763
+perforation_c_jwst_perforation_once_per_1_years_p10,single,A0041,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0004776859234582
+perforation_d_jwst_perforation_once_per_100_years_p25,single,A0046,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0014552245521155
+perforation_d_jwst_perforation_once_per_10_years_p25,single,A0045,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0010712185209425
+perforation_d_jwst_perforation_once_per_1_years_p25,single,A0044,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0005382729624068
+perforation_e_jwst_perforation_once_per_100_years_p75,single,A0063,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0024640158493202
+perforation_e_jwst_perforation_once_per_10_years_p75,single,A0062,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0014593497938646
+perforation_e_jwst_perforation_once_per_1_years_p75,single,A0061,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0007642674158801
+perforation_f_jwst_perforation_once_per_100_years_p95,single,A0063,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.002756320957232
+perforation_f_jwst_perforation_once_per_10_years_p95,single,A0062,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0016868829381224
+perforation_f_jwst_perforation_once_per_1_years_p95,single,A0061,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0008823275076576
+tear_a,single,A0003,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_a,single,A0004,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+tear_b,single,A0023,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_b,single,A0024,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+tear_c,single,A0025,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_c,single,A0026,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+tear_d,single,A0031,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_d,single,A0032,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+tear_e,single,A0033,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_e,single,A0034,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+tear_f,single,A0035,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+tear_f,single,A0036,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.2950000017881393
+figure_c3,single,C3FIG,segment_figure,True,test_content,primary mirror segment C3 (Segment_13),0.7883026559524184
+crater_c3_seg13,single,A0001,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+crater_micro_seg13,single,A0002,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+crater_c3_seg13_b,single,A0003,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+crater_micro_seg05,single,A0004,micrometeoroid_crater,True,authored,primary mirror segment A1 (Segment_05),2.143942135603584e-06
+crater_c3_seg17,single,A0005,micrometeoroid_crater,True,authored,primary mirror segment C2 (Segment_17),0.0012544168216998
+crater_c3_seg06,single,A0006,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0012544168216998
+crater_c3_seg01,single,A0007,micrometeoroid_crater,True,authored,primary mirror segment A6 (Segment_01),0.0012544168216998
+crater_c3_seg00,single,A0003,micrometeoroid_crater,True,authored,primary mirror segment A5 (Segment_00),0.0012544168216998
+crater_c3_seg14,single,A0005,micrometeoroid_crater,True,authored,primary mirror segment C1 (Segment_14),0.0012544168216998
+crater_c3_seg12,single,A0006,micrometeoroid_crater,True,authored,primary mirror segment C4 (Segment_12),0.0012544168216998
+crater_c3_seg11,single,A0007,micrometeoroid_crater,True,authored,primary mirror segment B6 (Segment_11),0.0012544168216998
+crater_micro_seg03,single,A0004,micrometeoroid_crater,True,authored,primary mirror segment B4 (Segment_03),2.143942135603584e-06
+crater_c3_seg13_c,single,A0001,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+crater_micro_seg13_b,single,A0002,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+crater_band_1y_seg06,single,A0008,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0014265864336213
+crater_band_10y_seg10,single,A0009,micrometeoroid_crater,True,authored,primary mirror segment B5 (Segment_10),0.0027032305583235
+crater_band_100y_seg06,single,A0010,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0049544646670158
+mli_opening_jwst_mli_once_per_100_years_p50,single,A0805,blanket_loss,True,authored,ThermalBlanket,0.0018369708261227
+mli_opening_jwst_mli_once_per_100_years_p90,single,A0806,blanket_loss,True,authored,ThermalBlanket,0.0021224628008359
+mli_opening_jwst_mli_once_per_10_years_p50,single,A0803,blanket_loss,True,authored,ThermalBlanket,0.0011929923016357
+mli_opening_jwst_mli_once_per_10_years_p90,single,A0804,blanket_loss,True,authored,ThermalBlanket,0.0013590840077429
+mli_opening_jwst_mli_once_per_1_years_p50,single,A0801,blanket_loss,True,authored,ThermalBlanket,0.0007796181620515
+mli_opening_jwst_mli_once_per_1_years_p90,single,A0802,blanket_loss,True,authored,ThermalBlanket,0.0008837066972193
+combined_p50,combined,A0601,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_p50,combined,A0602,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+combined_p50,combined,A0603,micrometeoroid_crater,True,authored,primary mirror segment A5 (Segment_00),0.0012544168216998
+combined_p50,combined,A0604,micrometeoroid_crater,True,authored,primary mirror segment B4 (Segment_03),2.143942135603584e-06
+combined_p50,combined,A0605,micrometeoroid_crater,True,authored,primary mirror segment C1 (Segment_14),0.0012544168216998
+combined_p50,combined,A0606,micrometeoroid_crater,True,authored,primary mirror segment C4 (Segment_12),0.0012544168216998
+combined_p50,combined,A0607,micrometeoroid_crater,True,authored,primary mirror segment B6 (Segment_11),0.0012544168216998
+combined_p50,combined,A0608,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0014265864336213
+combined_p50,combined,A0609,micrometeoroid_crater,True,authored,primary mirror segment B5 (Segment_10),0.0027032305583235
+combined_p50,combined,A0610,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0049544646670158
+combined_p50,combined,A0611,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0021876642420259
+combined_p50,combined,A0612,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012369213619559
+combined_p50,combined,A0613,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0006398035844111
+combined_p50,combined,A0614,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,A0615,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,A0616,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,A0617,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,A0618,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,A0619,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p50,combined,,blanket_loss,False,not_drawn,,
+combined_p50,combined,,leak_plume,False,not_drawn,,
+combined_p90,combined,A0701,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_p90,combined,A0702,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+combined_p90,combined,A0703,micrometeoroid_crater,True,authored,primary mirror segment A5 (Segment_00),0.0012544168216998
+combined_p90,combined,A0704,micrometeoroid_crater,True,authored,primary mirror segment B4 (Segment_03),2.143942135603584e-06
+combined_p90,combined,A0705,micrometeoroid_crater,True,authored,primary mirror segment C1 (Segment_14),0.0012544168216998
+combined_p90,combined,A0706,micrometeoroid_crater,True,authored,primary mirror segment C4 (Segment_12),0.0012544168216998
+combined_p90,combined,A0707,micrometeoroid_crater,True,authored,primary mirror segment B6 (Segment_11),0.0012544168216998
+combined_p90,combined,A0708,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0014265864336213
+combined_p90,combined,A0709,micrometeoroid_crater,True,authored,primary mirror segment B5 (Segment_10),0.0027032305583235
+combined_p90,combined,A0710,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0049544646670158
+combined_p90,combined,A0711,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.002725316894374
+combined_p90,combined,A0712,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015830246731791
+combined_p90,combined,A0713,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0008303838226181
+combined_p90,combined,A0714,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,A0715,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,A0716,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,A0717,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,A0718,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,A0719,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_p90,combined,,blanket_loss,False,not_drawn,,
+combined_p90,combined,,leak_plume,False,not_drawn,,
+combined_full,combined,A0501,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_full,combined,A0502,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+combined_full,combined,A0503,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_full,combined,A0504,micrometeoroid_crater,True,authored,primary mirror segment A1 (Segment_05),2.143942135603584e-06
+combined_full,combined,A0505,micrometeoroid_crater,True,authored,primary mirror segment C2 (Segment_17),0.0012544168216998
+combined_full,combined,A0506,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0012544168216998
+combined_full,combined,A0507,micrometeoroid_crater,True,authored,primary mirror segment A6 (Segment_01),0.0012544168216998
+combined_full,combined,A0508,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0021876642420259
+combined_full,combined,A0509,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0020666995346927
+combined_full,combined,A0510,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.002725316894374
+combined_full,combined,A0511,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0027471043377133
+combined_full,combined,A0512,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012369213619559
+combined_full,combined,A0513,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012412626637457
+combined_full,combined,A0514,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015830246731791
+combined_full,combined,A0515,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015709940245162
+combined_full,combined,A0516,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0006398035844111
+combined_full,combined,A0517,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full,combined,A0518,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full,combined,A0519,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,film_perforation,False,not_drawn,,
+combined_full,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full,combined,,blanket_loss,False,not_drawn,,
+combined_full,combined,,leak_plume,False,not_drawn,,
+combined_full_low,combined,A0501,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_full_low,combined,A0502,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),2.143942135603584e-06
+combined_full_low,combined,A0503,micrometeoroid_crater,True,authored,primary mirror segment C3 (Segment_13),0.0012544168216998
+combined_full_low,combined,A0504,micrometeoroid_crater,True,authored,primary mirror segment A1 (Segment_05),2.143942135603584e-06
+combined_full_low,combined,A0505,micrometeoroid_crater,True,authored,primary mirror segment C2 (Segment_17),0.0012544168216998
+combined_full_low,combined,A0506,micrometeoroid_crater,True,authored,primary mirror segment B1 (Segment_06),0.0012544168216998
+combined_full_low,combined,A0507,micrometeoroid_crater,True,authored,primary mirror segment A6 (Segment_01),0.0012544168216998
+combined_full_low,combined,A0508,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0021876642420259
+combined_full_low,combined,A0509,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0020666995346927
+combined_full_low,combined,A0510,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.002725316894374
+combined_full_low,combined,A0511,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0027471043377133
+combined_full_low,combined,A0512,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012369213619559
+combined_full_low,combined,A0513,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0012412626637457
+combined_full_low,combined,A0514,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015830246731791
+combined_full_low,combined,A0515,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0015709940245162
+combined_full_low,combined,A0516,film_perforation,True,authored,"sunshield layer 1, Si-coated sun face (Sheet_001)",0.0006398035844111
+combined_full_low,combined,A0517,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full_low,combined,A0518,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full_low,combined,A0519,membrane_or_panel_tear,True,authored,sunshield layer 1 (Sheet_000),0.0999999996274709
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,film_perforation,False,not_drawn,,
+combined_full_low,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full_low,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full_low,combined,,membrane_or_panel_tear,False,not_drawn,,
+combined_full_low,combined,,blanket_loss,False,not_drawn,,
+combined_full_low,combined,,leak_plume,False,not_drawn,,

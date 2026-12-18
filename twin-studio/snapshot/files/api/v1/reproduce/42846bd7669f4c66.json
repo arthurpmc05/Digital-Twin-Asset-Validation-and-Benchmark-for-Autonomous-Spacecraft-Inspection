@@ -1,0 +1,19 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:00 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "orbit_geometry_figures_v1",
+  "study": "lighting_epochs",
+  "record": "records:runs/lighting_epochs/orbit_geometry_figures_v1__20261202T064035Z__member__9b8f31",
+  "sealed": true,
+  "sealed_utc": "2026-12-03T13:38:42.579662+00:00",
+  "manifest_sha256": "67e3cb1f2a3025add513f7247df65e8b0f1ca04fb6e4a6186c2e5b5bf1668ef9",
+  "commit": "6f93a8ed434bc0db9295fa8d99cca714e02b0869",
+  "protocol_sha256": "c539312ff5e89ef46aebe40db7b976e67395a2f602d5812e457097c919e2b6c7",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

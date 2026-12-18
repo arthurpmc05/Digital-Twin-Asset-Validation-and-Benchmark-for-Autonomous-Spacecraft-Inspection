@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 12:25:12 AM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-10T11:25:20Z",
+    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+  },
+  "kind": "archived run",
+  "experiment": "frame_reference_v1",
+  "study": "lighting_epochs",
+  "record": "records:runs/lighting_epochs/frame_reference_v1__20261117T233604Z__member__2c07b1",
+  "sealed": true,
+  "manifest_sha256": "1c8ababfe0a085648f67f35b419594b2b728a19cdcb9c682b448423685dcc6e9",
+  "commit": "bec932460bc6d75edea25856af08bb6cb91ee72f",
+  "protocol_sha256": "fcf8922cb90b3c87737500084a279a2a156fcb41b44a43abcd82d2dfc2eacb3b",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}
