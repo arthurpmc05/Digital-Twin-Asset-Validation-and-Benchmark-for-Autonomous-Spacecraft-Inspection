@@ -3,11 +3,11 @@
  "copy": "copy",
  "budget_bytes": 660000000,
  "file_ceiling_bytes": 50000000,
- "repository_bytes": 655133562,
+ "repository_bytes": 655329591,
  "largest_file_bytes": 38306298,
- "files_placed": 9318,
- "files_left_out": 4838,
- "left_out_bytes": 3304078372,
+ "files_placed": 9332,
+ "files_left_out": 4783,
+ "left_out_bytes": 3163095741,
  "archives": [
   "twin-studio-copy-deferred-answers-01.tar",
   "twin-studio-copy-frames-01.tar",
@@ -15,8 +15,8 @@
   "twin-studio-copy-proof-sets-01.tar",
   "twin-studio-copy-reading-views-01.tar"
  ],
- "archive_members": 4838,
- "archive_member_time": 1797582410,
+ "archive_members": 4783,
+ "archive_member_time": 1797638723,
  "png_chunks_dropped": [
   "eXIf",
   "tIME",
@@ -26,16 +26,16 @@
  ],
  "classes": {
   "answers": {
-   "placed_files": 8518,
-   "placed_bytes": 104103659,
+   "placed_files": 8527,
+   "placed_bytes": 102639244,
    "left_out_files": 0,
    "left_out_bytes": 0
   },
   "deferred_answers": {
    "placed_files": 2,
-   "placed_bytes": 127208,
-   "left_out_files": 3144,
-   "left_out_bytes": 228181444
+   "placed_bytes": 143482,
+   "left_out_files": 3551,
+   "left_out_bytes": 273894567
   },
   "films": {
    "placed_files": 13,
@@ -44,16 +44,16 @@
    "left_out_bytes": 0
   },
   "frames": {
-   "placed_files": 25,
-   "placed_bytes": 16476994,
-   "left_out_files": 763,
-   "left_out_bytes": 383727075
+   "placed_files": 30,
+   "placed_bytes": 13854228,
+   "left_out_files": 248,
+   "left_out_bytes": 131146931
   },
   "pictures": {
    "placed_files": 760,
-   "placed_bytes": 237138907,
-   "left_out_files": 481,
-   "left_out_bytes": 802317784
+   "placed_bytes": 241702263,
+   "left_out_files": 534,
+   "left_out_bytes": 868202174
   },
   "proof_sets": {
    "placed_files": 0,

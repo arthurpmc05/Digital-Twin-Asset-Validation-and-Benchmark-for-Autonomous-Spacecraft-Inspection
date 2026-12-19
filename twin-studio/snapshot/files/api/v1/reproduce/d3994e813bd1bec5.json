@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 4:04:42 PM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
+  },
+  "kind": "published release",
+  "deliverable": "mission_scene_roman_regression_golden",
+  "version": "v3",
+  "path": "assets:digital_twin/mission_scene_roman_regression_golden/versions/v3",
+  "status": "current",
+  "manifest_sha256": "f8a07d43c031d129b9077bd039d7696d3d75517985d81531a7fec9c51f4648cd",
+  "commit": "c41163212c5af34522a2014e82a4358b8e7ed795",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

@@ -17,7 +17,7 @@ This page is generated from `evidence/claims.csv`. Each value is recomputed by `
 - [11. Reuse](#11-reuse)
 - [12. Compute And Cost](#12-compute-and-cost)
 - [13. Registered Test Of The First Question](#13-registered-test-of-the-first-question)
-- [14. Asset Validation Of The Current Roman Release](#14-asset-validation-of-the-current-roman-release)
+- [14. Asset Validation Of Roman Release 9](#14-asset-validation-of-roman-release-9)
 - [15. The Webb Solar Array](#15-the-webb-solar-array)
 - [16. Comparison With Photographs](#16-comparison-with-photographs)
 - [17. Addenda To The Registration](#17-addenda-to-the-registration)
@@ -513,7 +513,7 @@ Tables: `compute/card_hours_by_class.csv`, `compute/card_hours_by_day.csv`, `com
 
 Tables: `../registrations/Q1_ORDER.csv`, `../registrations/Q1_REGISTRATION.md`, `../registrations/q1_registration.py`, `damage/webb_damage_scenes.csv`.
 
-## 14. Asset Validation Of The Current Roman Release
+## 14. Asset Validation Of Roman Release 9
 
 | Quantity | Value | Standing |
 |---|---|---|

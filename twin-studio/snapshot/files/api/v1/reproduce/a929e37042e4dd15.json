@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 4:03:44 PM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
+  },
+  "kind": "published release",
+  "deliverable": "surface_thermal_states",
+  "version": "v6",
+  "path": "assets:digital_twin/surface_thermal_states/versions/v6",
+  "status": "current",
+  "manifest_sha256": "3a7b4802f060fcbb6bb1f30ebf3c2830d9d24e9fcbc98608ec5a2eeb245ab668",
+  "commit": "7477f7d27dd663c6820161764afa74c6db6263c1",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

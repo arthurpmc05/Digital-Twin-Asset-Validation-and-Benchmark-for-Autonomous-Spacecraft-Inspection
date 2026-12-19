@@ -1,17 +1,17 @@
 {
   "schema": "twin-studio-reproduction-v1",
-  "written": "December 18, 2026 at 12:25:00 AM",
+  "written": "December 18, 2026 at 4:03:46 PM",
   "evidence_library": {
     "version": "library",
-    "built_utc": "2026-12-10T11:25:20Z",
-    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
   },
   "kind": "published release",
   "deliverable": "roman_inspect_scene",
   "version": "v8",
   "path": "assets:digital_twin/roman_inspect_scene/versions/v8",
-  "status": "current",
+  "status": "retired",
   "manifest_sha256": "d869c25737fec5c882e1b5320d552950ce825e786ed9facd09554ab3b7916c05",
-  "commit": "88d8f99f58e7b02025f32a8a921042b5eb8126f1",
+  "commit": null,
   "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
 }

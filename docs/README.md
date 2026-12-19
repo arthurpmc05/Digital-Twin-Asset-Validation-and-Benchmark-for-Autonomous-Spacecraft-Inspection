@@ -8,4 +8,4 @@
 - **[bring-your-spacecraft.md](bring-your-spacecraft.md):** what a team supplies to bring its own spacecraft through the target adapter, and what it gets back.
 - **[reproduction.md](reproduction.md):** the three reproduction levels and what is withheld.
 - **[gallery.md](gallery.md):** every picture with its source and its limits.
-- **[final-report.pdf](final-report.pdf):** the capstone report, version 2.9 of December 17, 2026: the study in full, with its methods, results, limitations and references.
+- **[final-report.pdf](final-report.pdf):** the capstone report, final version of December 18, 2026: the study in full, with its methods, results, limitations and references.

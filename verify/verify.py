@@ -231,7 +231,7 @@ def gate_spans(gates: list[str]) -> str:
 
 
 def current_roman_release() -> dict[str, str]:
-    """What each sealed evaluation of the current Roman release reads, gate by gate, with its named checks and two recorded settings."""
+    """What each sealed evaluation of Roman release 9 reads, gate by gate, with its named checks and two recorded settings."""
     out: dict[str, str] = {}
     key = "gates.roman_inspect_scene_v9"
     gates = table("geometry/release_gates.csv")
@@ -547,7 +547,7 @@ def webb_solar_array() -> dict[str, str]:
 
 
 def roman_asset_validation() -> dict[str, str]:
-    """The asset validation of the current Roman release: rules, findings and their explanation, contract checks, seeded defects and acceptance."""
+    """The asset validation of Roman release 9: rules, findings and their explanation, contract checks, seeded defects and acceptance."""
     out: dict[str, str] = {}
     key = "assets.roman_inspect_scene_v9"
     rules = table("geometry/roman_asset_validation_rules.csv")

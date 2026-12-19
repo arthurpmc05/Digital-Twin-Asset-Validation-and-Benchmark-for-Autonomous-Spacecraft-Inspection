@@ -1,10 +1,10 @@
 {
   "schema": "twin-studio-reproduction-v1",
-  "written": "December 18, 2026 at 12:25:12 AM",
+  "written": "December 18, 2026 at 4:03:46 PM",
   "evidence_library": {
     "version": "library",
-    "built_utc": "2026-12-10T11:25:20Z",
-    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
   },
   "kind": "archived run",
   "experiment": "lessons_and_cost_v1",

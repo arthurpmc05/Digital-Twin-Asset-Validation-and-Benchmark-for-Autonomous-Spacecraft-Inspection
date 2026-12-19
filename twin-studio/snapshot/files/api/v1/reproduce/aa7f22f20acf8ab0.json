@@ -1,0 +1,17 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 4:03:50 PM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
+  },
+  "kind": "published release",
+  "deliverable": "roman_anomaly_scenes",
+  "version": "v1",
+  "path": "assets:digital_twin/roman_anomaly_scenes/versions/v1",
+  "status": "current",
+  "manifest_sha256": "30f58c04d65e045e3bf15d66b147e753182f19edd33ceeceab5e2941f2a14594",
+  "commit": "6ad6a82a3ebf22e5d3454c7c04ff2f663b0ac55c",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

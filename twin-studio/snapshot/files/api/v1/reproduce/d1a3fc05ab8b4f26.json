@@ -1,0 +1,19 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 4:03:46 PM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
+  },
+  "kind": "archived run",
+  "experiment": "lessons_and_cost_v1",
+  "study": "reuse_reproduction",
+  "record": "records:runs/reuse_reproduction/lessons_and_cost_v1__20261203T180752Z__member__1eb083",
+  "sealed": true,
+  "sealed_utc": "2026-12-03T19:20:19.472074+00:00",
+  "manifest_sha256": "6510572f00fbc341a735e51cda0e3d5ca69a826a0873c0f6980bc6e91ef1ea43",
+  "commit": "bb355b1e3669a42b5c7de7812cb8a6010dad4bc0",
+  "protocol_sha256": "d41c35c9144c73416e735d31221eb4550aac1eb5c90002d81a3ae70b1f51f289",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

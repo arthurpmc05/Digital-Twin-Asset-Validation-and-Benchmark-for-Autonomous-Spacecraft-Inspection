@@ -1,22 +1,22 @@
 {
   "schema": "twin-studio-reproduction-v1",
-  "written": "December 18, 2026 at 12:25:00 AM",
+  "written": "December 18, 2026 at 4:03:33 PM",
   "evidence_library": {
     "version": "library",
-    "built_utc": "2026-12-10T11:25:20Z",
-    "commit": "804fcd610c382e390c8218f84b98c02b51350761"
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
   },
   "kind": "evidence library",
   "sources": [
     {
       "path": "assets:CURRENT.csv",
-      "sha256": "5d1e0a5f1cede599e3670ce427d01a6f652870da7ff6aca0b5df0955255658d5",
-      "bytes": 10323
+      "sha256": "18cd64afb5ff54519d2e0e0fde9f814c7d8aff6133bebf412c5c2243eab1b496",
+      "bytes": 10594
     },
     {
       "path": "assets:INDEX.csv",
-      "sha256": "1dbfb60677adab89880e1456d7da896cc40a4b6beec26f7668eccf7fac87884c",
-      "bytes": 128437
+      "sha256": "6165295391626f83986606fa6580f1a13fb2784b5fe371bab52066cbb4849e41",
+      "bytes": 138446
     },
     {
       "path": "research/claims_registry_v4.yaml",
@@ -25,8 +25,8 @@
     },
     {
       "path": "config/storyline_v1.yaml",
-      "sha256": "879615ecbe0ebe97fed63c211f314c2b4af56d4dbbfc0e47a133a46fcd871f09",
-      "bytes": 21257
+      "sha256": "f77938123f06eca9d14ca8626d71c6aaade3f715749ede881cd78f2a4bee8c4a",
+      "bytes": 21630
     },
     {
       "path": "config/presets_v1.yaml",
@@ -40,23 +40,23 @@
     },
     {
       "path": "config/display_names_v1.yaml",
-      "sha256": "7527fa32ee37d9c866cfaa7aef6c60adb210dbfbf04a7d8c97958b76c3f6ddaa",
-      "bytes": 57549
+      "sha256": "c1d86f581b2322f96ed8297153ad6a5a2d79881ef969da080d40993435e897f6",
+      "bytes": 58861
     },
     {
       "path": "config/story_v1.yaml",
-      "sha256": "8b7531b24b77782bcb3a34e2295972718896394df227d717ae9b8ce7107911ef",
-      "bytes": 42693
+      "sha256": "fd29a87179e59a49d84fb04ffc8aacb2973d6a21510989614369f2bb76d40e4a",
+      "bytes": 42708
     },
     {
       "path": "research/registry.yaml",
-      "sha256": "d7c66a8c29f9f66d610f9dc350c76d90acee4c27d08ce2ae80264a09ad698bce",
-      "bytes": 17750
+      "sha256": "fe8fbeaf104de01f6f5c41cabf93101b2bd24c064366c0b23ac5f11178ad5dde",
+      "bytes": 19317
     },
     {
       "path": "withheld",
-      "sha256": "171f288b1068bfbbd62247e47858e0a705c4174caf53ccdce05d6bee468f61a5",
-      "bytes": 1713843
+      "sha256": "e2e87a2d091295a649f36aa7e7e59fccdb36d7eace7a3a52f4db36e79f370ac7",
+      "bytes": 2512606
     },
     {
       "path": "assets:digital_twin/problem_statement_tracker/versions/2026-11-02_r3/tracker.yaml",
@@ -67,91 +67,91 @@
   "tables": {
     "claim_evidence": {
       "rows": 103,
-      "sha256": "554dc8bde38e6866be0e7df76bc001855c55b164cc9effadd6ab01bbf54cda1a"
+      "sha256": "4de129e6ceb57bee492cce74880c66b9f2197024e92418ae81d9662ffceeedda"
     },
     "claims": {
       "rows": 32,
-      "sha256": "1f43e1a2a4ac976045fff85769d87f27e447cfdbae0de12a544dd98e5049a1b5"
+      "sha256": "62ff39fe27ee31f9bf96a2f890af0c8afb8000f4381e511eb03e115ca9e59cb7"
     },
     "compute_experiments": {
-      "rows": 142,
-      "sha256": "2e6852f1065fdb5b8af701a98d6d04a9f86ccfba96d1fd5622f43171a68cf85f"
+      "rows": 146,
+      "sha256": "a619ac33b3e07d6161c2e5371a6aec27b90e4a3ecb2f2673387cb505b6fee375"
     },
     "compute_jobs": {
-      "rows": 1140,
-      "sha256": "5266c22137c7e113a986cd97b01233642f26d0e7bf05fa431d9f534c8acedf0c"
+      "rows": 1237,
+      "sha256": "04ca5183141a60231e9ffd8a1bf3c9bb57e4af493c1ff8fc2999cc202c333bd3"
     },
     "criteria": {
-      "rows": 6550,
-      "sha256": "87377669b6fb3879131443fc4e01e821f0fa9e98567c6ae35791346ea4417db8"
+      "rows": 7301,
+      "sha256": "51ee7bd63eca4021aa29cc4c85937fca426bec829af77fa42958317c1a541a91"
     },
     "damage_library": {
       "rows": 23,
-      "sha256": "361150b9a30cc458c02e21105e50eb52021c4b3eb8a6d050e063b8457290d57d"
+      "sha256": "45130746b6fe43dd3bc1c55a92f3e711d2c1e715d2a1777100aaa90c292be332"
     },
     "display_names": {
-      "rows": 389,
-      "sha256": "4933f218ffc600dbb9d84c45c58839ef81528bc6d6fc858da46e61907c3bee1d"
+      "rows": 391,
+      "sha256": "7312466d644b65cfa747d9fbe9632ef736e6d901e1a3f645eaae2f8e79c76c0a"
     },
     "experiments": {
-      "rows": 232,
-      "sha256": "304234fb7f6ba093e54ca8f3001f4ab17e0bc60b459d5855303280ae442ec583"
+      "rows": 251,
+      "sha256": "f105502f467b5ad4d42f1575d0943bdebc4409eafeb3ac716c72a7d9ee2e96f4"
     },
     "gates": {
-      "rows": 36,
-      "sha256": "cb944a6142feddefb5e44013ffc621177a25d11face0e4240fb1c5971fc046c2"
+      "rows": 0,
+      "sha256": "dfb16e1565f23dc0d6e75272816c58477bfe574ee9160fafe57aa69f1236c380"
     },
     "hypotheses": {
       "rows": 6,
       "sha256": "28074bcf1ef768eb283bdadee6d2476c795ac406c9e16cd2f781eb57db28140f"
     },
     "inventory_components": {
-      "rows": 238,
-      "sha256": "9d46793e1bcebc69e68871d577f24e155b85178365e483ab84595aaed76b53a1"
+      "rows": 277,
+      "sha256": "76fcdb567272210a60e4775ec145080c85790bf5fba41c5226945277eb618942"
     },
     "inventory_layer_changes": {
-      "rows": 265,
-      "sha256": "70b2ea030ee60da09d29b8bc10976e4d311ab73bb0b1b6d8a3383107be71deda"
+      "rows": 322,
+      "sha256": "fdf2abc45e18fc45469d6c8384d1473b92cd5e2910caf3fa706827df2d902f4b"
     },
     "inventory_layers": {
-      "rows": 279,
-      "sha256": "8de83ed6f417d120b754fd25f818f52b81063b2de32093874902f1901357b4eb"
+      "rows": 333,
+      "sha256": "ee6cded9264d8feac2838e7bcd13bb3caaaab16be1c34ca882e16f6e66c724f0"
     },
     "inventory_material_parameters": {
-      "rows": 15940,
-      "sha256": "8f9005e5543adf8916ef15f4b48ae162262319a22b58aa39af20dcf12fa5da18"
+      "rows": 18402,
+      "sha256": "17dc275881bfaf9c0e1c74d04fca95b29abea7bbb91910a6ab7a812a4102cd27"
     },
     "inventory_materials": {
-      "rows": 1393,
-      "sha256": "184daf104058715349b7466638d8917b36e7b325368aeaa6fb49c2dea6c87397"
+      "rows": 1576,
+      "sha256": "306a1fa238a57a6ea27c509f530a739b01a952cad75408476b32ed74416c46bb"
     },
     "inventory_opinions": {
-      "rows": 66637,
-      "sha256": "bfceda105b046721be9d13c93a2a7ce19d7fb018f85cc67740148d0d18b018e8"
+      "rows": 66727,
+      "sha256": "4c1ae64819a9f163ee10042be8ce2e05d8f7ad4b922540a51ad5d9a0c14bf872"
     },
     "inventory_parts": {
-      "rows": 15849,
-      "sha256": "4c44991efc50863acc305556d96d639c7d4723afcf39e38ca6962ef9a4eef940"
+      "rows": 17694,
+      "sha256": "972e45a7b40d8e9f3450bedf9225f7a5810dbddb56ac4b2fa7e36faa72bd3a2b"
     },
     "inventory_releases": {
-      "rows": 17,
-      "sha256": "ae0df2e33b74ea115480e449af5d1f371c0d84e880115ac648522638a9670deb"
+      "rows": 20,
+      "sha256": "bc62c117c8dd293f16ee67c4cbe8a0e686a4dde677d015df8526b7d99cb6a842"
     },
     "inventory_source_beside_twin": {
-      "rows": 1775,
-      "sha256": "d5c1491f3606ff7b6d43c51b952c68f0910e994eff46ef3dd03066b0f441bcb2"
+      "rows": 1778,
+      "sha256": "d6961e38a9b862f3909cc714c0798232d0efe4d548b3f86f41ac89c52d10888c"
     },
     "inventory_source_materials": {
       "rows": 77,
-      "sha256": "22eb238b6085e573636aaa2bd40696e6249fe85e97ad0adfa81ac7a6625c6984"
+      "sha256": "c433300cd55f867cc2813c372176bf6619bfc70d25f16c3ce9e956ed2ca0163f"
     },
     "inventory_textures": {
-      "rows": 200,
-      "sha256": "3a1034151cb1170ee07f15f6e1c92605d0759db2144d81f05b25f5680ee021f6"
+      "rows": 264,
+      "sha256": "40b135c27eaa9551b6fdfc5566b6d8d614424341910b336cccb3408dfba73b19"
     },
     "lane_cost": {
       "rows": 10,
-      "sha256": "32e1a4023c9745aee8d22cf1369e07021552c997d57e8d948aec95e0e5f1bb4c"
+      "sha256": "0e143bde5e3473f8012171120ec444ffccb7ccd4088496e44ec3565898ac169e"
     },
     "lane_coverage": {
       "rows": 6,
@@ -159,83 +159,87 @@
     },
     "lane_frames": {
       "rows": 432,
-      "sha256": "d0d9e2d2fe0885524de00871fd423716609e6988592a8bf131065acd00ce643f"
+      "sha256": "de4f548dd1c6669e4f10e8ce0798858e494368011e3f0da3c560c4d3b80c33f6"
     },
     "lane_metrics": {
-      "rows": 12360,
-      "sha256": "7ae0885d416832ce590d25150b4cb639a576f30a9dda8f5e5fbe47fd307c7801"
+      "rows": 12354,
+      "sha256": "b6b2229e6a5b7239b255b3822e686e1e4f7bb57f283c1e24549fc14a28e27e4f"
     },
     "lane_runs": {
       "rows": 2,
-      "sha256": "71e73602c8accdae3a1102144b9179adff53c358d575a8372d24620b15841cec"
+      "sha256": "40a1aaaefe1d308f21ac42b322a860912bf7e9f5d00ba20ad152373c656e196d"
     },
     "lane_views": {
       "rows": 360,
-      "sha256": "73cbe67f6f7a7e0c2813b8ab6ba943d595b8f8b12920a81cc532e95a3a079aa7"
+      "sha256": "342041a02c9d1e9915072345a1b76fe16399627b371281178cf72917afc5ee46"
     },
     "lessons": {
       "rows": 25,
       "sha256": "3afa506d89e588446c6625c6c01dbdd351d51483e593fd8b08f1170c04fbac1e"
     },
     "media": {
-      "rows": 194,
-      "sha256": "497452ffe3f8db45e114e2b4cf0d99d01444be1f4631fc2c7746c1c503f5e11b"
+      "rows": 340,
+      "sha256": "1e79791bf9de4f1f579816c22bc17827b65e0d0057fa0dad51c55d6f59c5b5ce"
     },
     "photo_validation": {
       "rows": 8,
-      "sha256": "8376f97daaa69ba267c675f88dda1b045d50e2b45e4f9c937bd3fd9fc54eb4a0"
+      "sha256": "79eb2de2b07fdb0deebc097bc351a1439063854027aa23f9ec9b66191840ae33"
     },
     "pins": {
-      "rows": 39,
-      "sha256": "a36b4e92a8287db5bc51a8dbc8eb7064a5b8e247eb647380464fa896af2ce5c7"
+      "rows": 40,
+      "sha256": "7fe77c6c12b90fe2be0b7795b65c89677426c1665f10775c77f802ba1759c356"
     },
     "preset_env": {
-      "rows": 129,
-      "sha256": "806a53e7a22cc0a5ec75892159cbbbbcea3d2181bf4725ad3a7316e3e622a622"
+      "rows": 94,
+      "sha256": "30ea48ba6a42537364f569df1f24ac89c93299fdec505701ef98e45e96a9c80f"
     },
     "presets": {
       "rows": 34,
-      "sha256": "efae2c096acd2f2fcaa43409b395a667edbb412ce4297052b4e73b69b6d40df6"
+      "sha256": "2a5ad3db604ffa07d2e0dfba2c436816b1b0a50597c4ae882b0e5dcf6e19efea"
     },
     "prices": {
       "rows": 6,
-      "sha256": "1b14d26ad6611007cf322a52be8c013a168bf28f5e92291d64023a31c3d7dc7a"
+      "sha256": "194a21147958752b4885c7f8edeb0dc1a3849d21254271af94e776e9acdeee00"
     },
     "questions": {
       "rows": 41,
-      "sha256": "13270523a5fd9076102e8e9a7bd3d89738cba4daa26de47abc939145b8c83b61"
+      "sha256": "66eb8dd35ac886187f9422b531808f126c75c200f635e4b6e160f3483b269609"
     },
     "records": {
-      "rows": 1419,
-      "sha256": "45db5c6c247334648445791ebe21f59df3e2741098ac91dbd0e3bccc1d26b42c"
+      "rows": 1566,
+      "sha256": "42a54635d609796cdbc246a98c1a87804318d898783519bf0c5d4398749f37be"
     },
     "reference_checks": {
       "rows": 23,
-      "sha256": "98000cc6291ed626e08a6b2cd7f2503ba3238062f449c7c35609a46ac05459b4"
+      "sha256": "2453078198429504b3f1b48be8b0202f88895eecea6d7183e2c67eea1281b56b"
     },
     "runs": {
-      "rows": 1482,
-      "sha256": "d61c91211046e2a56e066fc0081de1062076a3b83e5074cdedbe0c5d43925798"
+      "rows": 1618,
+      "sha256": "0113fb24e90161547fb974af2d8fc1e9334c226af8265768267bf52389e71fa2"
     },
     "stage_links": {
       "rows": 256,
-      "sha256": "b7b2db2d7630c6bbc98b75cf3e1eba805ad4bbf673a5fdd7fbe1ee740456fc14"
+      "sha256": "804cda0f1cda52caa14506d651f15843204b89859a8d3cb3e8ef3c7dc0786441"
     },
     "stages": {
       "rows": 14,
-      "sha256": "c3fa54c49c433206933dfc552c9a7e33c4f689a44bc76040c1d0090e1cdce588"
+      "sha256": "967d345b7d5c24515283dc86a585a9a64b3e906f742183d2132d4541bb966260"
     },
     "targets": {
       "rows": 2,
-      "sha256": "ff95f612da74e81ffb5d930148dfae5e452e93253776cb8e5ff2cf128794995a"
+      "sha256": "174505c5c4f48fbba2e15d3b7562b1292249ba648d8708e9d20ec4c20f379272"
     },
     "thresholds": {
       "rows": 20,
       "sha256": "68f67fa677087ffb80616d0d99c3bfc5df8a5cdb4f42e3e77fa37dc9d22d05c9"
     },
+    "unpassed_gates": {
+      "rows": 0,
+      "sha256": "cca57c9cfba61dccd93da4d1ed6458d1993a2e260b0c2b803a129f1aa2edf300"
+    },
     "versions": {
-      "rows": 160,
-      "sha256": "d0b0ee0e39c77e685764a6f822ad0df100aed7521b3e92aed8aa1c334b813a80"
+      "rows": 171,
+      "sha256": "4f432007cbe7f63a07952af1deeba43e95c329a973b7c9b10cabcfff3fd0f106"
     }
   },
   "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."

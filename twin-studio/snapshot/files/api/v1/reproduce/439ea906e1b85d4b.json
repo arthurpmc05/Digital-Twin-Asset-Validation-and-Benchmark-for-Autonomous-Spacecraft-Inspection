@@ -1,0 +1,18 @@
+{
+  "schema": "twin-studio-reproduction-v1",
+  "written": "December 18, 2026 at 4:03:46 PM",
+  "evidence_library": {
+    "version": "library",
+    "built_utc": "2026-12-18T19:20:00Z",
+    "commit": "a2ee1c91a05781fcebeceeaedd75a8b7384c8caf"
+  },
+  "kind": "archived run",
+  "experiment": "lane_fixtures_v1",
+  "study": "render_fidelity_regression",
+  "record": "records:runs/render_fidelity_regression/lane_fixtures_v1__20261218T164409Z__member__f7300f",
+  "sealed": true,
+  "manifest_sha256": "97520852164bf129c1f0705c3103cb6c3af6eb8a6eba0461f39073766df4012c",
+  "commit": "8ed60e79789744d63a67984f33d9cf9bf3418401",
+  "protocol_sha256": "ebe968b71adbac70d5c9f5c8a0cf4a02f8d92008efce38ce669becaf73394b62",
+  "route": "Clone the public repository at the commit above and run make verify. A full rerun of this stage needs the withheld scenes and an RTX workstation, as docs/reproduction.md describes."
+}

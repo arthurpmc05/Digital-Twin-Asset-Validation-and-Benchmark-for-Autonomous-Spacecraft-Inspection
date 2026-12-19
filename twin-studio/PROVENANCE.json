@@ -2,14 +2,14 @@
  "schema": "twin-studio-copy-placement-v1",
  "what": "A recorded copy of Twin Studio, the application of the project Digital Twin Asset Validation and Benchmark for Autonomous Spacecraft Inspection, placed in this repository with a list of its files and a check.",
  "recording": {
-  "recorded_utc": "2026-12-18T08:26:50Z",
+  "recorded_utc": "2026-12-19T00:05:23Z",
   "schema": "twin-studio-snapshot-v1",
   "application": {
    "application": "Twin Studio",
    "version": "1.0.0",
    "mode": "showcase",
    "audience": "public",
-   "library_built": "December 10, 2026"
+   "library_built": "December 18, 2026"
   },
   "contract": {
    "schema": "twin-studio-api-v1",
@@ -17,27 +17,27 @@
   }
  },
  "counts": {
-  "files": 9396,
-  "bytes": 656429238,
+  "files": 9410,
+  "bytes": 656629123,
   "largest_file_bytes": 38306298,
   "client_files": 69,
-  "recorded_rows": 15934,
-  "rows_with_status_200": 14960,
-  "rows_with_another_status": 974,
-  "answer_rows_placed": 10037,
-  "answer_files_placed": 9318,
-  "answer_files_placed_bytes": 644553956,
-  "placed_data_answers": 8520,
-  "placed_pictures": 785,
+  "recorded_rows": 15289,
+  "rows_with_status_200": 14879,
+  "rows_with_another_status": 410,
+  "answer_rows_placed": 10067,
+  "answer_files_placed": 9332,
+  "answer_files_placed_bytes": 645046405,
+  "placed_data_answers": 8529,
+  "placed_pictures": 790,
   "placed_films": 13,
-  "answer_rows_not_placed": 4923,
-  "answer_files_not_placed": 4838,
-  "answer_files_not_placed_bytes": 3304078372
+  "answer_rows_not_placed": 4812,
+  "answer_files_not_placed": 4783,
+  "answer_files_not_placed_bytes": 3163095741
  },
  "files_as_recorded": {
   "README.md": {
-   "bytes": 6042,
-   "sha256": "f975c5cebe8d03933408ea22fa0c5d20fec30c62d38656f8e59ef3a6161a8d60"
+   "bytes": 6618,
+   "sha256": "1ce05bbd207f76bf2ec23aafcf3792487846e4dcbf223400f3c66a4adb3fc3d4"
   },
   "serve.py": {
    "bytes": 6101,
@@ -49,15 +49,15 @@
   },
   "web/index.html": {
    "bytes": 396,
-   "sha256": "ddf42f3d4817e029d89f0b22e911ce3b997f4d2174e38045bdc52eb6ab0fe637"
+   "sha256": "d313e994f34fdcbd24c979bf410370b358fcdd47a15a435a69989099b088afb9"
   },
   "snapshot/index.json": {
-   "bytes": 2452257,
-   "sha256": "63f424c4443539472b01991aa28dc4b47a5543a22b94dce84b0f3bccbf075872"
+   "bytes": 2332693,
+   "sha256": "e58f9bb68a66022a2c73727214a69e2e8c8f93027d867d571749228b829c1557"
   },
   "snapshot/manifest.csv": {
-   "bytes": 4905188,
-   "sha256": "35cb4f1ff0cccbc6b1b18869a599ca1f2bc5b78801ef18d03afae7bae10568ee"
+   "bytes": 4727171,
+   "sha256": "1fbb0882b42ecbe35ab8b8313eba84ae8e97048be89858a0117270d50b07876a"
   }
  },
  "placement": {
@@ -70,9 +70,9 @@
   ]
  },
  "readme_quotes": [
-  "this folder holds 9,396 files and 656,429,238 bytes, the largest of 38,306,298 bytes",
-  "`snapshot/manifest.csv` has 15,934 rows: 14,960 with status 200 and a body, and 974 with another status (403, 404 or 422), which are the application's refusals and its statements that nothing is there",
-  "10,037 of the answers are placed here as 9,318 files (8,520 data answers, 785 pictures and 13 films)",
-  "4,923 answers, 4,838 files of 3,304,078,372 bytes, are listed and not placed"
+  "this folder holds 9,410 files and 656,629,123 bytes, the largest of 38,306,298 bytes",
+  "`snapshot/manifest.csv` has 15,289 rows: 14,879 with status 200 and a body, and 410 with another status (403, 404 or 422), which are the application's refusals and its statements that nothing is there",
+  "10,067 of the answers are placed here as 9,332 files (8,529 data answers, 790 pictures and 13 films)",
+  "4,812 answers, 4,783 files of 3,163,095,741 bytes, are listed and not placed"
  ]
 }
