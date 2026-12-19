@@ -1,6 +1,6 @@
 # Gallery
 
-Every picture here was rendered by the project from its own scenes. Each has a sidecar beside it in `media/images/` and a row in `media/PROVENANCE.csv` naming the sealed record or published release it came from, the file inside it and both digests. Pictures are simulated; none is a photograph of a spacecraft. One frame through the inspector's telephoto camera is shown; no frame through its navigation camera is shown yet, and no presentation still of either telescope.
+Every picture here was rendered by the project from its own scenes. Each has a sidecar beside it in `media/images/` and a row in `media/PROVENANCE.csv` naming the sealed record or published release it came from, the file inside it and both digests. Pictures are simulated; none is a photograph of a spacecraft. This page holds the pictures of release 1.0 with their notes. Of these, one frame through the inspector's telephoto camera is shown and no presentation still of either telescope. The pictures added in release 1.0.1, among them presentation stills of both telescopes, one frame through the inspector's navigation camera and screenshots of Twin Studio, are shown in the [README](../README.md); each has its sidecar and its row like those here.
 
 ## 1. Webb primary mirror edge, three gold segments beside the stray-light baffle and a secondary-mirror support strut, from a keep-out station
 
